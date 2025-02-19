@@ -1,0 +1,451 @@
+<?xml version="1.0"?>
+
+<PropertyList>
+
+
+ <path>leftpan.ac</path>
+
+
+<!-- Panel -->
+
+
+
+<animation>
+		<type>pick</type>
+		<object-name>mstarmcover</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<interval-sec>0.2</interval-sec>
+			<binding>
+				<command>property-toggle</command>
+    		<property>switches/mstarmcover</property>
+			</binding>
+		</action>
+	</animation>
+
+	<animation>
+		<type>rotate</type>
+		<object-name>mstarmcover</object-name>
+		<property>switches/mstarmcover</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>90</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>mstcoveraxis</object-name>
+		</axis>
+	</animation>
+
+<animation>
+		<type>pick</type>
+		<object-name>masterarm</object-name>
+    <action>
+     <name>Master Arm Switch</name>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/master-arm-int</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+  <value type="int">2</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>masterarm</object-name>
+		<property>controls/armament/master-arm-int</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>40</dep>
+			</entry>
+    			<entry>
+				<ind>2.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>masterarm-axis</object-name>
+		</axis>
+	</animation>
+
+
+<!--mstarmswitchaxis-->
+
+
+<!--Ext Stores Knob-->
+
+
+ <animation>
+        <name>External Stores Knob</name>
+        <type>knob</type>
+        <object-name>EXTSTORES</object-name>
+        <property>controls/armament/store</property>
+<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>-80</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>2.0</ind>
+				<dep>60</dep>
+			</entry>
+    			<entry>
+				<ind>3.0</ind>
+				<dep>120</dep>
+			</entry>
+		</interpolation>
+        <axis>
+            <object-name>extstoresaxis</object-name>
+        </axis>
+        <action>
+            <binding>
+                <command>property-cycle</command>
+                <property>controls/armament/store</property>
+                <value>0</value>
+                <value>1</value>
+                <value>2</value>
+                <value>3</value>
+                <wrap>false</wrap>
+            </binding>
+        </action>
+    </animation>
+
+
+<!--Pylon Switches-->
+
+
+<animation>
+		<type>pick</type>
+		<object-name>arm1</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/pylonswitch-1</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>arm1</object-name>
+		<property>controls/armament/pylonswitch-1</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>pyaxis</object-name>
+		</axis>
+	</animation>
+
+<animation>
+		<type>pick</type>
+		<object-name>arm2</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/pylonswitch-2</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>arm2</object-name>
+		<property>controls/armament/pylonswitch-2</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>pyaxis</object-name>
+		</axis>
+	</animation>
+
+
+<animation>
+		<type>pick</type>
+		<object-name>arm3</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/pylonswitch-3</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>arm3</object-name>
+		<property>controls/armament/pylonswitch-3</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>pyaxis</object-name>
+		</axis>
+	</animation>
+
+
+<animation>
+		<type>pick</type>
+		<object-name>arm4</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/pylonswitch-4</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>arm4</object-name>
+		<property>controls/armament/pylonswitch-4</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>pyaxis</object-name>
+		</axis>
+	</animation>
+
+<animation>
+		<type>pick</type>
+		<object-name>arm5</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/pylonswitch-5</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>arm5</object-name>
+		<property>controls/armament/pylonswitch-5</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>pyaxis</object-name>
+		</axis>
+	</animation>
+
+
+<animation>
+		<type>pick</type>
+		<object-name>arm6</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/pylonswitch-6</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>arm6</object-name>
+		<property>controls/armament/pylonswitch-6</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>pyaxis</object-name>
+		</axis>
+	</animation>
+
+
+  <animation>
+		<type>pick</type>
+		<object-name>arm7</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/pylonswitch-7</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>arm7</object-name>
+		<property>controls/armament/pylonswitch-7</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>pyaxis</object-name>
+		</axis>
+	</animation>
+
+
+<!--Bombs arm-->
+
+  <animation>
+		<type>pick</type>
+		<object-name>bombarm</object-name>
+    <action>
+     <button>0</button>
+     <binding>
+      <command>property-cycle</command>
+      <property>/controls/armament/bombarm</property>
+     <value type="int">0</value>
+  <value type="int">1</value>
+      <wrap>true</wrap>
+     </binding>
+    </action>
+	</animation>
+
+  	<animation>
+		<type>rotate</type>
+		<object-name>bombarm</object-name>
+		<property>controls/armament/bombarm</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+    			<entry>
+				<ind>1.0</ind>
+				<dep>80</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>bombaxis</object-name>
+		</axis>
+	</animation>
+
+
+<!-- lighting -->
+
+  <animation> 
+   <object-name>mount</object-name>
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/panel-norm</factor-prop>
+        <red>0.45</red>
+        <green>0.34</green>
+        <blue>0.18</blue>
+      </emission>
+  </animation>
+
+  <animation>
+   <object-name>face</object-name>
+   <type>material</type>
+     <emission> 
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+        <red>0.50</red>
+        <green>0.25</green>
+        <blue>0.18</blue>
+      </emission>
+  </animation>
+
+  <animation>
+   <object-name>needle</object-name>
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+  </animation>
+  
+</PropertyList>

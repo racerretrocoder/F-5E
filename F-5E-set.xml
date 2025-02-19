@@ -1,0 +1,1551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+************************************************************************
+F-5E config file
+David Culp,  davidculp2@comcast.net
+************************************************************************
+-->
+<PropertyList>
+  <sim>
+    <description>Northrop F-5E Tiger II </description>
+    <author>David Culp (FDM, 3D) / Isaias Prestes (Cockpit) / BR-RVD (Enhancements)</author>
+    <status>early production</status>
+    <rating>
+      <FDM type="int">3</FDM>
+      <systems type="int">3</systems>
+      <cockpit type="int">2</cockpit>
+      <model type="int">5</model>
+    </rating>
+    <flight-model>jsb</flight-model>
+    <aero>F-5E-jsbsim</aero>
+    <startup>
+      <splash-texture>Aircraft/F-5E/SplashScreens/splash.png</splash-texture>
+      <splash-texture>Aircraft/F-5E/SplashScreens/splash-1.jpg</splash-texture>
+      <splash-texture>Aircraft/F-5E/SplashScreens/splash-2.jpg</splash-texture>
+      <splash-texture>Aircraft/F-5E/SplashScreens/splash-3.jpg</splash-texture>
+    </startup>
+    <submodels>
+      <serviceable type="bool">true</serviceable>
+      <path>Aircraft/F-5E/submodels.xml</path>
+    </submodels>
+    <sound>
+      <path>Aircraft/F-5E/Sounds/F-5E-sound.xml</path>
+    </sound>
+    <virtual-cockpit archive="y">true</virtual-cockpit>
+    <allow-toggle-cockpit archive="y">false</allow-toggle-cockpit>
+    <panel>
+      <visibility archive="y">false</visibility>
+    </panel>
+    <systems>
+      <autopilot>
+        <path>Aircraft/F-5E/Systems/F-5EAP.xml</path>
+      </autopilot>
+    </systems>
+    <multiplay>
+      <generic>
+        <int n="0" type="int">0</int>
+        <int n="1" type="int">0</int>
+        <int n="2" type="int">0</int>
+        <int n="3" type="int">0</int>
+        <int n="4" type="int">0</int>
+        <int n="5" type="int">0</int>
+        <int n="6" type="int">0</int>
+        <int n="7" type="int">0</int>
+        <int n="8" type="int">0</int>
+        <!-- Chocks -->
+        <int n="9" type="int">0</int>
+        <!-- Fuel Truck -->
+        <int n="10" type="int">0</int>
+        <!-- Engine Safety Cones -->
+        <int n="11" type="int">0</int>
+        <!-- GPU -->
+        <int n="12" type="int">0</int>
+        <!-- Pushback -->
+        <int n="13" type="int">0</int>
+        <!-- Landing Lights -->
+        <int n="14" type="int">0</int>
+        <!-- Taxi Lights -->
+        <int n="15" type="int">0</int>
+        <!-- Dorsal Lights -->
+        <int n="16" type="int">0</int>
+        <!-- Beacon Lights -->
+        <int n="17" type="int">0</int>
+        <!-- Navigation Lights -->
+        <int n="18" type="int">0</int>
+        <!-- Pilot Body -->
+        <int n="19" type="int">0</int>
+        <!-- Tank Extra -->
+      </generic>
+    </multiplay>
+    <!-- Head-up display settings -->
+    <hud>
+      <path>Aircraft/F-5E/Models/Instruments/Hud/default.xml</path>
+      <path>Aircraft/F-5E/Models/Instruments/Hud/NTPS.xml</path>
+      <visibility type="bool">false</visibility>
+      <visibility type="bool">true</visibility>
+    </hud>
+    <instrumentation>
+      <path>Aircraft/F-5E/Systems/instrumentation.xml</path>
+    </instrumentation>
+    <!-- VIEWS -->
+    <view n="0">
+      <name>Pilot view</name>
+      <internal archive="y">true</internal>
+      <config>
+        <!-- x/y/z == (esquerda, direita)/(cima, baixo)/(frente, tras) -->
+        <pitch-offset-deg>-5.0</pitch-offset-deg>
+        <x-offset-m archive="y">-0.0005208333333</x-offset-m>
+        <y-offset-m archive="y">0.9525</y-offset-m>
+        <z-offset-m archive="y">-2.6708333333</z-offset-m>
+      </config>
+    </view>
+    <view n="1">
+      <name>External view</name>
+      <internal archive="y">false</internal>
+    </view>
+    <view n="2">
+      <name>Runway view</name>
+      <internal archive="y">false</internal>
+      <config>
+        <z-offset-m type="double" archive="y">-40.0</z-offset-m>
+        <pitch-offset-deg archive="y"> 12.0</pitch-offset-deg>
+      </config>
+    </view>
+    <view n="3">
+      <internal archive="y">false</internal>
+    </view>
+    <view n="4">
+      <internal archive="y">false</internal>
+    </view>
+    <view n="5">
+      <internal archive="y">false</internal>
+    </view>
+    <view n="6">
+      <internal archive="y">false</internal>
+    </view>
+    <!-- END - VIEWS -->
+    <chase-distance-m>-18</chase-distance-m>
+    <model>
+      <path>Aircraft/F-5E/Models/F-5E.xml</path>
+      <livery>
+        <file type="string">Default</file>
+      </livery>
+      <wings>
+        <file type="string">Default</file>
+      </wings>
+      <turbine>
+        <file type="string">Default</file>
+      </turbine>
+      <fueltk>
+        <file type="string">Default</file>
+      </fueltk>
+      <!-- Add pushback -->
+      <pushback>
+        <kp type="double">100</kp>
+        <ki type="double">25</ki>
+        <kd type="double">0</kd>
+        <position-norm type="double">0</position-norm>
+      </pushback>
+    </model>
+    <flaps>
+      <setting>0.000</setting>
+      <!-- UP -->
+      <setting>0.150</setting>
+      <!-- CR -->
+      <setting>0.500</setting>
+      <!-- M1 -->
+      <setting>0.750</setting>
+      <!-- M2 -->
+      <setting>1.000</setting>
+      <!-- FULL -->
+    </flaps>
+    <!--ai>
+			<scenario>refueling_demo</scenario>
+		</ai-->
+    <!-- turns off GA tower communications -->
+    <ATC>
+      <enabled type="bool">false</enabled>
+    </ATC>
+    <!-- turns off GA traffic -->
+    <ai-traffic>
+      <enabled type="bool">false</enabled>
+    </ai-traffic>
+    <!-- A aircraft help menu -->
+    <help>
+      <title>Northrop F-5E Tiger II</title>
+      <line>Choose your favorite livery using the F-5E menu</line>
+      <key>
+        <name>c</name>
+        <desc>Toggle canopy</desc>
+      </key>
+      <key>
+        <name>C (uppercase)</name>
+        <desc>Catapult Launch</desc>
+      </key>
+      <key>
+        <name>L (upper case) </name>
+        <desc>Engage Carrier Launchbar</desc>
+      </key>
+      <key>
+        <name>n (lower case) </name>
+        <desc>Toggle tailhook</desc>
+      </key>
+      <key>
+        <name>m (lower case) </name>
+        <desc>Nose wheel steering</desc>
+      </key>
+      <key>
+        <name>S (upper case)</name>
+        <desc>Toggle starter valves</desc>
+      </key>
+      <key>
+        <name>Q (upper case)</name>
+        <desc>Cut-Off Fuel of Selected Engines</desc>
+      </key>
+      <key>
+        <name>e (lower case)</name>
+        <desc>Release selected stores / Fire</desc>
+      </key>
+      <key>
+        <name>d (lower case)</name>
+        <desc>Deploy drag 'chute</desc>
+      </key>
+      <key>
+        <name>j (lower case)</name>
+        <desc>Jettison drag 'chute</desc>
+      </key>
+			<key>
+				<name>r</name>
+				<desc>Cycle Radar Ranges</desc>
+			</key>
+      <!--key>
+				<name>1 </name>
+				<desc>Select Stations 1 and 5, deselect others</desc>
+			</key>
+			<key>
+				<name>2 </name>
+				<desc>Select Stations 2 and 4, deselect others</desc>
+			</key>
+			<key>
+				<name>3 </name>
+				<desc>Select Station 3, deselect others</desc>
+			</key>
+			<key>
+				<name>Shift 1 </name>
+				<desc>Select Stations 1 and 5</desc>
+			</key>
+			<key>
+				<name>Shift 2 </name>
+				<desc>Select Stations 2 and 4</desc>
+			</key>
+			<key>
+				<name>Shift 3 </name>
+				<desc>Select Station 3</desc>
+			</key>
+			<key>
+				<name>0 </name>
+				<desc>Deselect All Stations</desc>
+			</key>
+			<key>
+				<name>Ctrl-n</name>
+				<desc>Toggles Radar RWS / TWS AUTO Modes</desc>
+			</key>
+			<key>
+				<name>E</name>
+				<desc>Decrease Radar Range</desc>
+			</key>
+
+			<key>
+				<name>q</name>
+				<desc>Toggles Radar Standby Mode</desc>
+			</key-->
+      <line />
+      <line>How to Start: Start the ignition valves by pressing S (uppercase)</line>
+      <line>Wait N to reach 25% and release the fuel by pressing Q (uppercase).</line>
+      <line>Wait N to reach 60%.</line>
+      <line>How to shutdown: Cut-off the fuel by pressing Q (uppercase)</line>
+      <line>How to take-off from Aircraft Carrier: Start the engines, enable parking brake</line>
+      <line>flaps to maximum, press L (uppercase) to engage the launchbar</line>
+      <line>when ready throttle to maximum and press C (uppercase) to launch the catapult.</line>
+      <line>Speed Limits: VNE: 942knt, Landing Gear: 270knt, Flap 1: 941knt, Flap 2:  917knt, Flap 3: 250knt, Flap 4: 250knt, Flap 5: 200knt.</line>
+      <!--line></line>
+			<line>Standard load: </line>
+			<line>   Station 1:  unused</line>
+			<line>   Station 2:  unused</line>
+			<line>   Station 3:  unused</line>
+			<line>   Station 4:  unused</line>
+			<line>   Station 5:  unused</line-->
+    </help>
+    <!-- Entradas para o menu de apoio para controle da aeronave -->
+    <menubar>
+      <default>
+        <menu n="100">
+          <label>F-5E Tiger II</label>
+          <enabled type="bool">true</enabled>
+          <item>
+            <label>Select Livery</label>
+            <binding>
+              <command>nasal</command>
+              <script>aircraft.livery.dialog.open()</script>
+            </binding>
+          </item>
+    <item>
+	  		<label>Toggle Damage</label>
+	  		<binding>
+	  			<command>nasal</command>
+	  			<script>
+	  				if(getprop("/gear/gear/wow")){
+	  					if(getprop("/payload/armament/msg")){screen.log.write("Multiplayer Damage Off",1,0,0);setprop("/payload/armament/msg",0);}else{screen.log.write("Multiplayer Damage On",1,0,0);setprop("/payload/armament/msg",1);}
+	  				}else{
+	  					screen.log.write("Damage can be toggled only when on the ground!",1,0,0);
+	  				}
+	  			</script>
+	  		</binding>
+	  	</item>
+          <item>
+  
+        <label>Event Log</label>
+        <binding>
+            <command>dialog-show</command>
+            <dialog-name>flightlog</dialog-name>
+        </binding>
+</item>
+          <!--
+					<item>
+						<label>Landing Lights On/Off</label>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/switches/landing-light</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/lighting/landing-lights</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>/sim/sound/switch</property>
+						</binding>
+					</item>
+					<item>
+						<label>Navigation Lights On/Off</label>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/switches/nav-lights</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/lighting/nav-lights</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>/sim/sound/switch</property>
+						</binding>
+					</item>
+					<item>
+						<label>Dorsal Formation Lights On/Off</label>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/lighting/strobe</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/switches/strobe</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>/sim/sound/switch</property>
+						</binding>
+					</item>
+					<item>
+						<label>Beacon Lights On/Off</label>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/lighting/beacon</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/switches/beacon</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>/sim/sound/switch</property>
+						</binding>
+					</item>
+					<item>
+						<label>Taxi Light On/Off</label>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/switches/taxi-lights</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/lighting/taxi-light</property>
+						</binding>
+						<binding>
+							<command>property-toggle</command>
+							<property>/sim/sound/switch</property>
+						</binding>
+					</item>
+					<item>
+						<label>Show/Hide Pilot</label>
+						<binding>
+							<command>property-toggle</command>
+							<property>controls/switches/pilot-body</property>
+						</binding>
+					</item>
+					<item>
+						<label>Parachute Options</label>
+						<binding>
+							<command>nasal</command>
+							<script>
+								var parachute = gui.Dialog.new("sim/gui/dialogs/parachute/dialog", getprop("sim/aircraft-dir") ~ "/Dialogs/ParachuteOpcs.xml");
+								parachute.open();
+							</script>
+						</binding>
+					</item>
+				-->
+          <item>
+            <label>Aircraft Options</label>
+            <binding>
+              <command>nasal</command>
+              <script>
+							var aircraft_dialog = gui.Dialog.new("sim/gui/dialogs/aircraft/dialog", getprop("sim/aircraft-dir") ~ "/Dialogs/AircraftOpcs.xml");
+							aircraft_dialog.open();
+						</script>
+            </binding>
+          </item>
+
+    <item>
+	  		<label>Air To Air Loadout</label>
+	  		<binding>
+	  			<command>nasal</command>
+	  			<script>
+	  			f5e.airtoair();
+	  			</script>
+	  		</binding>
+	  	</item>
+    <item>
+	  		<label>Clean Loadout</label>
+	  		<binding>
+	  			<command>nasal</command>
+	  			<script>
+	  			f5e.cleanload();
+	  			</script>
+	  		</binding>
+	  	</item>
+
+
+          <item>
+	  		<label>Air To Ground Loadout</label>
+	  		<binding>
+	  			<command>nasal</command>
+	  			<script>
+	  			f5e.airtognd();
+	  			</script>
+	  		</binding>
+	  	</item>
+        </menu>
+      </default>
+    </menubar>
+    <rendering>
+      <redout>
+        <parameters>
+          <blackout-onset-g>15.0</blackout-onset-g>
+          <blackout-complete-g>15.0</blackout-complete-g>
+        </parameters>
+      </redout>
+      <refl_correction type="string">0</refl_correction>
+      <refl-type>1.0</refl-type>
+      <fresnel-factor>0.6</fresnel-factor>
+    </rendering>
+
+<weight n="0">
+      <name>pylon1</name>
+      <weight-lb type="double"> 0 </weight-lb>
+      <selected>none</selected>
+      <offsets>
+    <x-m type="double"> 1.16309    </x-m>
+    <y-m type="double"> -4.24773  </y-m>
+    <z-m type="double"> -0.0566405</z-m>
+      </offsets>
+
+    </weight>
+
+    <weight n="1">
+      <name>pylon2</name>
+      <weight-lb type="double"> 0 </weight-lb>
+      <selected>none</selected>
+      <offsets>
+    <x-m type="double"> 1.16309     </x-m>
+    <y-m type="double"> -4.24773   </y-m>
+    <z-m type="double"> -0.0566405 </z-m>
+      </offsets>
+
+    </weight>
+
+    <weight n="2">
+      <name>pylon3</name>
+      <tank>2</tank>
+      <weight-lb type="double"> 0 </weight-lb>
+      <offsets>
+          <x-m type="double">1.16309   </x-m>
+          <y-m type="double">-4.24773  </y-m>
+          <z-m type="double">-0.0566405</z-m>
+      </offsets>
+      <selected>none</selected>
+
+    </weight>
+
+    <weight n="3">
+      <name>pylon4</name>
+      <weight-lb type="double"> 0 </weight-lb>
+      <selected>none</selected>
+      <offsets>
+    <x-m type="double">0 </x-m>
+    <y-m type="double">0 </y-m>
+    <z-m type="double">-0.5</z-m>
+      </offsets>
+    </weight>
+
+    <weight n="4">
+      <name>pylon5</name>
+      <weight-lb type="double"> 0 </weight-lb>
+      <selected>none</selected>
+      <offsets>
+          <x-m type="double">1.16309    </x-m>
+          <y-m type="double"> 4.24773   </y-m>
+          <z-m type="double"> -0.0566405 </z-m>
+      </offsets>
+    </weight>
+
+    <weight n="5">
+      <name>pylon6</name>
+      <weight-lb type="double"> 0 </weight-lb>
+      <selected>none</selected>
+      <offsets>
+    <x-m type="double">1.16309     </x-m>
+    <y-m type="double"> 4.24773    </y-m>
+    <z-m type="double"> -0.0566405</z-m>
+      </offsets>
+    </weight>
+
+        <weight n="6">
+      <name>pylon7</name>
+      <weight-lb type="double"> 0 </weight-lb>
+      <selected>none</selected>
+      <offsets>
+    <x-m type="double">1.16309     </x-m>
+    <y-m type="double"> 4.24773    </y-m>
+    <z-m type="double"> -0.0566405</z-m>
+      </offsets>
+    </weight>
+
+  </sim>
+  <!-- END OF SIM -->
+  <!--Switches-->
+
+  <switches>
+      <mstarmcover type="int">0</mstarmcover>
+
+  </switches>
+
+
+
+
+<!--PAYLOAD-->
+
+
+<payload>
+ <d-config>
+       <full_damage_dist_m type="double">1</full_damage_dist_m>
+        <use_hitpoints_instead_of_failure_modes_bool type="bool">true</use_hitpoints_instead_of_failure_modes_bool>
+        <hp_max type="double">100</hp_max>
+        <hitable_by_air_munitions type="bool">true</hitable_by_air_munitions>
+        <hitable_by_cannon type="bool">true</hitable_by_cannon>
+        <is_fleet type="bool">false</is_fleet>
+        <rwr_to_screen type="bool">true</rwr_to_screen>
+        <rwr_audio_extended type="bool">false</rwr_audio_extended>
+        <tacview_supported type="bool">false</tacview_supported>
+        <m28_auto type="bool">false</m28_auto>
+        <mlw_max type="double">0</mlw_max>
+        <auto_flare_caller type="bool">false</auto_flare_caller>
+         </d-config>
+<armament>
+	<enable-craters type="bool">true</enable-craters>
+	<MLW-bearing type="double">0</MLW-bearing>
+	<MLW-count type="int">0</MLW-count>
+	<MLW-launcher type="string"></MLW-launcher>
+	<MAW-bearing type="double">0</MAW-bearing>
+	<MAW-active type="bool">false</MAW-active>
+        <MAW-semiactive type="bool">false</MAW-semiactive>
+        <msg type="bool">true</msg>
+	<spike type="bool">false</spike>
+        <models type="string">Aircraft/F-5E/Models/emesary/</models>
+
+</armament>
+</payload>
+
+  <systems>
+    <refuel>
+      <type>probe</type>
+      <serviceable type="bool">true</serviceable>
+      <max-fuel-transfer-lbs-min>3000</max-fuel-transfer-lbs-min>
+      <offset-x-m>0</offset-x-m>
+      <offset-y-m>0</offset-y-m>
+      <offset-z-m>0</offset-z-m>
+    </refuel>
+  </systems>
+  <consumables>
+    <fuel>
+      <tank n="0">
+        <level-gal_us archive="y">303.5</level-gal_us>
+      </tank>
+      <tank n="1">
+        <level-gal_us archive="y">221.2</level-gal_us>
+      </tank>
+      <tank n="2">
+        <level-gal_us archive="y">165.6</level-gal_us>
+      </tank>
+    </fuel>
+  </consumables>
+  <controls>
+
+<armament>
+<pos>
+<lat type="float">0</lat>
+<lon type="float">0</lon>
+<alt type="float">0</alt>
+<hdg type="float">0</hdg>
+<ptch type="float">0</ptch>
+<speed type="float">0</speed>
+</pos>
+
+
+<status type="int">0</status>
+
+
+
+
+      <missile-trigger type="float">0</missile-trigger>
+
+<rdt type="int">0</rdt> <!--Right Drop Tank Show/Hide-->
+<ldt type="int">0</ldt> <!--Left Drop Tank Show/Hide-->
+<extpylons1 type="int">0</extpylons1> <!--External Pylons for droptanks Show/Hide-->
+<extpylons2 type="int">0</extpylons2> 
+<extpylons3 type="int">0</extpylons3> 
+<extpylons4 type="int">0</extpylons4> 
+<extpylons5 type="int">0</extpylons5> 
+<extpylons6 type="int">0</extpylons6> 
+<extpylons type="int">0</extpylons> 
+    <!--
+      note :
+        Missile property. the value here doesn't really count, beacause it's reloaded
+        by a Nasal file Loading_missiles.nas for each missile. Anyway this is nessecary for variable declaration
+    -->
+    <selected-weapon-digit type="int">0</selected-weapon-digit>
+
+    <missile>
+<eject>
+      <current-pylon type="int"> 0 </current-pylon>
+</eject>
+      <flareres type="double"> 0.80 </flareres>
+      <name>None_press_m</name>
+      <type-id type="int">57</type-id>
+      <address>Aircraft/SU-27SK/Models/Stores/Missiles/R-27R/R-27R.xml</address>
+      <addressNoSmoke>Aircraft/SU-27SK/Models/Stores/Missiles/R-27R/R-27R.xml</addressNoSmoke>
+      <addressExplosion>Aircraft/SU-27SK/Models/Effects/MissileExplosion/explosion.xml</addressExplosion>
+      <count type="int">0</count>
+      <nearest-target type="int"> -1 </nearest-target>
+      <sound-on-off type="bool">false</sound-on-off>
+      <sound-volume type="double"> 0.12 </sound-volume>
+      <target-range-nm type="double"> 0 </target-range-nm>
+      <max-detection-rng-nm type="int"> 45 </max-detection-rng-nm>
+      <!-- ' not real impact yet-->
+      <fov-deg type="int"> 25 </fov-deg>
+      <!-- ' seeker optical FOV -->
+      <detection-fov-deg type="int"> 60 </detection-fov-deg>
+      <!-- ' search pattern diameter (rosette scan) -->
+      <track-max-deg type="int"> 110 </track-max-deg>
+      <!-- ' seeker max total angular rotation -->
+      <max-g type="int"> 100 </max-g>
+      <!-- ' in turn -->
+      <thrust-lbs type="double"> 300 </thrust-lbs>
+      <!-- ' guess -->
+      <thrust-duration-sec type="int"> 30 </thrust-duration-sec>
+      <!-- ' Mk.36 Mod.7,8 -->
+      <weight-launch-lbs> 216 </weight-launch-lbs>
+      <weight-warhead-lbs> 30 </weight-warhead-lbs>
+      <drag-coeff type="double"> 0.05 </drag-coeff>
+      <!-- ' guess - original 0.05-->
+      <drag-area type="double"> 0.043 </drag-area>
+      <!-- ' sq ft -->
+      <maxExplosionRange type="int"> 200 </maxExplosionRange>
+      <!--
+        note :
+          due to the code, more the speed is important, more we need to have this
+          figure high
+      -->
+      <maxspeed type="double"> 4 </maxspeed>
+      <!-- ' in Mach -->
+      <life> 60 </life>
+      <sdspeed> 60 </sdspeed>
+      <!--
+        note :
+          "Fox1" for guided by the aircraft radar (semi active) AIM7,
+          "Fox2" for infrared AIM9,
+          "Fox3" for intern missile Radar AIM120, AIM54, A/G air to ground
+      -->
+      <fox>Fox 2</fox>
+
+      <chute>0</chute>
+      <!--
+        note :
+          if the missile fall before thrust start or if there is some kind of "rail"
+      -->
+      <rail type="bool">true</rail>
+      <!--
+        note :
+          for cruise missile, in feet.0 is off.below 10000 feet is terrain following
+      -->
+      <cruise_alt type="int"> 0 </cruise_alt>
+      <current-pylon type="int"> 0 </current-pylon>
+    </missile>
+    
+
+        <pylonswitch-1 type="int">0</pylonswitch-1>  
+        <pylonswitch-2 type="int">0</pylonswitch-2>  
+        <pylonswitch-3 type="int">0</pylonswitch-3>  
+
+        <pylonswitch-4 type="int">0</pylonswitch-4> 
+
+        <pylonswitch-5 type="int">0</pylonswitch-5>  
+        <pylonswitch-6 type="int">0</pylonswitch-6>  
+        <pylonswitch-7 type="int">0</pylonswitch-7>  
+
+        <bombarm type="int">0</bombarm>  
+
+
+    <selected-weapon>Aim-9M</selected-weapon>
+    <trigger type="bool">false</trigger>
+    <!-- 0 = Camera, 1 = Off 2 = Armed and camera -->
+        <store type="int">0</store>    
+        <master-arm-int type="int">1</master-arm-int>
+    <master-arm type="bool">true</master-arm>
+    <!-- ' 0=OFF, 1=GUN, 2=A/A, 3=A/G -->
+    <stick-selector type="int">2</stick-selector>
+    <position-norm type="int">1</position-norm>
+
+    <station n="0">
+      <release type="bool">true</release>
+    </station>
+    
+    <station n="1">
+      <release type="bool">true</release>
+    </station>
+    
+    <station n="2">
+      <release type="bool">true</release>
+    </station>
+    
+    <station n="3">
+      <release type="bool">true</release>
+    </station>
+    
+    <station n="4">
+      <release type="bool">true</release>
+    </station>
+    
+    <station n="5">
+      <release type="bool">true</release>
+    </station>
+    
+    <station n="6">
+      <release type="bool">true</release>
+    </station>
+
+    </armament>
+
+
+    <flight>
+      <flaps>0.0</flaps>
+      <elevator-trim>-0.2</elevator-trim>
+    </flight>
+    <gear>
+      <brake-parking type="bool">1</brake-parking>
+    </gear>
+    <fuel>
+      <qty-selector type="int">1</qty-selector>
+      <external-transfer type="bool">true</external-transfer>
+    </fuel>
+    <lighting>
+      <instruments-norm type="double">0.8</instruments-norm>
+      <landing-lights type="bool">false</landing-lights>
+      <beacon type="bool">false</beacon>
+      <strobe type="bool">false</strobe>
+      <nav-lights type="bool">false</nav-lights>
+      <cabin-lights type="bool">false</cabin-lights>
+      <wing-lights type="bool">false</wing-lights>
+      <taxi-light type="bool">false</taxi-light>
+      <instrument-lights type="bool">false</instrument-lights>
+    </lighting>
+    <switches>
+      <flashing-beacon type="bool">false</flashing-beacon>
+      <landing-light type="bool">false</landing-light>
+      <beacon type="bool">false</beacon>
+      <strobe type="bool">false</strobe>
+      <strobe-lights type="bool">false</strobe-lights>
+      <nav-lights type="bool">false</nav-lights>
+      <taxi-lights type="bool">false</taxi-lights>
+    </switches>
+
+  </controls>
+  <engines>
+    <engine n="0">
+      <running>false</running>
+    </engine>
+    <engine n="1">
+      <running>false</running>
+    </engine>
+  </engines>
+  <!-- custom keyboard -->
+  <input>
+    <keyboard>
+
+    			 <key n="113">
+        			<name>q</name>
+        			<desc>flares</desc>
+      <binding>
+     <command>nasal</command>
+ <script>setprop("/ai/submodels/submodel/flare-release",1);f5e.flares();damage.flare_released();settimer(func{setprop("/ai/submodels/submodel/flare-release",0);},0.1)</script>
+      </binding>
+  <binding>
+   <command>property-toggle</command>
+   <property>controls/flare</property>
+  </binding>
+    			</key>
+
+
+ <key n="109">
+  <name>m</name>
+  <desc>Cycle selected WCS AA weapon</desc>
+  <binding>
+ <command>property-cycle</command>
+ <property>controls/armament/selected-weapon</property>
+ <value>Aim-9M</value>
+ <value>Aim-120</value>
+
+</binding>
+  <binding>
+ <command>property-cycle</command>
+ <property>controls/armament/selected-weapon-digit</property>
+ <value>1</value>
+ <value>2</value>
+</binding>
+  <binding><command>nasal</command><script>screen.log.write("Selected " ~ getprop("controls/armament/selected-weapon"),0.5,0.5,1);</script></binding>
+
+      <binding><command>nasal</command><script>setprop("/controls/missile", 3)</script></binding>
+ </key> 
+
+
+      <key n="81">
+        <name>Shift-Q</name>
+        <desc>Fuel Cutoff Switch or Lever.</desc>
+        <binding>
+          <condition>
+            <property>/sim/input/selected/engine[0]</property>
+          </condition>
+          <command>property-toggle</command>
+          <property>/controls/engines/engine[0]/cutoff</property>
+        </binding>
+        <binding>
+          <condition>
+            <property>/sim/input/selected/engine[1]</property>
+          </condition>
+          <command>property-toggle</command>
+          <property>/controls/engines/engine[1]/cutoff</property>
+        </binding>
+      </key>
+      <key n="108">
+        <name>l</name>
+        <desc>extend nose gear strut</desc>
+        <binding>
+          <command>property-toggle</command>
+          <property>fdm/jsbsim/systems/nose_lift/strut-cmd</property>
+        </binding>
+      </key>
+      <key n="109">
+        <name>m</name>
+        <desc>engage nose wheel steering</desc>
+        <binding>
+          <command>property-assign</command>
+          <property>fdm/jsbsim/systems/NWS/engaged</property>
+          <value>1</value>
+        </binding>
+        <mod-up>
+          <binding>
+            <command>property-assign</command>
+            <property>fdm/jsbsim/systems/NWS/engaged</property>
+            <value>0</value>
+          </binding>
+        </mod-up>
+      </key>
+      <key n="99">
+        <name>c</name>
+        <desc>toggle canopy</desc>
+        <binding>
+          <command>property-toggle</command>
+          <property>fdm/jsbsim/systems/canopy/command</property>
+        </binding>
+      </key>
+      <key n="100">
+        <name>d</name>
+        <desc>Deploy braking chute</desc>
+        <binding>
+          <condition>
+            <property>/controls/switches/infinit-para</property>
+          </condition>
+          <command>property-assign</command>
+          <property>controls/flight/chute_jettisoned</property>
+          <value type="int">0</value>
+        </binding>
+        <binding>
+          <command>property-assign</command>
+          <property>fdm/jsbsim/systems/chute/deploy</property>
+          <value type="int">1</value>
+        </binding>
+      </key>
+      <key n="106">
+        <name>j</name>
+        <desc>jettison braking chute</desc>
+        <binding>
+          <command>property-assign</command>
+          <property>fdm/jsbsim/systems/chute/deploy</property>
+          <value type="int">0</value>
+        </binding>
+        <binding>
+          <command>property-assign</command>
+          <property>controls/flight/chute_jettisoned</property>
+          <value type="int">1</value>
+        </binding>
+      </key>
+      <key n="110">
+        <name>n</name>
+        <desc>Toggle tailhook.</desc>
+        <binding>
+          <command>property-toggle</command>
+          <property>fdm/jsbsim/systems/hook/tailhook-cmd-norm</property>
+        </binding>
+        <binding>
+          <command>property-toggle</command>
+          <property>/controls/gear/tailhook</property>
+        </binding>
+      </key>
+      <key n="67">
+        <name>C</name>
+        <desc>Catapult Launch Command.</desc>
+        <binding>
+          <command>nasal</command>
+          <script>
+					if (getprop("fdm/jsbsim/systems/holdback/holdback-cmd"))
+					{
+					print("Catapult launch");
+					setprop("/sim/screen/white", "Catapult Launch");
+					setprop("fdm/jsbsim/systems/catapult/cat-launch-cmd",1);
+					setprop("fdm/jsbsim/systems/holdback/holdback-cmd",0);
+
+					# catapult force in pounds
+					var magnitude = 999999;
+					setprop("/controls/gear/brake-parking",0);
+					var launchRunning = 1;
+					var launch = func {
+						if (launchRunning) {
+							if (magnitude == 0){
+								launchRunning = 0;
+							}
+							setprop("/fdm/jsbsim/external_reactions/catapult/magnitude",magnitude);
+							magnitude = 0;
+
+							# time on catapult: 1/10 = 0.1 second
+							settimer(launch, 0.1);
+						}
+					}
+					launch();
+
+					}
+					else
+					{
+					}
+				</script>
+        </binding>
+      </key>
+      <key n="76">
+        <name>L</name>
+        <desc>Launch-bar engage.</desc>
+        <binding>
+          <command>nasal</command>
+          <script>
+					if (getprop("fdm/jsbsim/systems/holdback/holdback-cmd"))
+					{
+					print("Disengage launchbar");
+					setprop("/sim/screen/white", "Disengage launchbar");
+					setprop("fdm/jsbsim/systems/catapult/cat-launch-cmd",0);
+					setprop("fdm/jsbsim/systems/holdback/holdback-cmd",0);
+					#setprop("/controls/gear/brake-parking",1);
+					}
+					else
+					{
+					print("Engage launchbar");
+					setprop("/sim/screen/white", "Engage launchbar");
+					setprop("fdm/jsbsim/systems/catapult/cat-launch-cmd",0);
+					setprop("fdm/jsbsim/systems/holdback/holdback-cmd",1);
+					#setprop("/controls/gear/brake-parking",0);
+					}
+				</script>
+        </binding>
+      </key>
+      <key n="83">
+        <name>S</name>
+        <desc>Toggle starter valves.</desc>
+        <binding>
+          <command>property-toggle</command>
+          <property>controls/engines/engine[0]/starter</property>
+        </binding>
+        <binding>
+          <command>property-toggle</command>
+          <property>controls/engines/engine[1]/starter</property>
+        </binding>
+      </key>
+      <key n="101">
+        <name>e</name>
+        <desc>Gun Trigger</desc>
+        <condition>
+          <property>/gear/gear[0]/wow</property>
+          <property>/gear/gear[1]/wow</property>
+          <property>/gear/gear[2]/wow</property>
+        </condition>
+        <binding>
+          <command>nasal</command>
+          <script>guns.fire_gun()</script>
+        </binding>
+        <mod-up>
+          <binding>
+            <command>nasal</command>
+            <script>guns.stop_gun()</script>
+          </binding>
+        </mod-up>
+      </key>
+
+
+<key n="101">
+  <name>e</name>
+  <desc>Fire selected WCS weapon</desc>
+  <binding>
+    <command>nasal</command>
+    <script>guns.fire_MG(1);</script>
+  </binding>
+    <binding>
+   <command>property-toggle</command>
+   <property>controls/missile</property>
+  </binding>
+
+  <mod-up>
+    <binding>
+      <command>nasal</command>
+      <script>guns.stopFiring();</script>
+    </binding>
+    <binding>
+      <command>nasal</command>
+      <script>setprop("/controls/armament/missile-trigger", 0);</script>
+    </binding>
+  </mod-up>
+ </key>
+
+
+<key n="119">
+  <name>w</name>
+  <desc>Cycle Gun/Missile</desc>
+  <binding>
+ <command>property-cycle</command>
+ <property>controls/armament/stick-selector</property> <!--Working!! :D-->
+ <value>1</value>
+ <value>2</value>
+</binding>
+ </key> 	
+
+	 <key n="114">
+  <name>r</name>
+  <desc>Switch Radar Range</desc>
+  <binding>
+ <command>nasal</command>
+ <script>radar.switch_distance();screen.log.write("Radar Range: " ~ f5e.myRadar.rangeTab[radar.rangeIndex] ~ "nm.",1,1,0);</script>
+</binding>
+ </key> 
+<key n="121">
+  <name>y</name>
+  <desc>select target</desc>
+  <binding>
+ <command>nasal</command>
+ <script>radar.next_Target_Index();</script>
+</binding>
+ </key> 
+
+      <!--key n="101">
+			<name>e</name>
+			<desc>Release selected store(s)</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/release</property>
+				<value>1</value>
+			</binding>
+			<mod-up>
+				<binding>
+					<command>property-assign</command>
+					<property>fdm/jsbsim/systems/armament/release</property>
+					<value>0</value> 
+				</binding>
+			</mod-up>
+		</key-->
+      <!--key n="48">
+			<name>0</name>
+			<desc>De-select All Stations</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station1/selected</property>
+				<value type="int">0</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station2/selected</property>
+				<value type="int">0</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station3/selected</property>
+				<value type="int">0</value>
+			</binding>
+		</key>
+
+		<key n="49">
+			<name>1</name>
+			<desc>Select Stations 1 and 5 exclusively</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station1/selected</property>
+				<value type="int">1</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station2/selected</property>
+				<value type="int">0</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station3/selected</property>
+				<value type="int">0</value>
+			</binding>
+		</key>
+
+		<key n="50">
+			<name>2</name>
+			<desc>Select Stations 2 and 4 exclusively</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station1/selected</property>
+				<value type="int">0</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station2/selected</property>
+				<value type="int">1</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station3/selected</property>
+				<value type="int">0</value>
+			</binding>
+		</key>
+
+		<key n="51">
+			<name>3</name>
+			<desc>Select Station 3 exclusively</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station1/selected</property>
+				<value type="int">0</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station2/selected</property>
+				<value type="int">0</value>
+			</binding>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station3/selected</property>
+				<value type="int">1</value>
+			</binding>
+		</key>
+
+		<key n="33">
+			<name>Shift 1</name>
+			<desc>Add Station 1</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station1/selected</property>
+				<value type="int">1</value>
+			</binding>
+		</key>
+
+		<key n="64">
+			<name>Shift 2</name>
+			<desc>Add Station 2</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station2/selected</property>
+				<value type="int">1</value>
+			</binding>
+		</key>
+
+		<key n="35">
+			<name>Shift 3</name>
+			<desc>Add Station 3</desc>
+			<binding>
+				<command>property-assign</command>
+				<property>fdm/jsbsim/systems/armament/station3/selected</property>
+				<value type="int">1</value>
+			</binding>
+		</key-->
+      <!-- Radar test code -->
+      <!-- key n="14">
+			<name>Ctrl-n</name>
+			<desc>Toggles Radar RWS / TWS AUTO Modes</desc>
+			<binding>
+				<command>nasal</command>
+				<script>radar.radar_mode_toggle()</script>
+			</binding>
+		</key>
+		<key n="69">
+			<name>E</name>
+			<desc>Decrease Radar Range</desc>
+			<binding>
+				<command>nasal</command>
+				<script>radar.radar_range_control(-1);</script>
+			</binding>
+		</key>
+		<key n="82">
+			<name>R</name>
+			<desc>Increase Radar Range</desc>
+			<binding>
+				<command>nasal</command>
+				<script>radar.radar_range_control(1);</script>
+			</binding>
+		</key>
+		<key n="113">
+			<name>q</name>
+			<desc>Toggle radar standby mode</desc>
+			<binding>
+				<command>property-toggle</command>
+				<property>instrumentation/radar/radar-standby</property>
+			</binding>
+		</key-->
+    </keyboard>
+  </input>
+  <fdm>
+    <jsbsim>
+      <systems>
+        <dump>
+          <armed type="double">0</armed>
+        </dump>
+        <hook>
+          <tailhook-cmd-norm type="double">0</tailhook-cmd-norm>
+        </hook>
+        <NWS>
+          <engaged type="double">0</engaged>
+        </NWS>
+        <nose_lift>
+          <strut-cmd type="double">0</strut-cmd>
+        </nose_lift>
+        <radar>
+          <range type="int">40</range>
+        </radar>
+        <armament>
+          <station1>
+            <selected type="int">0</selected>
+          </station1>
+          <station2>
+            <selected type="int">0</selected>
+          </station2>
+          <station3>
+            <selected type="int">1</selected>
+          </station3>
+          <station4>
+            <selected type="int">0</selected>
+          </station4>
+          <station5>
+            <selected type="int">0</selected>
+          </station5>
+          <bomb1>
+            <released type="double">0</released>
+          </bomb1>
+          <bomb2>
+            <released type="double">0</released>
+          </bomb2>
+          <bomb3>
+            <released type="double">0</released>
+          </bomb3>
+          <bomb4>
+            <released type="double">0</released>
+          </bomb4>
+          <bomb5>
+            <released type="double">0</released>
+          </bomb5>
+          <bomb6>
+            <released type="double">0</released>
+          </bomb6>
+        </armament>
+        <canopy>
+          <command type="double">0</command>
+          <position type="double">0</position>
+        </canopy>
+      </systems>
+    </jsbsim>
+  </fdm>
+  <instrumentation>
+  
+
+  <radar>
+
+  <range type="int" archive="y">40</range>
+  <range-factor type="double" archive="n">0.001888</range-factor>
+  <minimized type="bool" archive="y">false</minimized>
+  <selected type="int">2</selected>
+  <lock type="int">0</lock>
+  <threat-spotted type="int">0</threat-spotted> <!--for lockhelper.nas-->
+      <!-- inicio en pruebas -->
+  <enabled type="bool">0</enabled>
+  <grid type="bool">1</grid>
+  <az-field type="double">120</az-field>
+  <range type="double">150</range>
+  <range-selected type="double">50</range-selected>
+  <radar2-range type="double">150</radar2-range>
+  <display-rdr type="bool">true</display-rdr>
+  <radar-standby type="int">0</radar-standby>
+<mode>
+  <rws type="bool">true</rws>
+  <tws-auto type="bool">false</tws-auto>
+    <main type="int">0</main> <!--0 TWS 1 RWS 2 Custom-->
+</mode>
+
+</radar> 
+
+
+  <radar2>
+	<lockmarker type="double">0</lockmarker>
+   <sweep-width-m type="double">0.0844</sweep-width-m>
+   <range-width-m type="double">0.0846</range-width-m>
+   <radius-ppi-display-m type="double">0.0846</radius-ppi-display-m>
+   <hud-eye-dist-m type="double">0.6705</hud-eye-dist-m>
+   <hud-radius-m type="double">0.071</hud-radius-m>
+   <sweep-speed type="double">1.5</sweep-speed>
+   <!--RWS Mode to start-->
+   <sweep-display-width type="double">0.0846</sweep-display-width>
+   <hud>
+    <target type="bool">1</target>
+   </hud>
+   <targets>
+    <aircraft n="0">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+    <aircraft n="1">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+    <aircraft n="2">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+    <aircraft n="3">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+    <aircraft n="4">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+    <aircraft n="5">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+    <aircraft n="6">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+    <aircraft n="7">
+      <display type="bool">1</display>
+      <x-shift type="double"/>
+      <y-shift type="double"/>
+      <rotation type="double"/>
+      <closure-last-time type="double"/>
+    </aircraft>
+   </targets>
+  </radar2>
+
+<!--Datalink-->
+        <datalink>
+            <data type="int">0</data>
+            <power type="bool">true</power>
+            <channel type="int">9090</channel>
+            <power_prop type="string">/instrumentation/datalink/power</power_prop>
+            <channel_prop type="string">instrumentation/datalink/channel</channel_prop>
+            <receive_period type="double">1</receive_period>
+        </datalink>
+
+
+
+    <marker-beacon>
+      <volume type="double" archive="y">0.0</volume>
+    </marker-beacon>
+    <rdmi-mode type="int">0</rdmi-mode>
+    <!-- 0=TAC, 1=VOR, 2=ADF -->
+    <!-- RADAR code test -->
+    <radar>
+      <range type="int">40</range>
+    </radar>
+    <rwr>
+      <display-lighting-intens type="double">0.4</display-lighting-intens>
+      <symbology-lighting-intens type="double">1</symbology-lighting-intens>
+    </rwr>
+    <ecm>
+      <on-off type="bool">true</on-off>
+    </ecm>
+  </instrumentation>
+
+  <sam>
+            <damage type="int">1</damage>
+          </sam>
+  <nasal>
+
+    <!-- <canopy>
+			<file>Aircraft/F-5E/Nasal/canopy.nas</file>
+		</canopy> -->
+    <!--<pilot_g>
+			<file>Aircraft/F-5E/Nasal/pilot-g.nas</file>
+		</pilot_g>
+		<aar>
+			<file>Aircraft/F-5E/Nasal/aar.nas</file>
+		</aar>-->
+    <livery>
+      <file>Aircraft/F-5E/Nasal/livery.nas</file>
+    </livery>
+    <guns>
+      <file>Aircraft/F-5E/Nasal/weapons.nas</file>
+    </guns>
+<notifications>
+            <file>Aircraft/F-5E/Nasal/ArmamentNotification.nas</file>
+            <file>Aircraft/F-5E/Nasal/GeoBridgedTransmitter.nas</file>
+        </notifications>
+         <vector>
+            <file>Aircraft/F-5E/Nasal/vector.nas</file>
+        </vector>
+        <damage>
+            <file>Aircraft/F-5E/Nasal/damage.nas</file>
+        </damage>
+
+
+		<radar>
+			<file>Aircraft/F-5E/nasal/radar2.nas</file>
+		</radar>
+    <f5e>
+      <file>Aircraft/F-5E/Nasal/f5e.nas</file>
+    </f5e>
+    <!--
+		<limits>
+			<file>Aircraft/F-5E/Nasal/limits.nas</file>
+		</limits>
+	-->
+    <aar>
+	  	<file>Aircraft/Generic/aar.nas</file>
+	  </aar>
+    <!-->
+		<walk>
+			<file>Aircraft/F-5E/Nasal/walk.nas</file>
+		</walk>
+		<chronograph>
+			<file>Aircraft/F-5E/Nasal/chronograph.nas</file>
+		</chronograph>
+		<radar>
+			<file>Aircraft/Instruments-3d/radar2/radar2.nas</file>
+		</radar>
+		<radardist>
+			<file>Aircraft/Instruments-3d/radardist/radardist.nas</file>
+		</radardist>-->
+
+    <missile>
+      <file>Aircraft/F-5E/Nasal/weapons/missile.nas</file>
+      <file>Aircraft/F-5E/Nasal/weapons/Loading_Missiles.nas</file>
+      <file>Aircraft/F-5E/Nasal/weapons/missile_GroundTargeting.nas</file>
+    </missile>
+    <misc>
+      <file>Aircraft/F-5E/Nasal/misc.nas</file>
+    </misc>
+    <m2000_load>
+      <file>Aircraft/F-5E/Nasal/weapons/ext_stores.nas</file>
+    </m2000_load>
+  </nasal>
+  <limits>
+    <max-flap-extension-speed>
+      <flaps>0.100</flaps>
+      <speed>941</speed>
+    </max-flap-extension-speed>
+    <max-flap-extension-speed>
+      <flaps>0.151</flaps>
+      <speed>917</speed>
+    </max-flap-extension-speed>
+    <max-flap-extension-speed>
+      <flaps>0.490</flaps>
+      <speed>250</speed>
+    </max-flap-extension-speed>
+    <max-flap-extension-speed>
+      <flaps>0.700</flaps>
+      <speed>250</speed>
+    </max-flap-extension-speed>
+    <max-flap-extension-speed>
+      <flaps>1.000</flaps>
+      <speed>200</speed>
+    </max-flap-extension-speed>
+    <vne>941</vne>
+    <max-gear-extension-speed>270</max-gear-extension-speed>
+    <max-positive-g>7.33</max-positive-g>
+    <max-negative-g>-3.00</max-negative-g>
+  </limits>
+  <F-5E>
+    <glass-reflect>
+      <correction type="float">1</correction>
+      <fresnel type="float">.1</fresnel>
+      <rainbow type="float">.6</rainbow>
+      <noise type="float">0</noise>
+      <dynamic type="int">1</dynamic>
+    </glass-reflect>
+  </F-5E>
+</PropertyList>
