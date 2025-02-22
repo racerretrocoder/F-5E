@@ -5,18 +5,43 @@
  <path>clock.ac</path>
 
  <animation>
-  <type>material</type>
+    <object-name>carcaca</object-name>
+    <object-name>disk</object-name>
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/flood-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+	      </animation>
+
+  <animation>
   <object-name>Face</object-name>
   <object-name>SecondHand</object-name>
   <object-name>MinuteHand</object-name>
   <object-name>HourHand</object-name>
-  <emission>
-   <red>1.0</red>
-   <green>0.2</green>
-   <blue>0.0</blue>
-   <factor-prop>/sim/model//material/instruments/factor</factor-prop>
-  </emission>
- </animation>
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+  </animation>
+
+ <animation>
+    <object-name>mount</object-name>
+
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/flood-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+	      </animation>
+
 
  <animation>
   <type>rotate</type>

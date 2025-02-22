@@ -1312,6 +1312,7 @@ next_Target_Index = func(){
         
         screen.log.write("Radar: Locked "~tgts_list[Target_Index].Callsign.getValue(),1,1,0);
                     setprop("instrumentation/radar/lock", 1);
+                    setprop("instrumentation/radar/lock2", 1);
     }
 }
 

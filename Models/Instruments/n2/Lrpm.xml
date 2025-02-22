@@ -2,6 +2,12 @@
 <PropertyList>
 
  <path>n1.ac</path>
+
+
+ 	<effect>
+      <inherits-from>Effects/model-transparent</inherits-from>
+       <object-name>face</object-name>
+   </effect>
     <animation>
     <type>rotate</type>
     <object-name>bigneedle</object-name>
@@ -33,10 +39,10 @@
    <object-name>face</object-name>
    <type>material</type>
     <emission> 
-      <factor-prop>/controls/lighting/instruments-norm</factor-prop>
-        <red>0.45</red>
-        <green>0.34</green>
-        <blue>0.18</blue>
+      <factor-prop>/controls/lighting/enginstr-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
       </emission>
   </animation>
 

@@ -75,15 +75,17 @@ David Culp,  davidculp2@comcast.net
         <!-- Pilot Body -->
         <int n="19" type="int">0</int>
         <!-- Tank Extra -->
+        <float n="5" type="float">0</float>
+        <float n="8" type="float">0</float>
       </generic>
     </multiplay>
-    <!-- Head-up display settings -->
+    <!-- Head-up display settings 
     <hud>
       <path>Aircraft/F-5E/Models/Instruments/Hud/default.xml</path>
       <path>Aircraft/F-5E/Models/Instruments/Hud/NTPS.xml</path>
       <visibility type="bool">false</visibility>
       <visibility type="bool">true</visibility>
-    </hud>
+    </hud>-->
     <instrumentation>
       <path>Aircraft/F-5E/Systems/instrumentation.xml</path>
     </instrumentation>
@@ -558,8 +560,8 @@ David Culp,  davidculp2@comcast.net
 <payload>
  <d-config>
        <full_damage_dist_m type="double">1</full_damage_dist_m>
-        <use_hitpoints_instead_of_failure_modes_bool type="bool">true</use_hitpoints_instead_of_failure_modes_bool>
-        <hp_max type="double">100</hp_max>
+        <use_hitpoints_instead_of_failure_modes_bool type="bool">false</use_hitpoints_instead_of_failure_modes_bool>
+        <hp_max type="double">120</hp_max>
         <hitable_by_air_munitions type="bool">true</hitable_by_air_munitions>
         <hitable_by_cannon type="bool">true</hitable_by_cannon>
         <is_fleet type="bool">false</is_fleet>
@@ -619,7 +621,51 @@ David Culp,  davidculp2@comcast.net
 <ptch type="float">0</ptch>
 <speed type="float">0</speed>
 </pos>
-
+<gunsight>		
+		<!-- gunsight computer parameters -->
+        
+        <!-- start/stop the sight computer
+       	     the computer will be reinitialized if the power is cycled -->	
+        <sightmode type="int">0</sightmode>		
+        <computer-on type="int">0</computer-on>			 	
+        <!-- offset of guns below sight line in feet -->		
+		<z-offsetFeet type="float">3.125</z-offsetFeet>
+		<!-- average lateral offset of guns in feet relative to sight line -->
+        <y-offsetFeet type="float">0.0</y-offsetFeet>
+		<!-- elevation of guns relative to alpha in degrees -->
+        <gunElevationDegrees type="float">1.0</gunElevationDegrees>
+        <ballisticCoefficienct type="float">0.00136354</ballisticCoefficienct> <!-- 0.50 BMG -->
+        <muzzleVelocity type="float">3150.0</muzzleVelocity>  <!-- feet per second 0.50 BMG -->
+		<!-- convergence distance in feet -->
+        <gunHarminizationRangeFeet type="float">900.0</gunHarminizationRangeFeet>
+		<timeStep type="float">0.1</timeStep>  <!-- cycle rate of gun sight computer in seconds -->
+		<!-- sight computer damping factor must be between 0.3 and 1.0 -->
+		<dampingFactor type="float">1.0</dampingFactor>	
+		<gunsight-computer-initialized type="int">0</gunsight-computer-initialized>
+		<maxAzimuth type="int">170</maxAzimuth>  <!-- maximum sight deflection in mils -->
+		<maxElevation type="int">170</maxElevation>
+        <SIG type="float">0.4</SIG>
+        <timeStep type="float">0.2</timeStep>
+		
+		<!-- K14 parameters -->
+		
+		<power-on type="int">0</power-on>
+        <intensity type="float">1.0</intensity>
+		<mask-off type="int">1</mask-off>
+		<reticleSelectorPos type="int">0</reticleSelectorPos>
+		<rocketLadder type="int">1</rocketLadder>  <!-- set to 0 for K14 and 1 for other K14 models -->
+		
+		<!-- The next three are to setup the reticle to the correct starting values -->
+		<span type="int">30</span>
+		<mils type="float">0.0</mils>
+		<range type="float">1000.0</range> <!-- in feet -->
+		
+		<fixedReticleOn type="int">0</fixedReticleOn>
+		<zCenterLine type="float">0.7375</zCenterLine> <!-- sight line distance from model z axis in meters -->
+		<K14C type="int">0</K14C>  <!-- set to 1 for K14C -->
+		
+		<sunScreenDown type="int">1</sunScreenDown>
+     </gunsight>
 
 <status type="int">0</status>
 
@@ -778,7 +824,12 @@ David Culp,  davidculp2@comcast.net
       <external-transfer type="bool">true</external-transfer>
     </fuel>
     <lighting>
-      <instruments-norm type="double">0.8</instruments-norm>
+      <extnav-norm type="double">0</extnav-norm>
+      <flood-norm type="double">0</flood-norm>
+      <formation-norm type="double">0</formation-norm>
+      <enginstr-norm type="double">0</enginstr-norm>
+      <console-norm type="double">0</console-norm>
+      <instruments-norm type="double">0</instruments-norm>
       <landing-lights type="bool">false</landing-lights>
       <beacon type="bool">false</beacon>
       <strobe type="bool">false</strobe>
@@ -1268,6 +1319,11 @@ David Culp,  davidculp2@comcast.net
           <range type="int">40</range>
         </radar>
         <armament>
+
+
+
+
+
           <station1>
             <selected type="int">0</selected>
           </station1>
@@ -1444,7 +1500,24 @@ David Culp,  davidculp2@comcast.net
   <sam>
             <damage type="int">1</damage>
           </sam>
+
+
+
+
   <nasal>
+
+<!--pointless here but required appearntly-->
+
+ <tacview>
+            <file>Aircraft/F-5E/Nasal/tacview.nas</file>
+        </tacview>
+
+
+                       <rcs>
+            <!-- must be before radar -->
+            <file>Aircraft/F-5E/Nasal/rcs_mand.nas</file>
+            <file>Aircraft/F-5E/Nasal/rcs.nas</file>
+        </rcs>
 
     <!-- <canopy>
 			<file>Aircraft/F-5E/Nasal/canopy.nas</file>
@@ -1476,6 +1549,12 @@ David Culp,  davidculp2@comcast.net
 		<radar>
 			<file>Aircraft/F-5E/nasal/radar2.nas</file>
 		</radar>
+
+    
+        <lockhelper>
+            <file>Aircraft/F-5E/Nasal/lockhelper.nas</file>
+        </lockhelper>
+
     <f5e>
       <file>Aircraft/F-5E/Nasal/f5e.nas</file>
     </f5e>
@@ -1501,17 +1580,40 @@ David Culp,  davidculp2@comcast.net
 			<file>Aircraft/Instruments-3d/radardist/radardist.nas</file>
 		</radardist>-->
 
+            <rwrs>
+            <file>Aircraft/F-5E/Nasal/rwr.nas</file>
+        </rwrs>
+        <radar_system>
+           	<file>Aircraft/F-5E/Nasal/radar-system-database.nas</file>
+            <file>Aircraft/F-5E/Nasal/radar-system.nas</file>
+            <file>Aircraft/F-5E/Nasal/rwr-only.nas</file>
+        </radar_system>
+
+        <armament>
+      <file>Aircraft/F-5E/Nasal/missile-code.nas</file>
+</armament>  <!--Only for RWR-->
+
+
     <missile>
       <file>Aircraft/F-5E/Nasal/weapons/missile.nas</file>
       <file>Aircraft/F-5E/Nasal/weapons/Loading_Missiles.nas</file>
       <file>Aircraft/F-5E/Nasal/weapons/missile_GroundTargeting.nas</file>
     </missile>
+    <datalink>
+<file>Aircraft/F-5E/Nasal/datalink.nas</file>
+</datalink>
+
     <misc>
       <file>Aircraft/F-5E/Nasal/misc.nas</file>
     </misc>
     <m2000_load>
       <file>Aircraft/F-5E/Nasal/weapons/ext_stores.nas</file>
     </m2000_load>
+
+    	<K14>
+	  <file>Aircraft/Instruments-3d/computing-gun-sights/Nasal/lead-computer.nas</file>
+	  <file>Aircraft/Instruments-3d/computing-gun-sights/K14/Nasal/K14-reticle.nas</file>
+	</K14>
   </nasal>
   <limits>
     <max-flap-extension-speed>

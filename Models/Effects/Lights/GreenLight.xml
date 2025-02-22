@@ -10,6 +10,9 @@
 
 
 
+
+
+
   <animation>
 
     <type>noshadow</type>
@@ -28,6 +31,22 @@
 
   </animation>
 
+	<effect>
+      <inherits-from>Effects/model-transparent</inherits-from>
+       <object-name>Light</object-name>
+   </effect>
+
+
+   <animation>
+    <object-name>Light</object-name>
+   <type>material</type>
+    <emission> 
+      <factor-prop>sim/multiplay/generic/float[5]</factor-prop>
+        <red>0</red>
+        <green>1</green>
+        <blue>0</blue>
+      </emission>
+  </animation>
 
 
   <animation>

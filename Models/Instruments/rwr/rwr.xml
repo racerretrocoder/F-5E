@@ -3,6 +3,23 @@
 <PropertyList>
 
 	<path>rwr.ac</path>
+
+  <animation>
+     <object-name>rectasdf</object-name>
+   <object-name>mount.001</object-name>
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+  </animation>
+
+
+
+
+
 	<display-lighting-intens>instrumentation/rwr/display-lighting-intens</display-lighting-intens>
 	<symbology-lighting-intens>instrumentation/rwr/symbology-lighting-intens</symbology-lighting-intens>
 	<mount-lighting>controls/lighting/panel-norm</mount-lighting>
@@ -1811,16 +1828,7 @@
 		</emission>
 	</animation>
 
-	<animation> 
-		<object-name>mount</object-name>
-		<type>material</type>
-		<emission> 
-			<factor-prop alias="../../../mount-lighting"/>
-			<red>0.45</red>
-			<green>0.34</green>
-			<blue>0.18</blue>
-		</emission>
-	</animation>
+
 
 	<animation> 
 		<object-name>button</object-name>
@@ -1849,5 +1857,10 @@
 		<min-m>0</min-m>
 		<max-m>10</max-m>
 	</animation>
+
+
+
+
+
 
 </PropertyList>

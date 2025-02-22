@@ -11,10 +11,10 @@
   <object-name>face</object-name>
   <object-name>needle</object-name>
    <emission>
-     <red>0.6</red>
-     <green>0.3</green>
-     <blue>0.3</blue>
-    <factor-prop>controls/lighting/instruments-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+    <factor-prop>controls/lighting/enginstr-norm</factor-prop>
    </emission> 
  </animation>  
 

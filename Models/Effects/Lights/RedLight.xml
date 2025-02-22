@@ -29,6 +29,23 @@
   </animation>
 
 
+	<effect>
+      <inherits-from>Effects/model-transparent</inherits-from>
+       <object-name>Light</object-name>
+   </effect>
+
+
+   <animation>
+    <object-name>Light</object-name>
+   <type>material</type>
+    <emission> 
+      <factor-prop>sim/multiplay/generic/float[5]</factor-prop>
+        <red>1</red>
+        <green>0</green>
+        <blue>0</blue>
+      </emission>
+  </animation>
+
 
   <animation>
 

@@ -1,0 +1,4237 @@
+AC3Db
+MATERIAL "Material.008" rgb 0 0 0  amb 0.005 0.005 0.005  emis 0 0 0  spec 0 0 0  shi 0  trans 0
+MATERIAL "Material.003" rgb 1 1 1  amb 0.3 0.3 0.3  emis 1 1 1  spec 0 0 0  shi 0  trans 0
+MATERIAL "Material.005" rgb 1 1 1  amb 0.3 0.3 0.3  emis 0 0 0  spec 0.102 0.102 0.102  shi 32  trans 0
+MATERIAL "Material.006" rgb 0.063 0.063 0.063  amb 0.005 0.005 0.005  emis 0 0 0  spec 0.102 0.102 0.102  shi 32  trans 0
+OBJECT world
+kids 98
+OBJECT poly
+name "STORES_CONFIG_unlit"
+data 19
+STORES_CONFIG_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09385 0.00815 -0.3491
+-0.08585 0.00815 -0.34909
+-0.09385 0.00815 -0.32643
+-0.08585 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.793517 0.451008
+0 0.793538 0.471556
+2 0.735344 0.471556
+3 0.735323 0.451008
+kids 0
+OBJECT poly
+name "STORES_CONFIG_lit"
+data 17
+STORES_CONFIG_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08585 0.00815 -0.32642
+-0.09385 0.00815 -0.32643
+-0.08585 0.00815 -0.34909
+-0.09385 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.738358 0.85164
+0 0.758906 0.851619
+2 0.758906 0.909813
+3 0.738358 0.909834
+kids 0
+OBJECT poly
+name "STORES_CONFIG.001"
+data 13
+STORES_CONFIG
+crease 30.000000
+numvert 12
+-0.08585 0.00815 -0.32642
+-0.09385 0.00815 -0.32643
+-0.08585 0.00815 -0.34909
+-0.09385 0.00815 -0.3491
+-0.08533 0.00815 -0.34995
+-0.08533 0.00815 -0.32586
+-0.09448 0.00815 -0.32586
+-0.09448 0.00815 -0.34995
+-0.09448 0.00464 -0.32586
+-0.08533 0.00464 -0.32586
+-0.08533 0.00464 -0.34995
+-0.09448 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "SEC_unlit"
+data 9
+SEC_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08423 0.00815 -0.29907
+-0.07623 0.00815 -0.29906
+-0.08423 0.00815 -0.2764
+-0.07623 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658723 0.42567
+0 0.658744 0.446218
+2 0.60055 0.446218
+3 0.600529 0.42567
+kids 0
+OBJECT poly
+name "SEC_lit"
+data 7
+SEC_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.07623 0.00815 -0.27639
+-0.08423 0.00815 -0.2764
+-0.07623 0.00815 -0.29906
+-0.08423 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.763835 0.71714
+0 0.784383 0.717118
+2 0.784383 0.775312
+3 0.763835 0.775333
+kids 0
+OBJECT poly
+name "SEC.001"
+data 3
+SEC
+crease 30.000000
+numvert 12
+-0.07623 0.00815 -0.27639
+-0.08423 0.00815 -0.2764
+-0.07623 0.00815 -0.29906
+-0.08423 0.00815 -0.29907
+-0.07571 0.00815 -0.29992
+-0.07571 0.00815 -0.27584
+-0.08486 0.00815 -0.27584
+-0.08486 0.00815 -0.29992
+-0.08486 0.00464 -0.27584
+-0.07571 0.00464 -0.27584
+-0.07571 0.00464 -0.29992
+-0.08486 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "SEAT_NOT_ARMED_unlit"
+data 20
+SEAT_NOT_ARMED_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09385 0.00815 -0.32413
+-0.08585 0.00815 -0.32412
+-0.09385 0.00815 -0.30146
+-0.08585 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.725862 0.451072
+0 0.725883 0.47162
+2 0.667689 0.47162
+3 0.667668 0.451072
+kids 0
+OBJECT poly
+name "SEAT_NOT_ARMED_lit"
+data 18
+SEAT_NOT_ARMED_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08585 0.00815 -0.30145
+-0.09385 0.00815 -0.30146
+-0.08585 0.00815 -0.32412
+-0.09385 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.738366 0.784043
+0 0.758914 0.784022
+2 0.758914 0.842216
+3 0.738366 0.842237
+kids 0
+OBJECT poly
+name "SEAT_NOT_ARMED.001"
+data 14
+SEAT_NOT_ARMED
+crease 30.000000
+numvert 12
+-0.08585 0.00815 -0.30145
+-0.09385 0.00815 -0.30146
+-0.08585 0.00815 -0.32412
+-0.09385 0.00815 -0.32413
+-0.08533 0.00815 -0.32498
+-0.08533 0.00815 -0.3009
+-0.09448 0.00815 -0.3009
+-0.09448 0.00815 -0.32498
+-0.09448 0.00464 -0.3009
+-0.08533 0.00464 -0.3009
+-0.08533 0.00464 -0.32498
+-0.09448 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "RADAR_ALT_unlit"
+data 15
+RADAR_ALT_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.1318 0.00815 -0.3491
+-0.12379 0.00815 -0.34909
+-0.1318 0.00815 -0.32643
+-0.12379 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.793483 0.552301
+0 0.793504 0.572849
+2 0.73531 0.572849
+3 0.735289 0.552301
+kids 0
+OBJECT poly
+name "RADAR_ALT_lit"
+data 13
+RADAR_ALT_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12379 0.00815 -0.32642
+-0.1318 0.00815 -0.32643
+-0.12379 0.00815 -0.34909
+-0.1318 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.636711 0.851579
+0 0.657259 0.851558
+2 0.657259 0.909752
+3 0.636711 0.909773
+kids 0
+OBJECT poly
+name "RADAR_ALT.001"
+data 9
+RADAR_ALT
+crease 30.000000
+numvert 12
+-0.12379 0.00815 -0.32642
+-0.1318 0.00815 -0.32643
+-0.12379 0.00815 -0.34909
+-0.1318 0.00815 -0.3491
+-0.12327 0.00815 -0.34995
+-0.12327 0.00815 -0.32586
+-0.13243 0.00815 -0.32586
+-0.13243 0.00815 -0.34995
+-0.13243 0.00464 -0.32586
+-0.12327 0.00464 -0.32586
+-0.12327 0.00464 -0.34995
+-0.13243 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "PROBE_HEAT_unlit"
+data 16
+PROBE_HEAT_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09385 0.00815 -0.37404
+-0.08585 0.00815 -0.37403
+-0.09385 0.00815 -0.35137
+-0.08585 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.861566 0.451221
+0 0.861587 0.471769
+2 0.803393 0.471769
+3 0.803372 0.451221
+kids 0
+OBJECT poly
+name "PROBE_HEAT_lit"
+data 14
+PROBE_HEAT_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08585 0.00815 -0.35136
+-0.09385 0.00815 -0.35137
+-0.08585 0.00815 -0.37403
+-0.09385 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.738675 0.9189
+0 0.759223 0.918879
+2 0.759223 0.977073
+3 0.738675 0.977094
+kids 0
+OBJECT poly
+name "PROBE_HEAT.001"
+data 10
+PROBE_HEAT
+crease 30.000000
+numvert 12
+-0.08585 0.00815 -0.35136
+-0.09385 0.00815 -0.35137
+-0.08585 0.00815 -0.37403
+-0.09385 0.00815 -0.37404
+-0.08533 0.00815 -0.37489
+-0.08533 0.00815 -0.3508
+-0.09448 0.00815 -0.3508
+-0.09448 0.00815 -0.37489
+-0.09448 0.00464 -0.3508
+-0.08533 0.00464 -0.3508
+-0.08533 0.00464 -0.37489
+-0.09448 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "OXY_LOW_unlit"
+data 13
+OXY_LOW_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11259 0.00815 -0.37404
+-0.10458 0.00815 -0.37403
+-0.11259 0.00815 -0.35137
+-0.10458 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.860553 0.5019
+0 0.860574 0.522448
+2 0.80238 0.522448
+3 0.802359 0.5019
+kids 0
+OBJECT poly
+name "OXY_LOW_lit"
+data 11
+OXY_LOW_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10458 0.00815 -0.35136
+-0.11259 0.00815 -0.35137
+-0.10458 0.00815 -0.37403
+-0.11259 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.687585 0.918933
+0 0.708133 0.918912
+2 0.708133 0.977106
+3 0.687585 0.977127
+kids 0
+OBJECT poly
+name "OXY_LOW.001"
+data 7
+OXY_LOW
+crease 30.000000
+numvert 12
+-0.10458 0.00815 -0.35136
+-0.11259 0.00815 -0.35137
+-0.10458 0.00815 -0.37403
+-0.11259 0.00815 -0.37404
+-0.10406 0.00815 -0.37489
+-0.10406 0.00815 -0.3508
+-0.11322 0.00815 -0.3508
+-0.11322 0.00815 -0.37489
+-0.11322 0.00464 -0.3508
+-0.10406 0.00464 -0.3508
+-0.10406 0.00464 -0.37489
+-0.11322 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "OVERHEAT_unlit"
+data 14
+OVERHEAT_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.1318 0.00815 -0.32413
+-0.12379 0.00815 -0.32412
+-0.1318 0.00815 -0.30146
+-0.12379 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.726368 0.552706
+0 0.72639 0.573254
+2 0.668196 0.573254
+3 0.668174 0.552706
+kids 0
+OBJECT poly
+name "OVERHEAT_lit"
+data 12
+OVERHEAT_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12379 0.00815 -0.30145
+-0.1318 0.00815 -0.30146
+-0.12379 0.00815 -0.32412
+-0.1318 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.637018 0.784589
+0 0.657566 0.784568
+2 0.657566 0.842762
+3 0.637018 0.842783
+kids 0
+OBJECT poly
+name "OVERHEAT.001"
+data 8
+OVERHEAT
+crease 30.000000
+numvert 12
+-0.12379 0.00815 -0.30145
+-0.1318 0.00815 -0.30146
+-0.12379 0.00815 -0.32412
+-0.1318 0.00815 -0.32413
+-0.12327 0.00815 -0.32498
+-0.12327 0.00815 -0.3009
+-0.13243 0.00815 -0.3009
+-0.13243 0.00815 -0.32498
+-0.13243 0.00464 -0.3009
+-0.12327 0.00464 -0.3009
+-0.12327 0.00464 -0.32498
+-0.13243 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "NWS_FAIL_unlit"
+data 14
+NWS_FAIL_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.1318 0.00815 -0.37404
+-0.12379 0.00815 -0.37403
+-0.1318 0.00815 -0.35137
+-0.12379 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.86069 0.55279
+0 0.860711 0.573338
+2 0.802517 0.573338
+3 0.802496 0.55279
+kids 0
+OBJECT poly
+name "NWS_FAIL_lit"
+data 12
+NWS_FAIL_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12379 0.00815 -0.35136
+-0.1318 0.00815 -0.35137
+-0.12379 0.00815 -0.37403
+-0.1318 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.637075 0.919062
+0 0.657623 0.919041
+2 0.657623 0.977235
+3 0.637075 0.977256
+kids 0
+OBJECT poly
+name "NWS_FAIL.001"
+data 8
+NWS_FAIL
+crease 30.000000
+numvert 12
+-0.12379 0.00815 -0.35136
+-0.1318 0.00815 -0.35137
+-0.12379 0.00815 -0.37403
+-0.1318 0.00815 -0.37404
+-0.12327 0.00815 -0.37489
+-0.12327 0.00815 -0.3508
+-0.13243 0.00815 -0.3508
+-0.13243 0.00815 -0.37489
+-0.13243 0.00464 -0.3508
+-0.12327 0.00464 -0.3508
+-0.12327 0.00464 -0.37489
+-0.13243 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "NUCLEAR_unlit"
+data 13
+NUCLEAR_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10339 0.00815 -0.37404
+-0.09539 0.00815 -0.37403
+-0.10339 0.00815 -0.35137
+-0.09539 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.860885 0.476441
+0 0.860906 0.496989
+2 0.802712 0.496989
+3 0.802691 0.476441
+kids 0
+OBJECT poly
+name "NUCLEAR_lit"
+data 11
+NUCLEAR_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09539 0.00815 -0.35136
+-0.10339 0.00815 -0.35137
+-0.09539 0.00815 -0.37403
+-0.10339 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.712909 0.919158
+0 0.733457 0.919137
+2 0.733457 0.977331
+3 0.712909 0.977352
+kids 0
+OBJECT poly
+name "NUCLEAR.001"
+data 7
+NUCLEAR
+crease 30.000000
+numvert 12
+-0.09539 0.00815 -0.35136
+-0.10339 0.00815 -0.35137
+-0.09539 0.00815 -0.37403
+-0.10339 0.00815 -0.37404
+-0.09487 0.00815 -0.37489
+-0.09487 0.00815 -0.3508
+-0.10403 0.00815 -0.3508
+-0.10403 0.00815 -0.37489
+-0.10403 0.00464 -0.3508
+-0.09487 0.00464 -0.3508
+-0.09487 0.00464 -0.37489
+-0.10403 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "LE_FLAPS_unlit"
+data 14
+LE_FLAPS_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.1318 0.00815 -0.29907
+-0.12379 0.00815 -0.29906
+-0.1318 0.00815 -0.2764
+-0.12379 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658504 0.552606
+0 0.658525 0.573154
+2 0.600332 0.573154
+3 0.60031 0.552606
+kids 0
+OBJECT poly
+name "LE_FLAPS_lit"
+data 12
+LE_FLAPS_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12379 0.00815 -0.27639
+-0.1318 0.00815 -0.2764
+-0.12379 0.00815 -0.29906
+-0.1318 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.63742 0.717378
+0 0.657968 0.717357
+2 0.657968 0.775551
+3 0.63742 0.775572
+kids 0
+OBJECT poly
+name "LE_FLAPS.001"
+data 8
+LE_FLAPS
+crease 30.000000
+numvert 12
+-0.12379 0.00815 -0.27639
+-0.1318 0.00815 -0.2764
+-0.12379 0.00815 -0.29906
+-0.1318 0.00815 -0.29907
+-0.12327 0.00815 -0.29992
+-0.12327 0.00815 -0.27584
+-0.13243 0.00815 -0.27584
+-0.13243 0.00815 -0.29992
+-0.13243 0.00464 -0.27584
+-0.12327 0.00464 -0.27584
+-0.12327 0.00464 -0.29992
+-0.13243 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "INLET_ICING_unlit"
+data 17
+INLET_ICING_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10339 0.00815 -0.29907
+-0.09539 0.00815 -0.29906
+-0.10339 0.00815 -0.2764
+-0.09539 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658723 0.476405
+0 0.658744 0.496953
+2 0.60055 0.496954
+3 0.600529 0.476405
+kids 0
+OBJECT poly
+name "INLET_ICING_lit"
+data 15
+INLET_ICING_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09539 0.00815 -0.27639
+-0.10339 0.00815 -0.2764
+-0.09539 0.00815 -0.29906
+-0.10339 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.712884 0.716884
+0 0.733432 0.716863
+2 0.733432 0.775057
+3 0.712884 0.775078
+kids 0
+OBJECT poly
+name "INLET_ICING.001"
+data 11
+INLET_ICING
+crease 30.000000
+numvert 12
+-0.09539 0.00815 -0.27639
+-0.10339 0.00815 -0.2764
+-0.09539 0.00815 -0.29906
+-0.10339 0.00815 -0.29907
+-0.09487 0.00815 -0.29992
+-0.09487 0.00815 -0.27584
+-0.10403 0.00815 -0.27584
+-0.10403 0.00815 -0.29992
+-0.10403 0.00464 -0.27584
+-0.09487 0.00464 -0.27584
+-0.09487 0.00464 -0.29992
+-0.10403 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "IFF_unlit"
+data 9
+IFF_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11259 0.00815 -0.3491
+-0.10458 0.00815 -0.34909
+-0.11259 0.00815 -0.32643
+-0.10458 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.793096 0.501718
+0 0.793117 0.522266
+2 0.734923 0.522266
+3 0.734901 0.501718
+kids 0
+OBJECT poly
+name "IFF_lit"
+data 7
+IFF_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10458 0.00815 -0.32642
+-0.11259 0.00815 -0.32643
+-0.10458 0.00815 -0.34909
+-0.11259 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.687695 0.851382
+0 0.708243 0.85136
+2 0.708243 0.909554
+3 0.687695 0.909576
+kids 0
+OBJECT poly
+name "IFF.001"
+data 3
+IFF
+crease 30.000000
+numvert 12
+-0.10458 0.00815 -0.32642
+-0.11259 0.00815 -0.32643
+-0.10458 0.00815 -0.34909
+-0.11259 0.00815 -0.3491
+-0.10406 0.00815 -0.34995
+-0.10406 0.00815 -0.32586
+-0.11322 0.00815 -0.32586
+-0.11322 0.00815 -0.34995
+-0.11322 0.00464 -0.32586
+-0.10406 0.00464 -0.32586
+-0.10406 0.00464 -0.34995
+-0.11322 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "HOOK_unlit"
+data 10
+HOOK_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14135 0.00815 -0.37404
+-0.13334 0.00815 -0.37403
+-0.14135 0.00815 -0.35137
+-0.13334 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.860927 0.577898
+0 0.860948 0.598446
+2 0.802754 0.598446
+3 0.802733 0.577898
+kids 0
+OBJECT poly
+name "HOOK_lit"
+data 8
+HOOK_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.13334 0.00815 -0.35136
+-0.14135 0.00815 -0.35137
+-0.13334 0.00815 -0.37403
+-0.14135 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.611407 0.918892
+0 0.631955 0.91887
+2 0.631955 0.977064
+3 0.611407 0.977085
+kids 0
+OBJECT poly
+name "HOOK.001"
+data 4
+HOOK
+crease 30.000000
+numvert 12
+-0.13334 0.00815 -0.35136
+-0.14135 0.00815 -0.35137
+-0.13334 0.00815 -0.37403
+-0.14135 0.00815 -0.37404
+-0.13282 0.00815 -0.37489
+-0.13282 0.00815 -0.3508
+-0.14198 0.00815 -0.3508
+-0.14198 0.00815 -0.37489
+-0.14198 0.00464 -0.3508
+-0.13282 0.00464 -0.3508
+-0.13282 0.00464 -0.37489
+-0.14198 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "FWD_FUEL_LOW_unlit"
+data 18
+FWD_FUEL_LOW_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.15079 0.00815 -0.32413
+-0.14278 0.00815 -0.32412
+-0.15079 0.00815 -0.30146
+-0.14278 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.726557 0.603463
+0 0.726579 0.624011
+2 0.668385 0.624011
+3 0.668363 0.603463
+kids 0
+OBJECT poly
+name "FWD_FUEL_LOW_lit"
+data 16
+FWD_FUEL_LOW_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14278 0.00815 -0.30145
+-0.15079 0.00815 -0.30146
+-0.14278 0.00815 -0.32412
+-0.15079 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.586098 0.784355
+0 0.606646 0.784334
+2 0.606646 0.842528
+3 0.586098 0.842549
+kids 0
+OBJECT poly
+name "FWD_FUEL_LOW.001"
+data 12
+FWD_FUEL_LOW
+crease 30.000000
+numvert 12
+-0.14278 0.00815 -0.30145
+-0.15079 0.00815 -0.30146
+-0.14278 0.00815 -0.32412
+-0.15079 0.00815 -0.32413
+-0.14226 0.00815 -0.32498
+-0.14226 0.00815 -0.3009
+-0.15142 0.00815 -0.3009
+-0.15142 0.00815 -0.32498
+-0.15142 0.00464 -0.3009
+-0.14226 0.00464 -0.3009
+-0.14226 0.00464 -0.32498
+-0.15142 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "FUEL_OIL_HOT_unlit"
+data 18
+FUEL_OIL_HOT_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10339 0.00815 -0.32413
+-0.09539 0.00815 -0.32412
+-0.10339 0.00815 -0.30146
+-0.09539 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.725928 0.476428
+0 0.725949 0.496976
+2 0.667755 0.496976
+3 0.667734 0.476428
+kids 0
+OBJECT poly
+name "FUEL_OIL_HOT_lit"
+data 16
+FUEL_OIL_HOT_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09539 0.00815 -0.30145
+-0.10339 0.00815 -0.30146
+-0.09539 0.00815 -0.32412
+-0.10339 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.713091 0.784458
+0 0.73364 0.784436
+2 0.73364 0.84263
+3 0.713091 0.842651
+kids 0
+OBJECT poly
+name "FUEL_OIL_HOT.001"
+data 12
+FUEL_OIL_HOT
+crease 30.000000
+numvert 12
+-0.09539 0.00815 -0.30145
+-0.10339 0.00815 -0.30146
+-0.09539 0.00815 -0.32412
+-0.10339 0.00815 -0.32413
+-0.09487 0.00815 -0.32498
+-0.09487 0.00815 -0.3009
+-0.10403 0.00815 -0.3009
+-0.10403 0.00815 -0.32498
+-0.10403 0.00464 -0.3009
+-0.09487 0.00464 -0.3009
+-0.09487 0.00464 -0.32498
+-0.10403 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "FLT_CONT_SYS_unlit"
+data 18
+FLT_CONT_SYS_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.15079 0.00815 -0.29907
+-0.14278 0.00815 -0.29906
+-0.15079 0.00815 -0.2764
+-0.14278 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658749 0.603522
+0 0.65877 0.62407
+2 0.600576 0.62407
+3 0.600555 0.603522
+kids 0
+OBJECT poly
+name "FLT_CONT_SYS_lit"
+data 16
+FLT_CONT_SYS_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14278 0.00815 -0.27639
+-0.15079 0.00815 -0.2764
+-0.14278 0.00815 -0.29906
+-0.15079 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.586117 0.717913
+0 0.606666 0.717891
+2 0.606666 0.776085
+3 0.586117 0.776106
+kids 0
+OBJECT poly
+name "FLT_CONT_SYS.001"
+data 12
+FLT_CONT_SYS
+crease 30.000000
+numvert 12
+-0.14278 0.00815 -0.27639
+-0.15079 0.00815 -0.2764
+-0.14278 0.00815 -0.29906
+-0.15079 0.00815 -0.29907
+-0.14226 0.00815 -0.29992
+-0.14226 0.00815 -0.27584
+-0.15142 0.00815 -0.27584
+-0.15142 0.00815 -0.29992
+-0.15142 0.00464 -0.27584
+-0.14226 0.00464 -0.27584
+-0.14226 0.00464 -0.29992
+-0.15142 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "EQUIP_HOT_unlit"
+data 15
+EQUIP_HOT_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12214 0.00815 -0.3491
+-0.11414 0.00815 -0.34909
+-0.12214 0.00815 -0.32643
+-0.11414 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.79306 0.527442
+0 0.793081 0.54799
+2 0.734887 0.54799
+3 0.734866 0.527442
+kids 0
+OBJECT poly
+name "EQUIP_HOT_lit"
+data 13
+EQUIP_HOT_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11414 0.00815 -0.32642
+-0.12214 0.00815 -0.32643
+-0.11414 0.00815 -0.34909
+-0.12214 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.662172 0.851579
+0 0.682721 0.851558
+2 0.682721 0.909752
+3 0.662172 0.909773
+kids 0
+OBJECT poly
+name "EQUIP_HOT.001"
+data 9
+EQUIP_HOT
+crease 30.000000
+numvert 12
+-0.11414 0.00815 -0.32642
+-0.12214 0.00815 -0.32643
+-0.11414 0.00815 -0.34909
+-0.12214 0.00815 -0.3491
+-0.11361 0.00815 -0.34995
+-0.11361 0.00815 -0.32586
+-0.12277 0.00815 -0.32586
+-0.12277 0.00815 -0.34995
+-0.12277 0.00464 -0.32586
+-0.11361 0.00464 -0.32586
+-0.11361 0.00464 -0.34995
+-0.12277 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "ENGINE_FAULT_unlit"
+data 18
+ENGINE_FAULT_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09385 0.00815 -0.29907
+-0.08585 0.00815 -0.29906
+-0.09385 0.00815 -0.2764
+-0.08585 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658392 0.451172
+0 0.658414 0.47172
+2 0.60022 0.47172
+3 0.600198 0.451172
+kids 0
+OBJECT poly
+name "ENGINE_FAULT_lit"
+data 16
+ENGINE_FAULT_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08585 0.00815 -0.27639
+-0.09385 0.00815 -0.2764
+-0.08585 0.00815 -0.29906
+-0.09385 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.738678 0.71721
+0 0.759226 0.717188
+2 0.759226 0.775382
+3 0.738678 0.775404
+kids 0
+OBJECT poly
+name "ENGINE_FAULT.001"
+data 12
+ENGINE_FAULT
+crease 30.000000
+numvert 12
+-0.08585 0.00815 -0.27639
+-0.09385 0.00815 -0.2764
+-0.08585 0.00815 -0.29906
+-0.09385 0.00815 -0.29907
+-0.08533 0.00815 -0.29992
+-0.08533 0.00815 -0.27584
+-0.09448 0.00815 -0.27584
+-0.09448 0.00815 -0.29992
+-0.09448 0.00464 -0.27584
+-0.08533 0.00464 -0.27584
+-0.08533 0.00464 -0.29992
+-0.09448 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "ELEC_SYS_unlit"
+data 14
+ELEC_SYS_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11259 0.00815 -0.29907
+-0.10458 0.00815 -0.29906
+-0.11259 0.00815 -0.2764
+-0.10458 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658427 0.501869
+0 0.658448 0.522417
+2 0.600254 0.522417
+3 0.600233 0.501869
+kids 0
+OBJECT poly
+name "ELEC_SYS_lit"
+data 12
+ELEC_SYS_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10458 0.00815 -0.27639
+-0.11259 0.00815 -0.2764
+-0.10458 0.00815 -0.29906
+-0.11259 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.687691 0.717859
+0 0.708239 0.717838
+2 0.708239 0.776032
+3 0.687691 0.776053
+kids 0
+OBJECT poly
+name "ELEC_SYS.001"
+data 8
+ELEC_SYS
+crease 30.000000
+numvert 12
+-0.10458 0.00815 -0.27639
+-0.11259 0.00815 -0.2764
+-0.10458 0.00815 -0.29906
+-0.11259 0.00815 -0.29907
+-0.10406 0.00815 -0.29992
+-0.10406 0.00815 -0.27584
+-0.11322 0.00815 -0.27584
+-0.11322 0.00815 -0.29992
+-0.11322 0.00464 -0.27584
+-0.10406 0.00464 -0.27584
+-0.10406 0.00464 -0.29992
+-0.11322 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "EEC_unlit"
+data 9
+EEC_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12214 0.00815 -0.32413
+-0.11414 0.00815 -0.32412
+-0.12214 0.00815 -0.30146
+-0.11414 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.726287 0.527271
+0 0.726308 0.547819
+2 0.668114 0.547819
+3 0.668093 0.527271
+kids 0
+OBJECT poly
+name "EEC_lit"
+data 7
+EEC_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11414 0.00815 -0.30145
+-0.12214 0.00815 -0.30146
+-0.11414 0.00815 -0.32412
+-0.12214 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.662357 0.784353
+0 0.682906 0.784332
+2 0.682906 0.842526
+3 0.662357 0.842547
+kids 0
+OBJECT poly
+name "EEC.001"
+data 3
+EEC
+crease 30.000000
+numvert 12
+-0.11414 0.00815 -0.30145
+-0.12214 0.00815 -0.30146
+-0.11414 0.00815 -0.32412
+-0.12214 0.00815 -0.32413
+-0.11361 0.00815 -0.32498
+-0.11361 0.00815 -0.3009
+-0.12277 0.00815 -0.3009
+-0.12277 0.00815 -0.32498
+-0.12277 0.00464 -0.3009
+-0.11361 0.00464 -0.3009
+-0.11361 0.00464 -0.32498
+-0.12277 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "ECM_unlit"
+data 9
+ECM_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10339 0.00815 -0.3491
+-0.09539 0.00815 -0.34909
+-0.10339 0.00815 -0.32643
+-0.09539 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.793427 0.476202
+0 0.793449 0.496751
+2 0.735255 0.496751
+3 0.735233 0.476202
+kids 0
+OBJECT poly
+name "ECM_lit"
+data 7
+ECM_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.09539 0.00815 -0.32642
+-0.10339 0.00815 -0.32643
+-0.09539 0.00815 -0.34909
+-0.10339 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.712968 0.851722
+0 0.733517 0.851701
+2 0.733517 0.909895
+3 0.712968 0.909916
+kids 0
+OBJECT poly
+name "ECM.000"
+data 3
+ECM
+crease 30.000000
+numvert 12
+-0.09539 0.00815 -0.32642
+-0.10339 0.00815 -0.32643
+-0.09539 0.00815 -0.34909
+-0.10339 0.00815 -0.3491
+-0.09487 0.00815 -0.34995
+-0.09487 0.00815 -0.32586
+-0.10403 0.00815 -0.32586
+-0.10403 0.00815 -0.34995
+-0.10403 0.00464 -0.32586
+-0.09487 0.00464 -0.32586
+-0.09487 0.00464 -0.34995
+-0.10403 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "CAUTION_PANEL_1"
+data 17
+CAUTION_PANEL.001
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 32
+-0.06841 0.00563 -0.38029
+-0.1595 0.00563 -0.37981
+-0.15983 0.00563 -0.27084
+-0.06842 0.00563 -0.27115
+-0.16433 0.00563 -0.35724
+-0.16113 0.00563 -0.36186
+-0.16111 0.00563 -0.29825
+-0.16112 0.00563 -0.35244
+-0.16436 0.00563 -0.2937
+-0.1611 0.00563 -0.289
+-0.06695 0.00563 -0.2983
+-0.06349 0.00563 -0.35714
+-0.06694 0.00563 -0.28887
+-0.06697 0.00563 -0.36159
+-0.06696 0.00563 -0.352
+-0.06693 0.00563 -0.27377
+-0.06327 0.00563 -0.29366
+-0.15686 0.00563 -0.26943
+-0.07113 0.00563 -0.26944
+-0.07127 0.00563 -0.38141
+-0.15676 0.00563 -0.3814
+-0.06697 0.00563 -0.37767
+-0.16114 0.00563 -0.37736
+-0.1611 0.00563 -0.27352
+-0.15337 0.00563 -0.2733
+-0.07418 0.00563 -0.2733
+-0.07418 0.00563 -0.37714
+-0.15337 0.00563 -0.37714
+-0.15337 0.00459 -0.37714
+-0.07418 0.00459 -0.37714
+-0.07418 0.00459 -0.2733
+-0.15337 0.00459 -0.2733
+numsurf 28
+SURF 0x10
+mat 2
+refs 3
+1 0.876094 0.646525
+22 0.86956 0.65088
+27 0.868972 0.630198
+SURF 0x10
+mat 2
+refs 3
+1 0.876094 0.646525
+27 0.868972 0.630198
+20 0.880323 0.639228
+SURF 0x10
+mat 2
+refs 3
+0 0.877365 0.403997
+19 0.880353 0.411602
+26 0.868972 0.419367
+SURF 0x10
+mat 2
+refs 3
+0 0.877365 0.403997
+26 0.868972 0.419367
+21 0.870381 0.400166
+SURF 0x10
+mat 2
+refs 4
+19 0.880353 0.411602
+20 0.880323 0.639228
+27 0.868972 0.630198
+26 0.868972 0.419367
+SURF 0x10
+mat 2
+refs 3
+11 0.815738 0.390903
+13 0.82759 0.400158
+14 0.802049 0.400126
+SURF 0x10
+mat 2
+refs 4
+13 0.82759 0.400158
+26 0.868972 0.419367
+25 0.592512 0.419367
+14 0.802049 0.400126
+SURF 0x10
+mat 2
+refs 3
+13 0.82759 0.400158
+21 0.870381 0.400166
+26 0.868972 0.419367
+SURF 0x10
+mat 2
+refs 3
+10 0.65909 0.40011
+14 0.802049 0.400126
+25 0.592512 0.419367
+SURF 0x10
+mat 2
+refs 3
+10 0.65909 0.40011
+12 0.633974 0.400079
+16 0.646741 0.390305
+SURF 0x10
+mat 2
+refs 3
+10 0.65909 0.40011
+25 0.592512 0.419367
+12 0.633974 0.400079
+SURF 0x10
+mat 2
+refs 3
+12 0.633974 0.400079
+25 0.592512 0.419367
+15 0.593772 0.400063
+SURF 0x10
+mat 2
+refs 3
+3 0.5868 0.404018
+15 0.593772 0.400063
+25 0.592512 0.419367
+SURF 0x10
+mat 2
+refs 3
+3 0.5868 0.404018
+25 0.592512 0.419367
+18 0.582238 0.411238
+SURF 0x10
+mat 2
+refs 4
+17 0.582209 0.639485
+18 0.582238 0.411238
+25 0.592512 0.419367
+24 0.592512 0.630198
+SURF 0x10
+mat 2
+refs 3
+2 0.585964 0.647404
+17 0.582209 0.639485
+24 0.592512 0.630198
+SURF 0x10
+mat 2
+refs 3
+2 0.585964 0.647404
+24 0.592512 0.630198
+23 0.593103 0.650774
+SURF 0x10
+mat 2
+refs 3
+6 0.658939 0.650802
+8 0.646427 0.660203
+9 0.634329 0.650778
+SURF 0x10
+mat 2
+refs 3
+4 0.81599 0.661199
+7 0.803219 0.650817
+5 0.828303 0.650865
+SURF 0x10
+mat 2
+refs 3
+5 0.828303 0.650865
+27 0.868972 0.630198
+22 0.86956 0.65088
+SURF 0x10
+mat 2
+refs 4
+5 0.828303 0.650865
+7 0.803219 0.650817
+24 0.592512 0.630198
+27 0.868972 0.630198
+SURF 0x10
+mat 2
+refs 3
+6 0.658939 0.650802
+24 0.592512 0.630198
+7 0.803219 0.650817
+SURF 0x10
+mat 2
+refs 3
+6 0.658939 0.650802
+9 0.634329 0.650778
+24 0.592512 0.630198
+SURF 0x10
+mat 2
+refs 3
+9 0.634329 0.650778
+23 0.593103 0.650774
+24 0.592512 0.630198
+SURF 0x10
+mat 2
+refs 4
+27 0.868972 0.630198
+24 0.592512 0.630198
+31 0.592512 0.630198
+28 0.868972 0.630198
+SURF 0x10
+mat 2
+refs 4
+26 0.868972 0.419367
+27 0.868972 0.630198
+28 0.868972 0.630198
+29 0.868972 0.419367
+SURF 0x10
+mat 2
+refs 4
+25 0.592512 0.419367
+26 0.868972 0.419367
+29 0.868972 0.419367
+30 0.592512 0.419367
+SURF 0x10
+mat 2
+refs 4
+24 0.592512 0.630198
+25 0.592512 0.419367
+30 0.592512 0.419367
+31 0.592512 0.630198
+kids 0
+OBJECT poly
+name "CAUTION_PANEL_0"
+data 13
+CAUTION_PANEL
+crease 30.000000
+numvert 62
+-0.06841 0.00201 -0.38029
+-0.06841 0.00563 -0.38029
+-0.1595 0.00563 -0.37981
+-0.1595 0.00201 -0.37981
+-0.15983 0.00563 -0.27084
+-0.15983 0.00201 -0.27084
+-0.06842 0.00201 -0.27115
+-0.06842 0.00563 -0.27115
+-0.16433 0.00563 -0.35724
+-0.16433 0.00201 -0.35724
+-0.16113 0.00563 -0.36186
+-0.16113 0.00201 -0.36186
+-0.16111 0.00563 -0.29825
+-0.16111 0.00201 -0.29825
+-0.16112 0.00563 -0.35244
+-0.16112 0.00201 -0.35244
+-0.16436 0.00563 -0.2937
+-0.16436 0.00201 -0.2937
+-0.1611 0.00563 -0.289
+-0.1611 0.00201 -0.289
+-0.06695 0.00563 -0.2983
+-0.06349 0.00563 -0.35714
+-0.06694 0.00563 -0.28887
+-0.06697 0.00563 -0.36159
+-0.06696 0.00563 -0.352
+-0.06693 0.00563 -0.27377
+-0.06327 0.00563 -0.29366
+-0.06695 0.00201 -0.2983
+-0.06349 0.00201 -0.35714
+-0.06694 0.00201 -0.28887
+-0.06696 0.00201 -0.352
+-0.06697 0.00201 -0.36159
+-0.06327 0.00201 -0.29366
+-0.06693 0.00201 -0.27377
+-0.15686 0.00563 -0.26943
+-0.07113 0.00563 -0.26944
+-0.15686 0.00201 -0.26943
+-0.07113 0.00201 -0.26944
+-0.07127 0.00563 -0.38141
+-0.15676 0.00563 -0.3814
+-0.07127 0.00201 -0.38141
+-0.15676 0.00201 -0.3814
+-0.06697 0.00563 -0.37767
+-0.06697 0.00201 -0.37767
+-0.16114 0.00563 -0.37736
+-0.16114 0.00201 -0.37736
+-0.1611 0.00563 -0.27352
+-0.1611 0.00201 -0.27352
+-0.1611 0.00563 -0.27352
+-0.1611 0.00201 -0.27352
+-0.15337 0.00563 -0.2733
+-0.15337 0.00201 -0.2733
+-0.07418 0.00201 -0.2733
+-0.07418 0.00563 -0.2733
+-0.07418 0.00563 -0.37714
+-0.07418 0.00201 -0.37714
+-0.15337 0.00201 -0.37714
+-0.15337 0.00563 -0.37714
+-0.15337 0.00459 -0.37714
+-0.07418 0.00459 -0.37714
+-0.07418 0.00459 -0.2733
+-0.15337 0.00459 -0.2733
+numsurf 33
+SURF 0x10
+mat 0
+refs 4
+4 0 0
+5 0 1
+36 1 1
+34 1 0
+SURF 0x10
+mat 0
+refs 4
+34 0 0
+36 0 1
+37 1 1
+35 1 0
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 0 1
+35 1 1
+37 1 0
+SURF 0x10
+mat 0
+refs 4
+0 0 0
+40 0 1
+38 1 1
+1 1 0
+SURF 0x10
+mat 0
+refs 4
+38 0 0
+39 1 0
+41 1 1
+40 0 1
+SURF 0x10
+mat 0
+refs 4
+2 0 0
+39 0 1
+41 1 1
+3 1 0
+SURF 0x10
+mat 0
+refs 4
+4 0 0
+46 0 1
+47 1 1
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+18 0 0
+46 1 0
+47 1 1
+19 0 1
+SURF 0x10
+mat 0
+refs 4
+16 0 0
+17 0 1
+19 1 1
+18 1 0
+SURF 0x10
+mat 0
+refs 4
+12 0 0
+13 0 1
+17 1 1
+16 1 0
+SURF 0x10
+mat 0
+refs 4
+12 0 0
+13 1 0
+15 1 1
+14 0 1
+SURF 0x10
+mat 0
+refs 4
+8 0 0
+9 0 1
+15 1 1
+14 1 0
+SURF 0x10
+mat 0
+refs 4
+8 0 0
+10 0 1
+11 1 1
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+10 0 0
+11 1 0
+45 1 1
+44 0 1
+SURF 0x10
+mat 0
+refs 4
+2 0 0
+3 0 1
+45 1 1
+44 1 0
+SURF 0x10
+mat 0
+refs 4
+0 0 0
+1 0 1
+42 1 1
+43 1 0
+SURF 0x10
+mat 0
+refs 4
+23 0 0
+42 1 0
+43 1 1
+31 0 1
+SURF 0x10
+mat 0
+refs 4
+21 0 0
+28 0 1
+31 1 1
+23 1 0
+SURF 0x10
+mat 0
+refs 4
+21 0 0
+24 0 1
+30 1 1
+28 1 0
+SURF 0x10
+mat 0
+refs 4
+20 0 0
+24 1 0
+30 1 1
+27 0 1
+SURF 0x10
+mat 0
+refs 4
+20 0 0
+26 0 1
+32 1 1
+27 1 0
+SURF 0x10
+mat 0
+refs 4
+22 0 0
+29 0 1
+32 1 1
+26 1 0
+SURF 0x10
+mat 0
+refs 4
+22 0 0
+29 1 0
+33 1 1
+25 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+33 0 1
+25 1 1
+7 1 0
+SURF 0x10
+mat 2
+refs 4
+47 0 0
+46 1 0
+48 1 1
+49 0 1
+SURF 0x10
+mat 2
+refs 4
+49 0 0
+48 1 0
+50 1 1
+51 0 1
+SURF 0x10
+mat 2
+refs 4
+33 0 0
+25 1 0
+53 1 1
+52 0 1
+SURF 0x10
+mat 2
+refs 4
+52 0 0
+55 0 1
+56 1 1
+51 1 0
+SURF 0x10
+mat 2
+refs 4
+53 0 0
+52 1 0
+55 1 1
+54 0 1
+SURF 0x10
+mat 2
+refs 4
+51 0 0
+50 1 0
+57 1 1
+56 0 1
+SURF 0x10
+mat 2
+refs 4
+56 0 0
+57 1 0
+54 1 1
+55 0 1
+SURF 0x10
+mat 2
+refs 4
+45 0 0
+44 1 0
+57 1 1
+56 0 1
+SURF 0x10
+mat 3
+refs 4
+61 0.592512 0.630198
+60 0.592512 0.419367
+59 0.868972 0.419367
+58 0.868972 0.630198
+kids 0
+OBJECT poly
+name "CABIN_PRESS_unlit"
+data 17
+CABIN_PRESS_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12214 0.00815 -0.37404
+-0.11414 0.00815 -0.37403
+-0.12214 0.00815 -0.35137
+-0.11414 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.860799 0.527354
+0 0.86082 0.547902
+2 0.802626 0.547902
+3 0.802605 0.527354
+kids 0
+OBJECT poly
+name "CABIN_PRESS_lit"
+data 15
+CABIN_PRESS_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11414 0.00815 -0.35136
+-0.12214 0.00815 -0.35137
+-0.11414 0.00815 -0.37403
+-0.12214 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.66215 0.918989
+0 0.682699 0.918968
+2 0.682699 0.977162
+3 0.66215 0.977183
+kids 0
+OBJECT poly
+name "CABIN_PRESS.001"
+data 11
+CABIN_PRESS
+crease 30.000000
+numvert 12
+-0.11414 0.00815 -0.35136
+-0.12214 0.00815 -0.35137
+-0.11414 0.00815 -0.37403
+-0.12214 0.00815 -0.37404
+-0.11361 0.00815 -0.37489
+-0.11361 0.00815 -0.3508
+-0.12277 0.00815 -0.3508
+-0.12277 0.00815 -0.37489
+-0.12277 0.00464 -0.3508
+-0.11361 0.00464 -0.3508
+-0.11361 0.00464 -0.37489
+-0.12277 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "C_ADC_unlit"
+data 11
+C_ADC_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.12214 0.00815 -0.29907
+-0.11414 0.00815 -0.29906
+-0.12214 0.00815 -0.2764
+-0.11414 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658745 0.527229
+0 0.658766 0.547777
+2 0.600572 0.547777
+3 0.600551 0.527229
+kids 0
+OBJECT poly
+name "C_ADC_lit"
+data 9
+C_ADC_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11414 0.00815 -0.27639
+-0.12214 0.00815 -0.2764
+-0.11414 0.00815 -0.29906
+-0.12214 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.662392 0.717503
+0 0.68294 0.717482
+2 0.68294 0.775676
+3 0.662392 0.775697
+kids 0
+OBJECT poly
+name "C_ADC.001"
+data 5
+C_ADC
+crease 30.000000
+numvert 12
+-0.11414 0.00815 -0.27639
+-0.12214 0.00815 -0.2764
+-0.11414 0.00815 -0.29906
+-0.12214 0.00815 -0.29907
+-0.11361 0.00815 -0.29992
+-0.11361 0.00815 -0.27584
+-0.12277 0.00815 -0.27584
+-0.12277 0.00815 -0.29992
+-0.12277 0.00464 -0.27584
+-0.11361 0.00464 -0.27584
+-0.11361 0.00464 -0.29992
+-0.12277 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "BUC_unlit"
+data 9
+BUC_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.11259 0.00815 -0.32413
+-0.10458 0.00815 -0.32412
+-0.11259 0.00815 -0.30146
+-0.10458 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.726112 0.501787
+0 0.726133 0.522336
+2 0.667939 0.522336
+3 0.667918 0.501787
+kids 0
+OBJECT poly
+name "BUC_lit"
+data 7
+BUC_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.10458 0.00815 -0.30145
+-0.11259 0.00815 -0.30146
+-0.10458 0.00815 -0.32412
+-0.11259 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.687691 0.784602
+0 0.708239 0.784581
+2 0.708239 0.842775
+3 0.687691 0.842796
+kids 0
+OBJECT poly
+name "BUC.001"
+data 3
+BUC
+crease 30.000000
+numvert 12
+-0.10458 0.00815 -0.30145
+-0.11259 0.00815 -0.30146
+-0.10458 0.00815 -0.32412
+-0.11259 0.00815 -0.32413
+-0.10406 0.00815 -0.32498
+-0.10406 0.00815 -0.3009
+-0.11322 0.00815 -0.3009
+-0.11322 0.00815 -0.32498
+-0.11322 0.00464 -0.3009
+-0.10406 0.00464 -0.3009
+-0.10406 0.00464 -0.32498
+-0.11322 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "AVIONICS_unlit"
+data 14
+AVIONICS_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.15079 0.00815 -0.3491
+-0.14278 0.00815 -0.34909
+-0.15079 0.00815 -0.32643
+-0.14278 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.793451 0.603606
+0 0.793472 0.624154
+2 0.735278 0.624154
+3 0.735257 0.603606
+kids 0
+OBJECT poly
+name "AVIONICS_lit"
+data 12
+AVIONICS_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14278 0.00815 -0.32642
+-0.15079 0.00815 -0.32643
+-0.14278 0.00815 -0.34909
+-0.15079 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.5858 0.851505
+0 0.606348 0.851484
+2 0.606348 0.909678
+3 0.5858 0.909699
+kids 0
+OBJECT poly
+name "AVIONICS.001"
+data 8
+AVIONICS
+crease 30.000000
+numvert 12
+-0.14278 0.00815 -0.32642
+-0.15079 0.00815 -0.32643
+-0.14278 0.00815 -0.34909
+-0.15079 0.00815 -0.3491
+-0.14226 0.00815 -0.34995
+-0.14226 0.00815 -0.32586
+-0.15142 0.00815 -0.32586
+-0.15142 0.00815 -0.34995
+-0.15142 0.00464 -0.32586
+-0.14226 0.00464 -0.32586
+-0.14226 0.00464 -0.34995
+-0.15142 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "ANTI_SKID_unlit"
+data 15
+ANTI_SKID_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.15079 0.00815 -0.37404
+-0.14278 0.00815 -0.37403
+-0.15079 0.00815 -0.35137
+-0.14278 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.86057 0.60357
+0 0.860591 0.624118
+2 0.802397 0.624118
+3 0.802375 0.60357
+kids 0
+OBJECT poly
+name "ANTI_SKID_lit"
+data 13
+ANTI_SKID_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14278 0.00815 -0.35136
+-0.15079 0.00815 -0.35137
+-0.14278 0.00815 -0.37403
+-0.15079 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.586077 0.919314
+0 0.606625 0.919293
+2 0.606625 0.977487
+3 0.586077 0.977508
+kids 0
+OBJECT poly
+name "ANTI_SKID.001"
+data 9
+ANTI_SKID
+crease 30.000000
+numvert 12
+-0.14278 0.00815 -0.35136
+-0.15079 0.00815 -0.35137
+-0.14278 0.00815 -0.37403
+-0.15079 0.00815 -0.37404
+-0.14226 0.00815 -0.37489
+-0.14226 0.00815 -0.3508
+-0.15142 0.00815 -0.3508
+-0.15142 0.00815 -0.37489
+-0.15142 0.00464 -0.3508
+-0.14226 0.00464 -0.3508
+-0.14226 0.00464 -0.37489
+-0.15142 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "AFT_NOT_ENGAGED_unlit"
+data 21
+AFT_NOT_ENGAGED_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14135 0.00815 -0.3491
+-0.13334 0.00815 -0.34909
+-0.14135 0.00815 -0.32643
+-0.13334 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.793163 0.578067
+0 0.793184 0.598616
+2 0.73499 0.598616
+3 0.734969 0.578067
+kids 0
+OBJECT poly
+name "AFT_NOT_ENGAGED_lit"
+data 19
+AFT_NOT_ENGAGED_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.13334 0.00815 -0.32642
+-0.14135 0.00815 -0.32643
+-0.13334 0.00815 -0.34909
+-0.14135 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.611275 0.851742
+0 0.631824 0.851721
+2 0.631824 0.909914
+3 0.611275 0.909936
+kids 0
+OBJECT poly
+name "AFT_NOT_ENGAGED.001"
+data 15
+AFT_NOT_ENGAGED
+crease 30.000000
+numvert 12
+-0.13334 0.00815 -0.32642
+-0.14135 0.00815 -0.32643
+-0.13334 0.00815 -0.34909
+-0.14135 0.00815 -0.3491
+-0.13282 0.00815 -0.34995
+-0.13282 0.00815 -0.32586
+-0.14198 0.00815 -0.32586
+-0.14198 0.00815 -0.34995
+-0.14198 0.00464 -0.32586
+-0.13282 0.00464 -0.32586
+-0.13282 0.00464 -0.34995
+-0.14198 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "AFT_FUEL_LOW_unlit"
+data 18
+AFT_FUEL_LOW_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14135 0.00815 -0.32413
+-0.13334 0.00815 -0.32412
+-0.14135 0.00815 -0.30146
+-0.13334 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.726479 0.577996
+0 0.7265 0.598545
+2 0.668306 0.598545
+3 0.668285 0.577996
+kids 0
+OBJECT poly
+name "AFT_FUEL_LOW_lit"
+data 16
+AFT_FUEL_LOW_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.13334 0.00815 -0.30145
+-0.14135 0.00815 -0.30146
+-0.13334 0.00815 -0.32412
+-0.14135 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.611599 0.784436
+0 0.632147 0.784415
+2 0.632147 0.842609
+3 0.611599 0.84263
+kids 0
+OBJECT poly
+name "AFT_FUEL_LOW.001"
+data 12
+AFT_FUEL_LOW
+crease 30.000000
+numvert 12
+-0.13334 0.00815 -0.30145
+-0.14135 0.00815 -0.30146
+-0.13334 0.00815 -0.32412
+-0.14135 0.00815 -0.32413
+-0.13282 0.00815 -0.32498
+-0.13282 0.00815 -0.3009
+-0.14198 0.00815 -0.3009
+-0.14198 0.00815 -0.32498
+-0.14198 0.00464 -0.3009
+-0.13282 0.00464 -0.3009
+-0.13282 0.00464 -0.32498
+-0.14198 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "ADC_unlit"
+data 9
+ADC_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.14135 0.00815 -0.29907
+-0.13334 0.00815 -0.29906
+-0.14135 0.00815 -0.2764
+-0.13334 0.00815 -0.27639
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.658859 0.577958
+0 0.65888 0.598506
+2 0.600686 0.598506
+3 0.600665 0.577958
+kids 0
+OBJECT poly
+name "ADC_lit"
+data 7
+ADC_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.13334 0.00815 -0.27639
+-0.14135 0.00815 -0.2764
+-0.13334 0.00815 -0.29906
+-0.14135 0.00815 -0.29907
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.611428 0.717404
+0 0.631976 0.717383
+2 0.631976 0.775577
+3 0.611428 0.775598
+kids 0
+OBJECT poly
+name "ADC.001"
+data 3
+ADC
+crease 30.000000
+numvert 12
+-0.13334 0.00815 -0.27639
+-0.14135 0.00815 -0.2764
+-0.13334 0.00815 -0.29906
+-0.14135 0.00815 -0.29907
+-0.13282 0.00815 -0.29992
+-0.13282 0.00815 -0.27584
+-0.14198 0.00815 -0.27584
+-0.14198 0.00815 -0.29992
+-0.14198 0.00464 -0.27584
+-0.13282 0.00464 -0.27584
+-0.13282 0.00464 -0.29992
+-0.14198 0.00464 -0.29992
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "----.005"
+data 8
+----.003
+crease 30.000000
+numvert 12
+-0.07623 0.00815 -0.35136
+-0.08423 0.00815 -0.35137
+-0.07623 0.00815 -0.37403
+-0.08423 0.00815 -0.37404
+-0.07571 0.00815 -0.37489
+-0.07571 0.00815 -0.3508
+-0.08486 0.00815 -0.3508
+-0.08486 0.00815 -0.37489
+-0.08486 0.00464 -0.3508
+-0.07571 0.00464 -0.3508
+-0.07571 0.00464 -0.37489
+-0.08486 0.00464 -0.37489
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "----.003_unlit"
+data 14
+----.003_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08423 0.00815 -0.37404
+-0.07623 0.00815 -0.37403
+-0.08423 0.00815 -0.35137
+-0.07623 0.00815 -0.35136
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.861101 0.425758
+0 0.861122 0.446306
+2 0.802928 0.446306
+3 0.802907 0.425758
+kids 0
+OBJECT poly
+name "----.003_lit"
+data 12
+----.003_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.07623 0.00815 -0.35136
+-0.08423 0.00815 -0.35137
+-0.07623 0.00815 -0.37403
+-0.08423 0.00815 -0.37404
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.763846 0.918989
+0 0.784395 0.918968
+2 0.784395 0.977162
+3 0.763846 0.977183
+kids 0
+OBJECT poly
+name "----.003"
+data 8
+----.002
+crease 30.000000
+numvert 12
+-0.07623 0.00815 -0.32642
+-0.08423 0.00815 -0.32643
+-0.07623 0.00815 -0.34909
+-0.08423 0.00815 -0.3491
+-0.07571 0.00815 -0.34995
+-0.07571 0.00815 -0.32586
+-0.08486 0.00815 -0.32586
+-0.08486 0.00815 -0.34995
+-0.08486 0.00464 -0.32586
+-0.07571 0.00464 -0.32586
+-0.07571 0.00464 -0.34995
+-0.08486 0.00464 -0.34995
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0
+OBJECT poly
+name "----.002_unlit"
+data 14
+----.002_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08423 0.00815 -0.3491
+-0.07623 0.00815 -0.34909
+-0.08423 0.00815 -0.32643
+-0.07623 0.00815 -0.32642
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.793127 0.425732
+0 0.793148 0.44628
+2 0.734954 0.44628
+3 0.734933 0.425732
+kids 0
+OBJECT poly
+name "----.002_lit"
+data 12
+----.002_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.07623 0.00815 -0.32642
+-0.08423 0.00815 -0.32643
+-0.07623 0.00815 -0.34909
+-0.08423 0.00815 -0.3491
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.763924 0.851826
+0 0.784472 0.851805
+2 0.784472 0.909999
+3 0.763924 0.91002
+kids 0
+OBJECT poly
+name "----.001_unlit"
+data 14
+----.001_unlit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.08423 0.00815 -0.32413
+-0.07623 0.00815 -0.32412
+-0.08423 0.00815 -0.30146
+-0.07623 0.00815 -0.30145
+numsurf 1
+SURF 0x10
+mat 2
+refs 4
+1 0.72555 0.425753
+0 0.725571 0.446301
+2 0.667377 0.446301
+3 0.667355 0.425753
+kids 0
+OBJECT poly
+name "----.001_lit"
+data 12
+----.001_lit
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+crease 30.000000
+numvert 4
+-0.07623 0.00815 -0.30145
+-0.08423 0.00815 -0.30146
+-0.07623 0.00815 -0.32412
+-0.08423 0.00815 -0.32413
+numsurf 1
+SURF 0x10
+mat 1
+refs 4
+1 0.763832 0.784224
+0 0.78438 0.784203
+2 0.78438 0.842397
+3 0.763832 0.842418
+kids 0
+OBJECT poly
+name "----.000"
+data 8
+----.001
+crease 30.000000
+numvert 12
+-0.07623 0.00815 -0.30145
+-0.08423 0.00815 -0.30146
+-0.07623 0.00815 -0.32412
+-0.08423 0.00815 -0.32413
+-0.07571 0.00815 -0.32498
+-0.07571 0.00815 -0.3009
+-0.08486 0.00815 -0.3009
+-0.08486 0.00815 -0.32498
+-0.08486 0.00464 -0.3009
+-0.07571 0.00464 -0.3009
+-0.07571 0.00464 -0.32498
+-0.08486 0.00464 -0.32498
+numsurf 8
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+6 1 0
+1 1 1
+3 0 1
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+3 1 0
+2 1 1
+4 0 1
+SURF 0x10
+mat 0
+refs 4
+2 1 1
+0 0 1
+5 0 0
+4 1 0
+SURF 0x10
+mat 0
+refs 4
+0 1 1
+1 0 1
+6 0 0
+5 1 0
+SURF 0x10
+mat 0
+refs 4
+5 1 1
+6 0 1
+8 0 0
+9 1 0
+SURF 0x10
+mat 0
+refs 4
+4 1 1
+5 0 1
+9 0 0
+10 1 0
+SURF 0x10
+mat 0
+refs 4
+7 0 0
+4 1 0
+10 1 1
+11 0 1
+SURF 0x10
+mat 0
+refs 4
+6 0 0
+7 1 0
+11 1 1
+8 0 1
+kids 0

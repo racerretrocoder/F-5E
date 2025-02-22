@@ -10,7 +10,17 @@
 
 
 
+ <animation>
+    <object-name>mount</object-name>
 
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/flood-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+	      </animation>
 
  <animation>
   <type>rotate</type>

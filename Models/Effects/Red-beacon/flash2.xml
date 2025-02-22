@@ -14,6 +14,12 @@
   <spherical>true</spherical>
  </animation>
 
+
+	<effect>
+      <inherits-from>Effects/model-transparent</inherits-from>
+       <object-name>redflash</object-name>
+   </effect>
+
  <animation>
   <type>select</type>
   <object-name>redflash</object-name>

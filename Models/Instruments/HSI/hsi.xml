@@ -5,6 +5,21 @@
 	<name>HSI</name>
 	<path>hsi.ac</path>
 
+
+
+ <animation>
+    <object-name>HSI-bkg</object-name>
+
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/flood-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+	      </animation>
+
+
 	<animation>
 		<type>rotate</type>
 		<object-name>HSI-compass-card</object-name>

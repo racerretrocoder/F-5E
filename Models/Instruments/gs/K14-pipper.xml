@@ -9,6 +9,11 @@
     <max-m>15</max-m>
   </animation>
   	
+
+
+
+
+    
   <animation>
     <type>translate</type>
     <object-name>diamondTop</object-name>
@@ -178,6 +183,13 @@
   <object-name>rocketLadder</object-name>
   <object-name>cross</object-name>
  </animation>
+
+  	<effect>
+      <inherits-from>Effects/model-transparent</inherits-from>
+    <object-name>everything</object-name>
+
+   </effect>
+
  
  <animation>
   <type>material</type>
@@ -185,7 +197,7 @@
   <interpolation>
       <entry>
          <ind>1</ind>
-         <dep>1.0</dep>
+         <dep>3.0</dep>
       </entry>
 	  <entry>
          <ind>0</ind>

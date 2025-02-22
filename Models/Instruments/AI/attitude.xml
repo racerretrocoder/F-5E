@@ -3,6 +3,30 @@
 
  <path>attitude.ac</path>
 
+
+
+  	<effect>
+      <inherits-from>Effects/model-transparent</inherits-from>
+    <object-name>glass</object-name>
+    <object-name>MiddleBezel</object-name>
+    <object-name>InnerBezel</object-name>
+    <object-name>sillouette</object-name>
+    <object-name>bezelcylinder</object-name>
+   </effect>
+
+
+  <animation>
+   <object-name>ball</object-name>
+       <object-name>sillouette</object-name>
+   <type>material</type>
+    <emission> 
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+        <red>0.75</red>
+        <green>0.55</green>
+        <blue>0.35</blue>
+      </emission>
+  </animation>
+
  <animation>
   <type>rotate</type>
   <object-name>ball</object-name>
