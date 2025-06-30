@@ -105,7 +105,7 @@ var Loading_missile = func(name)
     elsif(name == "Aim-9M")
     {
         # AIM-9m :short-range A2A,IR seeker,
-        flareres = 0.85; 
+        flareres = 0.99; 
 	typeid = 69; # This is not a Aim-9m this is an Aim-9x with way less homing capabilites. So you can evade it with out the need for flares. just pull a manuver so that its 30deg away from the seeker and there you go   
         address = "Aircraft/F-5E/Models/Stores/Missiles/AIM-9/AIM-9M-smoke.xml";
         NoSmoke = "Aircraft/F-5E/Models/Stores/Missiles/AIM-9/AIM-9M.xml";
@@ -114,7 +114,7 @@ var Loading_missile = func(name)
         fovdeg = 85;                                 # Test missile for evading with no countermessures
         detectionfovdeg = 45;                        # Test missile for evading with no countermessures
         trackmaxdeg = 85;                            # Test missile for evading with no countermessures
-        maxg = 50;                                    #
+        maxg = 40;                                    #
         thrustlbs = 800;            
         thrustdurationsec = 1;       
         thrustlbsstage2 = 800;
@@ -133,9 +133,6 @@ var Loading_missile = func(name)
         sdspeed = 0.0;
         isbomb = 0;
     }
-
-
-
 
     elsif(name == "GBU-39")
     {
@@ -196,6 +193,36 @@ var Loading_missile = func(name)
      sdspeed = 0;
      chute = 0;
      isbomb = 1;
+ } elsif(name == "MK-82")
+ {
+        # Mm yes much bomb,
+                              flareres = 1;
+	    typeid = 18;
+     address = "Aircraft/F-5E/Models/Stores/BOMB/BOMB.xml"; 
+     NoSmoke = "Aircraft/F-5E/Models/Stores/BOMB/BOMB.xml"; # for now
+     Explosion = "Aircraft/F-5E/Models/Effects/MissileExplosion/explosionGBU.xml";
+     maxdetectionrngnm = 30;                       # 
+
+     #GPS system
+     fovdeg = 360;                                 # seeker optical FOV
+     detectionfovdeg = 360;                        # Search pattern diameter (rosette scan)
+     trackmaxdeg = 360;                            # Seeker max total angular rotation
+     maxg = 2;                                    # 
+     thrustlbs = 0.00;                             # 
+     thrustdurationsec = 100;                        #
+     weightlaunchlbs = 186;
+     weightwarheadlbs = 1000;
+     dragcoeff = 0.05;                              # guess; original 0.05
+     dragarea = 0.075;                             # sq ft
+     maxExplosionRange = 50;                       
+     maxspeed = 5;                                 # In Mach
+     life = 80000000000000;
+     fox = "A/G";   
+     rail = "true";
+     cruisealt = 0;
+     sdspeed = 0;
+     chute = 0;
+     isbomb = 1;
  }
 
 
@@ -211,10 +238,10 @@ var Loading_missile = func(name)
 
     elsif(name == "Aim-7") #Debug missile
     {
-                              flareres = 0.8;
+                              flareres = 0.9;
   	typeid = 52; #Overridden at the end of missile.nas
-        address = "Aircraft/F-22/Models/Stores/Missiles/AIM7/AIM7-smoke.xml";
-        NoSmoke = "Aircraft/F-22/Models/Stores/Missiles/AIM7/AIM7.xml";
+        address =   "Aircraft/F-22/Models/Stores/Missiles/AIM7/AIM7-smoke.xml";
+        NoSmoke =   "Aircraft/F-22/Models/Stores/Missiles/AIM7/AIM7.xml";
         Explosion = "Aircraft/F-22/Models/Effects/MissileExplosion/explosion.xml";
         maxdetectionrngnm = 38.8;                    #  
         fovdeg = 180;                                #
@@ -225,7 +252,7 @@ var Loading_missile = func(name)
         thrustlbsstage2 = 280;
         thrustdurationsec = 20;
         thrustdurationsecstage2 = 18;                      # 
-        weightlaunchlbs = 4021; # weightlaunch + fuel
+        weightlaunchlbs = 121; # weightlaunch + fuel
         weightwarheadlbs = 44;
         dragcoeff = 0.17;                              # really slow lowerd it a bit
         dragarea = 0.0236;                            # sq ft
@@ -235,7 +262,7 @@ var Loading_missile = func(name)
         sdspeed = 0.4999999;                         # Test Self Destruct Speed. in mach
         fox = "Fox 3";
         rail = "false";
-        cruisealt = 5000;
+        cruisealt = 0;
         chute = 0;
         isbomb = 0;
     }
@@ -270,42 +297,6 @@ var Loading_missile = func(name)
         cruisealt = 12000;     
         chute = 0;
         isbomb = 0;
-    }
-
-  elsif(name == "TB-01")
-    {
-        # This is a dangerous experimental Nasal Deployed bomb
-        # see TB01.nas for what happens when this bomb hits the ground!
-        # Debug Weapon
-
-        flareres = 1;
-	    typeid = 18;
-        address = "Aircraft/F-22/Models/Stores/Missiles/TB01/TB01.xml"; 
-        NoSmoke = "Aircraft/F-22/Models/Stores/Missiles/TB01/TB01.xml"; # for now
-        Explosion = "Aircraft/F-22/Models/Effects/MissileExplosion/explosionGBU.xml";
-        maxdetectionrngnm = 30;                       # 
-        
-        # This is a free drop bomb.
-
-        fovdeg = 0;                                 # seeker optical FOV
-        detectionfovdeg = 0;                        # Search pattern diameter (rosette scan)
-        trackmaxdeg = 0;                            # Seeker max total angular rotation
-        maxg = 2;                                    # 
-        thrustlbs = 0.00;                             # 
-        thrustdurationsec = 100;                        #
-        weightlaunchlbs = 186;
-        weightwarheadlbs = 1000;
-        dragcoeff = 0.05;                              # guess; original 0.05
-        dragarea = 0.075;                             # sq ft
-        maxExplosionRange = 50;                       
-        maxspeed = 5;                                 # In Mach
-        life = 80000000000000;
-        fox = "Fox 3";    
-        rail = "false";
-        cruisealt = 0;
-        sdspeed = 0; # Weapon self distructs if its slower than mach  0
-        chute = 0;
-        isbomb = 1;
     }
 
     elsif(name == "eject")   # Used for the ejction seat. Not a missile so we call fox 1 and leave it

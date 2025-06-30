@@ -644,6 +644,93 @@
 			<volume>1</volume>
 		</flap>
 
+
+		<aim9>
+			<name>aim9caged</name>
+			<mode>looped</mode>
+			<path>Aircraft/F-5E/Sounds/aimcage.wav</path>
+			<volume>1</volume>
+			<condition>
+				<and>
+								<equals>
+					<property>/controls/armament/stick-selector</property>
+					<value>2</value>
+				</equals>
+				<equals>
+					<property>/controls/armament/selected-weapon</property>
+					<value>Aim-9M</value>
+				</equals>
+					<property>/controls/armament/sidelock</property>
+					<property>/sim/current-view/internal</property>
+				</and>
+			</condition>
+		</aim9>
+		<aim9>
+			<name>aim9caged2</name>
+			<mode>looped</mode>
+			<path>Aircraft/F-5E/Sounds/aimcage.wav</path>
+			<volume>1</volume>
+			<condition>
+				<and>
+								<equals>
+					<property>/controls/armament/stick-selector</property>
+					<value>2</value>
+				</equals>
+								<equals>
+					<property>/controls/armament/selected-weapon</property>
+					<value>Aim-9M</value>
+				</equals>
+					<property>/controls/armament/sidelock</property>
+					<property>/sim/current-view/internal</property>
+				</and>
+			</condition>
+		</aim9>
+
+		<aim9>
+			<name>aim9uncaged</name>
+			<mode>looped</mode>
+			<path>Aircraft/F-5E/Sounds/aimunlock.wav</path>
+			<volume>1</volume>
+			<condition>
+				<and>
+								<equals>
+					<property>/controls/armament/stick-selector</property>
+					<value>2</value>
+				</equals>
+				<equals>
+					<property>/controls/armament/selected-weapon</property>
+					<value>Aim-9M</value>
+				</equals>
+				<not>
+					<property>/controls/armament/sidelock</property>
+				</not>
+					<property>/sim/current-view/internal</property>
+				</and>
+			</condition>
+		</aim9>
+		<aim9>
+			<name>aim9uncaged2</name>
+			<mode>looped</mode>
+			<path>Aircraft/F-5E/Sounds/aimunlock.wav</path>
+			<volume>1</volume>
+			<condition>
+				<and>
+				<equals>
+					<property>/controls/armament/stick-selector</property>
+					<value>2</value>
+				</equals>
+				<equals>
+					<property>/controls/armament/selected-weapon</property>
+					<value>Aim-9M</value>
+				</equals>
+				<not>
+					<property>/controls/armament/sidelock</property>
+				</not>
+					<property>/sim/current-view/internal</property>
+				</and>
+			</condition>
+		</aim9>
+
 		<missile_launch>
 			<name>missile_launch</name>
 			<mode>looped</mode>

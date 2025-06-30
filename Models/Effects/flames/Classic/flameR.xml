@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <path>flame.ac</path>
+  <nopreview/>
+
+  <animation>
+    <object-name>Reheat</object-name>
+  </animation>
+
+  <animation>
+    <type>noshadow</type>
+    <object-name>Reheat</object-name>
+  </animation>
+
+  <effect>
+    <inherits-from>Effects/model-transparent</inherits-from>
+    <object-name>Reheat</object-name>
+  </effect>
+
+  <animation>
+    <type>material</type>
+    <object-name>Reheat</object-name>
+    <emission>
+      <!-- controls/engines/engine[1]/throttle -->
+      <property>sim/multiplay/generic/float[15]</property>
+      <red>   1.000 </red>
+      <green> 0.800 </green>
+      <blue>  0.000 </blue>
+    </emission>
+  </animation>
+
+  <animation>
+    <type>spin</type>
+    <object-name>Reheat</object-name>
+    <!-- controls/engines/engine[1]/throttle -->
+    <property>sim/multiplay/generic/float[15]</property>
+    <factor> 300 </factor>
+    <axis>
+      <x> 1 </x>
+      <y> 0 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>scale</type>
+    <object-name>Reheat</object-name>
+    <!-- controls/engines/engine[1]/throttle -->
+    <property>sim/multiplay/generic/float[15]</property>
+    <x-min>    0.5 </x-min>
+    <y-min>    1.0 </y-min>
+    <z-min>    1.0 </z-min>
+    <x-factor> 3.5 </x-factor>
+    <y-factor> 1.0 </y-factor>
+    <z-factor> 1.0 </z-factor>
+  </animation>
+
+</PropertyList>

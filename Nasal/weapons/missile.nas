@@ -170,7 +170,7 @@ var MISSILE = {
         m.max_detect_rng    = getprop("controls/armament/missile/max-detection-rng-nm");
         m.max_seeker_dev    = getprop("controls/armament/missile/track-max-deg") / 2;
         m.force_lbs         = getprop("controls/armament/missile/thrust-lbs");
-        m.force_lbs_stage2    = getprop("controls/armament/missile/thrust-lbs-stage-2");
+        m.force_lbs_stage2    = getprop("controls/armament/missile/thrust-lbs-stage-2"); # 2025 updated
         m.thrust_duration   = getprop("controls/armament/missile/thrust-duration-sec");
         m.thrust_duration_stage2 = getprop("controls/armament/missile/thrust-duration-sec-stage2");
         m.weight_launch_lbs = getprop("controls/armament/missile/weight-launch-lbs");
@@ -188,6 +188,7 @@ var MISSILE = {
         m.cruisealt         = getprop("controls/armament/missile/cruise_alt");
         m.flareres          = getprop("controls/armament/missile/flareres");
         m.isbomb            = getprop("controls/armament/missile/isbomb");
+        m.f5eaim9locked     = 0; # Aim-9s wont track unless locked aim-9;
         m.drop_time             = 0;    
         m.deploy_time           = 0;  
         m.last_coord        = nil;
@@ -356,6 +357,10 @@ var MISSILE = {
 
     # this function is to convert for the missile from aircraft coordinate to absolute coordinate
     release: func(){
+        # Aim-9 Check
+        if (getprop("controls/armament/sidelock") == 1){
+            me.f5eaim9locked = 1;
+        }
         me.status = 2;
         #me.animation_flags_props();
         
@@ -592,7 +597,7 @@ print("Unique ID: ");
  print(unique);
     }
     if(tid == 0) { # where not given a typeID
- 
+                         if(me.NameOfMissile == "MK-82"){me.NameOfMissile="MK-82";typeID = 18;}  
                         if(me.NameOfMissile == "Aim-120"){me.NameOfMissile="Aim-120";typeID = 52;me.isradarmissile = 1;}
                         if(me.NameOfMissile == "Aim-7"){me.NameOfMissile="Aim-7";typeID = 55;me.isradarmissile = 1;}
                         if(me.NameOfMissile == "Aim-9x"){me.NameOfMissile="Aim-9x";typeID = 98;me.isradarmissile = 0;}
@@ -744,8 +749,10 @@ if(me.life_time > me.thrust_duration_stage2)
         }
         
       #  print("Engine thrust:", f_lbs);
+
+      # modifier before guidance!
         
-# Anti-Rad
+      # Anti-Rad
 
                     if(me.fox == "Magnum") {
                         print("Anti-Rad: Checking");
@@ -757,6 +764,13 @@ if(me.life_time > me.thrust_duration_stage2)
 
                         }
                     }
+
+      # F-5E Aim-9 lock check...
+                if(me.f5eaim9locked == 0 and me.NameOfMissile == "Aim-9M") {
+                    print("Aim-9 wasnt locked");
+                    me.reset_steering();
+                    me.free = 1;
+                }
 
 
         if(me.life_time > me.Life)
@@ -972,6 +986,7 @@ var OurLon       = props.globals.getNode("position/longitude-deg");
                         if(me.NameOfMissile == "GBU-39"){me.NameOfMissile="GBU-39";typeID = 18;}  # Missile definitions   
                         if(me.NameOfMissile == "JDAM"){me.NameOfMissile="JDAM";typeID = 35;}  
                         if(me.NameOfMissile == "Aim-9M"){me.NameOfMissile="Aim-9M";typeID = 69;}  
+                        if(me.NameOfMissile == "MK-82"){me.NameOfMissile="MK-82";typeID = 18;}  
                         if(me.NameOfMissile == "XMAA"){me.NameOfMissile="XMAA";typeID = 59;}  # Aim-132 This XMAA is tempory. testing a longrange BVR missile Can only be accessed if the callsign is the developers callsign. AKA: me :D
                         if(me.NameOfMissile == "AGM-154"){me.NameOfMissile="AGM-154";typeID = 4;}
                         if(me.NameOfMissile == "AGM-84"){me.NameOfMissile="AGM-84";typeID = 1;}         
@@ -1502,6 +1517,7 @@ var semiactive = 0;
                         #var typeID = 0;
     			var typeID = getprop("controls/armament/missile/typeid");
                 # missile defs
+                                        if(me.NameOfMissile == "MK-82"){me.NameOfMissile="MK-82";typeID = 18;}  
                         if(me.NameOfMissile == "Aim-120"){me.NameOfMissile="Aim-120";typeID = 52;}
                         if(me.NameOfMissile == "Aim-7"){me.NameOfMissile="Aim-7";typeID = 55;}
                         if(me.NameOfMissile == "Aim-9x"){me.NameOfMissile="Aim-9x";typeID = 98;}

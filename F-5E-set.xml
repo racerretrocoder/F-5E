@@ -416,7 +416,15 @@ David Culp,  davidculp2@comcast.net
 						</script>
             </binding>
           </item>
-
+    <item>
+	  		<label>Air To Air Semi Active Loadout</label>
+	  		<binding>
+	  			<command>nasal</command>
+	  			<script>
+	  			f5e.radarair();
+	  			</script>
+	  		</binding>
+	  	</item>
     <item>
 	  		<label>Air To Air Loadout</label>
 	  		<binding>
@@ -611,6 +619,17 @@ David Culp,  davidculp2@comcast.net
     </fuel>
   </consumables>
   <controls>
+<AI>
+<TGTCALLSIGN type="string">None</TGTCALLSIGN>
+<attack type="int">0</attack>
+<deploy-range type="int">60</deploy-range> <!--in NM-->
+<usehdgclose type="int">0</usehdgclose>
+<rdrcallsign type="string">None</rdrcallsign>
+<aileron type="string">None</aileron>
+<elevator type="string">None</elevator>
+<throttle type="string">None</throttle>
+<rudder type="string">None</rudder>
+</AI>
 
 <armament>
 <pos>
@@ -1614,6 +1633,18 @@ David Culp,  davidculp2@comcast.net
 	  <file>Aircraft/Instruments-3d/computing-gun-sights/Nasal/lead-computer.nas</file>
 	  <file>Aircraft/Instruments-3d/computing-gun-sights/K14/Nasal/K14-reticle.nas</file>
 	</K14>
+
+
+        <drone>
+      <file>Aircraft/F-5E/Nasal/drone.nas</file>
+    </drone>
+	  
+
+    <aitrack>
+      <file>Aircraft/F-5E/Nasal/AI.nas</file>
+    </aitrack>
+
+
   </nasal>
   <limits>
     <max-flap-extension-speed>

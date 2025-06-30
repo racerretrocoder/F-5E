@@ -148,6 +148,7 @@
  <animation>
   <type>select</type>
   <object-name>fixedRing</object-name>
+    <object-name>ae</object-name>
   <condition>
     <and>
       <property>/controls/armament/gunsight/mask-off</property>
@@ -182,6 +183,7 @@
   <object-name>fixedRing</object-name>
   <object-name>rocketLadder</object-name>
   <object-name>cross</object-name>
+    <object-name>ae</object-name>
  </animation>
 
   	<effect>
@@ -197,7 +199,7 @@
   <interpolation>
       <entry>
          <ind>1</ind>
-         <dep>3.0</dep>
+         <dep>4.0</dep>
       </entry>
 	  <entry>
          <ind>0</ind>
@@ -206,7 +208,7 @@
    </interpolation>
   <emission>
    <red>1.0</red>
-   <green>0.5</green>
+   <green>0.9</green>
    <blue>0.9</blue>
    <factor-prop>/controls/armament/gunsight/intensity</factor-prop>
   </emission>
@@ -247,9 +249,20 @@
     <object-name>diamondLR</object-name>
     <object-name>diamondLL</object-name>
  </animation> 
+
+
+ 
+ <animation>
+    <name>gyro-group2</name>	
+    <object-name>fixedRing</object-name>
+    <object-name>cross</object-name>
+    <object-name>ae</object-name>
+ </animation> 
  
   <!-- gyro sight elevation movement -->
  
+
+
  <animation>
     <type>translate</type>
     <object-name>gyro-group</object-name>
@@ -267,6 +280,32 @@
    <type>translate</type>
     <object-name>gyro-group</object-name>
     <property>/controls/armament/gunsight/azimuth</property>
+    <factor>0.185</factor>
+    <axis>
+      <x>0</x>
+	  <y>1</y>
+	  <z>0</z>
+    </axis>
+ </animation>
+
+
+  <animation>
+    <type>translate</type>
+    <object-name>gyro-group2</object-name>
+	<property>/controls/armament/gunsight/elevation2</property>
+    <factor>0.185</factor>
+    <axis>
+      <x>0</x>
+	  <y>0</y>
+	  <z>1</z>
+    </axis>
+ </animation>
+ 
+ <!-- gyro sight azimuth movement -->
+  <animation>
+   <type>translate</type>
+    <object-name>gyro-group2</object-name>
+    <property>/controls/armament/gunsight/azimuth2</property>
     <factor>0.185</factor>
     <axis>
       <x>0</x>

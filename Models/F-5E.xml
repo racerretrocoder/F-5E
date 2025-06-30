@@ -199,6 +199,7 @@
 	<object-name>pilonftcentral</object-name>
 </effect>-->
 
+
 <!-- Pilot -->
 
 <animation>
@@ -210,6 +211,27 @@
 </animation>
 
 <!-- Weapons -->
+
+<animation>
+	<type>select</type>
+	<object-name>externalpylon</object-name>
+	<object-name>internalpylon</object-name>
+	<object-name>pylontrava.005</object-name>
+	<object-name>pylontrava.002</object-name>
+	<object-name>pylontrava.004</object-name>
+	<object-name>pylontrava.003</object-name>
+	<object-name>pylontrava.001</object-name>
+	<object-name>pylontrava</object-name>
+	<object-name>MK-83_Mounts</object-name>
+	<condition>
+		<property>controls/pylonstype</property>
+	</condition>
+</animation>
+
+
+
+
+
 
 <animation>
 	<type>select</type>
@@ -246,6 +268,45 @@
 </animation>
 
 
+
+
+
+
+<animation>
+	<type>select</type>
+	<object-name>AIM71</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/weight[0]/selected</property>
+				<value>Aim-7</value>
+			</equals>
+			<equals>
+				<property>controls/armament/station[0]/release</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+
+<animation>
+	<type>select</type>
+	<object-name>AIM72</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/weight[1]/selected</property>
+				<value>Aim-7</value>
+			</equals>
+			<equals>
+				<property>controls/armament/station[1]/release</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+
+
 <animation>
 	<type>select</type>
 	<object-name>9m3</object-name>
@@ -264,6 +325,80 @@
 </animation>
 
 <!-- Jump the Center Pylon -->
+
+
+
+<animation>
+	<type>select</type>
+	<object-name>bomb1</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/weight[2]/selected</property>
+				<value>MK-82</value>
+			</equals>
+			<equals>
+				<property>controls/armament/station[2]/release</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+
+<animation>
+	<type>select</type>
+	<object-name>bomb2</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/weight[3]/selected</property>
+				<value>MK-82</value>
+			</equals>
+			<equals>
+				<property>controls/armament/station[3]/release</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+<animation>
+	<type>select</type>
+	<object-name>bomb3</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/weight[4]/selected</property>
+				<value>MK-82</value>
+			</equals>
+			<equals>
+				<property>controls/armament/station[4]/release</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+
+<animation>
+	<type>select</type>
+	<object-name>bomb4</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/weight[5]/selected</property>
+				<value>MK-82</value>
+			</equals>
+			<equals>
+				<property>controls/armament/station[5]/release</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+
+
+
+
+
 
 <animation>
 	<type>select</type>
@@ -320,76 +455,10 @@
 
 <!--bomb-->
 
-<animation>
-	<type>select</type>
-	<object-name>bomb1</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[1]/selected</property>
-				<value>MK-83</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[1]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
 
-
-<animation>
-	<type>select</type>
-	<object-name>bomb2</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[2]/selected</property>
-				<value>MK-83</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[2]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
 
 <!-- Jump the Center Pylon -->
 
-<animation>
-	<type>select</type>
-	<object-name>bomb3</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[3]/selected</property>
-				<value>MK-83</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[3]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
-
-<animation>
-	<type>select</type>
-	<object-name>bomb4</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[4]/selected</property>
-				<value>MK-83</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[4]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
 
 
 
@@ -769,7 +838,7 @@ Z is Up and down-->
 <model>
 	<path>Aircraft/F-5E/Models/Instruments/gs/K14-pipper.xml</path>
 	<offsets>
-		<x-m>-2.97657</x-m>
+		<x-m>-3.00657</x-m>
 		<y-m>0</y-m>
 		<z-m>0.951909</z-m>
 	</offsets>
