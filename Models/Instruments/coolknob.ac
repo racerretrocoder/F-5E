@@ -6,7 +6,6 @@ OBJECT poly
 name "AirSource_knob"
 data 19
 AirSource_knob.mesh
-texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-right_console.png"
 crease 45.000000
 numvert 74
 0.33945 0.01193 -0.4737

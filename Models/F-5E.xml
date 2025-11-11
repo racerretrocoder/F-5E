@@ -240,7 +240,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[0]/selected</property>
-				<value>Aim-9M</value>
+				<value>Aim-9m</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[0]/release</property>
@@ -257,7 +257,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[1]/selected</property>
-				<value>Aim-9M</value>
+				<value>Aim-9m</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[1]/release</property>
@@ -314,7 +314,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[2]/selected</property>
-				<value>Aim-9M</value>
+				<value>Aim-9m</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[2]/release</property>
@@ -407,7 +407,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[3]/selected</property>
-				<value>Aim-9M</value>
+				<value>Aim-9m</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[3]/release</property>
@@ -424,7 +424,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[4]/selected</property>
-				<value>Aim-9M</value>
+				<value>Aim-9m</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[4]/release</property>
@@ -441,7 +441,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[5]/selected</property>
-				<value>Aim-9M</value>
+				<value>Aim-9m</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[5]/release</property>
@@ -2188,7 +2188,7 @@ Z is Up and down-->
 		<entry><ind>0.0</ind><dep>0.0</dep></entry>
 		<entry><ind>0.1</ind><dep>0.5</dep></entry>
 		<entry><ind>0.5</ind><dep>40.0</dep></entry>
-		<entry><ind>1.0</ind><dep>80.0</dep></entry>
+		<entry><ind>1.0</ind><dep>40.0</dep></entry>
 	</interpolation>
 	<center>
 		<x-m>-1.47502</x-m>

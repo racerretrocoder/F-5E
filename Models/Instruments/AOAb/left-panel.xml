@@ -8,6 +8,29 @@
 
 <!-- Panel -->
 
+	<animation>
+		<type>rotate</type>
+		<object-name>r-throttle-handle</object-name>
+		<object-name>r-throttle-arm</object-name>
+		<object-name>l-throttle-handle</object-name>
+		<object-name>l-throttle-arm</object-name>
+		<property>controls/engines/engine/throttle</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>15</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>-60</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>throtaxis</object-name>
+		</axis>
+	</animation>
+
+
 
 
 <animation>
@@ -42,6 +65,7 @@
 		<object-name>mstcoveraxis</object-name>
 		</axis>
 	</animation>
+
 
 <animation>
 		<type>pick</type>

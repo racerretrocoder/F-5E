@@ -901,8 +901,8 @@ David Culp,  davidculp2@comcast.net
   <binding>
  <command>property-cycle</command>
  <property>controls/armament/selected-weapon</property>
- <value>Aim-9M</value>
- <value>Aim-120</value>
+ <value>Aim-9m</value>
+ <value>Aim-7</value>
 
 </binding>
   <binding>
@@ -943,22 +943,7 @@ David Culp,  davidculp2@comcast.net
           <property>fdm/jsbsim/systems/nose_lift/strut-cmd</property>
         </binding>
       </key>
-      <key n="109">
-        <name>m</name>
-        <desc>engage nose wheel steering</desc>
-        <binding>
-          <command>property-assign</command>
-          <property>fdm/jsbsim/systems/NWS/engaged</property>
-          <value>1</value>
-        </binding>
-        <mod-up>
-          <binding>
-            <command>property-assign</command>
-            <property>fdm/jsbsim/systems/NWS/engaged</property>
-            <value>0</value>
-          </binding>
-        </mod-up>
-      </key>
+  
       <key n="99">
         <name>c</name>
         <desc>toggle canopy</desc>
@@ -1566,7 +1551,7 @@ David Culp,  davidculp2@comcast.net
 
 
 		<radar>
-			<file>Aircraft/F-5E/nasal/radar2.nas</file>
+			<file>Aircraft/F-5E/Nasal/radar2.nas</file>
 		</radar>
 
     
@@ -1614,9 +1599,9 @@ David Culp,  davidculp2@comcast.net
 
 
     <missile>
-      <file>Aircraft/F-5E/Nasal/weapons/missile.nas</file>
-      <file>Aircraft/F-5E/Nasal/weapons/Loading_Missiles.nas</file>
-      <file>Aircraft/F-5E/Nasal/weapons/missile_GroundTargeting.nas</file>
+      <file>Aircraft/F-22/Nasal/weapons/missile.nas</file>
+      <file>Aircraft/F-22/Nasal/weapons/Loading_Missiles.nas</file>
+      <file>Aircraft/F-22/Nasal/weapons/missile_GroundTargeting.nas</file>
     </missile>
     <datalink>
 <file>Aircraft/F-5E/Nasal/datalink.nas</file>
@@ -1633,16 +1618,6 @@ David Culp,  davidculp2@comcast.net
 	  <file>Aircraft/Instruments-3d/computing-gun-sights/Nasal/lead-computer.nas</file>
 	  <file>Aircraft/Instruments-3d/computing-gun-sights/K14/Nasal/K14-reticle.nas</file>
 	</K14>
-
-
-        <drone>
-      <file>Aircraft/F-5E/Nasal/drone.nas</file>
-    </drone>
-	  
-
-    <aitrack>
-      <file>Aircraft/F-5E/Nasal/AI.nas</file>
-    </aitrack>
 
 
   </nasal>

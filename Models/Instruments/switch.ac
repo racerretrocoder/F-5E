@@ -7,7 +7,7 @@ name "quiet-switch"
 loc -0.0971979 0.224094 -0.017234
 data 21
 laser-arm-switch.mesh
-texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Main/../Textures/panels-MLU-left_right-aux-consoles.png"
+texture "C:/Users/Michael/FlightGear/Downloads/fgdata_2024_1/Aircraft/F-5E/Models/panels-MLU-left_right-aux-consoles.png"
 crease 45.000000
 numvert 35
 -0.386975 -0.205799 0.28163

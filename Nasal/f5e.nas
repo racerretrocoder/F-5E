@@ -123,8 +123,8 @@ setlistener("controls/switches/switch",
 
 
 var airtoair = func {
-setprop("sim/weight[0]/selected", "Aim-9M");
-setprop("sim/weight[1]/selected", "Aim-9M");
+setprop("sim/weight[0]/selected", "Aim-9m");
+setprop("sim/weight[1]/selected", "Aim-9m");
 setprop("sim/weight[2]/selected", "");
 setprop("sim/weight[3]/selected", "");
 setprop("sim/weight[4]/selected", "");
@@ -143,10 +143,10 @@ setprop("controls/pylonstype",0);
 var radarair = func {
 setprop("sim/weight[0]/selected", "Aim-7");
 setprop("sim/weight[1]/selected", "Aim-7");
-setprop("sim/weight[2]/selected", "Aim-9M");
-setprop("sim/weight[3]/selected", "Aim-9M");
-setprop("sim/weight[4]/selected", "Aim-9M");
-setprop("sim/weight[5]/selected", "Aim-9M");
+setprop("sim/weight[2]/selected", "Aim-9m");
+setprop("sim/weight[3]/selected", "Aim-9m");
+setprop("sim/weight[4]/selected", "Aim-9m");
+setprop("sim/weight[5]/selected", "Aim-9m");
 
 setprop("controls/armament/station[0]/release", "false");
 setprop("controls/armament/station[1]/release", "false");
@@ -235,16 +235,15 @@ var sightcontrolloop = func {
     if (getprop("controls/armament/gunsight/sightmode") == 4) { # AG
       setprop("controls/armament/gunsight/computer-on", 0);
       setprop("controls/armament/gunsight/power-on", 1);
-      setprop("controls/armament/gunsight/17ro;
-      if (flash == 1) {
-
-      }cketLadder", 1);
+      setprop("controls/armament/gunsight/rocketLadder", 1);
       setprop("controls/armament/gunsight/mask-off", 1);
       setprop("controls/armament/gunsight/reticleSelectorPos", 0);
     }
 }
 
 var sightradarupdate = func {
+  if (getprop("controls/armament/gunsight/sightmode") == 2 or getprop("controls/armament/gunsight/sightmode") == 3) { # AA1
+  print("Can update!");
       if (radar.tgts_list[0] == nil) {
         return;
       }
@@ -263,6 +262,7 @@ if (rdrcs  != nil) {
   }
 } else {
     print(nil);
+  }
   }
 
 }
@@ -386,6 +386,7 @@ mkrtimer.start();
 # Aim-9 sight check
 
 var radarlook = func(cs=nil) {
+  if (getprop("controls/armament/gunsight/sightmode") == 1) { # Sight is in MSL Mode
   var list = props.globals.getNode("/instrumentation/radar2/targets").getChildren("multiplayer");
   var total = size(list);
   var mpid = 0;
@@ -454,6 +455,7 @@ var radarlook = func(cs=nil) {
      } else {
         #setprop("controls/armament/sidelock",0);
     }
+  }
   }
 }
 
