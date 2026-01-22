@@ -1,5 +1,5 @@
 AC3Db
-MATERIAL "DefaultWhite.001" rgb 1 1 1  amb 1 1 1  emis 0 0 0  spec 0.5 0.5 0.5  shi 64  trans 0
+MATERIAL "DefaultWhite.001" rgb 1 0.384211 0  amb 1 0.357895 0  emis 1 0.363158 0  spec 1 0.384211 0  shi 0  trans 0
 OBJECT world
 kids 14
 OBJECT poly
@@ -7,7 +7,6 @@ name "cross"
 loc -3e-006 0 1e-006
 data 11
 gyro-pipper
-texture "gyro-piper.png"
 crease 179.000000
 numvert 64
 -3.6e-005 -7.8e-005 -0.000383
@@ -375,7 +374,6 @@ name "ae"
 loc -6.7e-005 -0.0391885 0.00475061
 data 12
 rocketLadder
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 8e-006 0.0240647 -0.00455235
@@ -396,7 +394,6 @@ name "ae"
 loc -6.7e-005 -0.00860449 0.00472007
 data 12
 rocketLadder
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 -2e-006 0.0229317 -0.00495135
@@ -417,7 +414,6 @@ name "ae"
 loc -6.7e-005 0.00447547 0.0360833
 data 12
 rocketLadder
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 8e-006 -0.00455236 -0.0214384
@@ -438,7 +434,6 @@ name "diamondBottom"
 loc -3e-006 0 1e-006
 data 13
 diamondBottom
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 2.9e-005 -0.001056 2.2e-005
@@ -471,7 +466,6 @@ name "diamondLL"
 loc -3e-006 0 1e-006
 data 9
 diamondLL
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 2.9e-005 -0.000501 0.000926
@@ -504,7 +498,6 @@ name "diamondLR"
 loc -3e-006 0 1e-006
 data 9
 diamondLR
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 2.9e-005 -0.000546 -0.000904
@@ -537,7 +530,6 @@ name "diamondTop"
 loc -3e-006 0 1e-006
 data 10
 diamondTop
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 2.9e-005 0.001054 -2.3e-005
@@ -570,7 +562,6 @@ name "diamondUL"
 loc -3e-006 0 1e-006
 data 9
 diamondUL
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 2.9e-005 0.000548 0.000899
@@ -603,7 +594,6 @@ name "diamondUR"
 loc -3e-006 0 1e-006
 data 9
 diamondUR
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 2.9e-005 0.00051 -0.000917
@@ -636,7 +626,6 @@ name "fixedRing"
 loc -2.6e-005 -0.000308 1e-006
 data 9
 fixedRing
-texture "gyro-piper.png"
 crease 179.000000
 numvert 72
 -9.9e-005 0.012154 -0.005043
@@ -942,7 +931,6 @@ name "gyro-pipper"
 loc -3e-006 0 1e-006
 data 11
 gyro-pipper
-texture "gyro-piper.png"
 crease 179.000000
 numvert 64
 -2e-005 -1e-006 -0.00039
@@ -1310,7 +1298,6 @@ name "rocketLadder"
 loc -6.7e-005 -0.000883 0
 data 12
 rocketLadder
-texture "gyro-piper.png"
 crease 179.000000
 numvert 80
 -2e-006 -0.007758 -0.001229
@@ -1722,7 +1709,6 @@ name "ae"
 loc -6.7e-005 0.0044302 0.0100267
 data 12
 rocketLadder
-texture "gyro-piper.png"
 crease 179.000000
 numvert 4
 -2e-006 -0.00495136 -0.0248045

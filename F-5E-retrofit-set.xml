@@ -7,7 +7,7 @@ David Culp,  davidculp2@comcast.net
 -->
 <PropertyList>
   <sim>
-    <description>Northrop F-5E Tiger II (Retrofitted Engines) </description>
+    <description>Northrop F-5E Tiger II (Retrofitted Upgraded Engines) </description>
     <author>David Culp (FDM, 3D) / Isaias Prestes (Cockpit) / BR-RVD (Enhancements)</author>
     <status>early production</status>
     <rating>
@@ -901,8 +901,9 @@ David Culp,  davidculp2@comcast.net
   <binding>
  <command>property-cycle</command>
  <property>controls/armament/selected-weapon</property>
- <value>Aim-9M</value>
+ <value>Aim-9m</value>
  <value>Aim-7</value>
+ <value>Aim-120</value>
  <value>MK-82</value>
 </binding>
   <binding>
@@ -915,26 +916,18 @@ David Culp,  davidculp2@comcast.net
 
       <binding><command>nasal</command><script>setprop("/controls/missile", 3)</script></binding>
  </key> 
- <key n="110">
-  <name>n</name>
-  <desc>Cycle selected WCS AGA weapon</desc>
-  <binding>
- <command>property-cycle</command>
- <property>controls/armament/selected-weapon</property>
- <value>MK-82</value>
- <value>MK-82</value>
-
-</binding>
-  <binding>
- <command>property-cycle</command>
- <property>controls/armament/selected-weapon-digit</property>
- <value>1</value>
- <value>2</value>
-</binding>
-  <binding><command>nasal</command><script>screen.log.write("Selected " ~ getprop("controls/armament/selected-weapon"),0.5,0.5,1);</script></binding>
-
-      <binding><command>nasal</command><script>setprop("/controls/missile", 3)</script></binding>
- </key> 
+      <key n="110">
+        <name>n</name>
+        <desc>Toggle tailhook.</desc>
+        <binding>
+          <command>property-toggle</command>
+          <property>fdm/jsbsim/systems/hook/tailhook-cmd-norm</property>
+        </binding>
+        <binding>
+          <command>property-toggle</command>
+          <property>/controls/gear/tailhook</property>
+        </binding>
+      </key>
 
       <key n="81">
         <name>Shift-Q</name>
@@ -1543,7 +1536,6 @@ David Culp,  davidculp2@comcast.net
 
 
   <nasal>
-
 <!--pointless here but required appearntly-->
 
  <tacview>
@@ -1585,7 +1577,7 @@ David Culp,  davidculp2@comcast.net
 
 
 		<radar>
-			<file>Aircraft/F-5E/nasal/radar2.nas</file>
+			<file>Aircraft/F-5E/Nasal/radar2.nas</file>
 		</radar>
 
     
@@ -1633,9 +1625,9 @@ David Culp,  davidculp2@comcast.net
 
 
     <missile>
-      <file>Aircraft/F-5E/Nasal/weapons/missile.nas</file>
-      <file>Aircraft/F-5E/Nasal/weapons/Loading_Missiles.nas</file>
-      <file>Aircraft/F-5E/Nasal/weapons/missile_GroundTargeting.nas</file>
+      <file>Aircraft/F-22/Nasal/weapons/missile.nas</file>
+      <file>Aircraft/F-22/Nasal/weapons/Loading_Missiles.nas</file>
+      <file>Aircraft/F-22/Nasal/weapons/missile_GroundTargeting.nas</file>
     </missile>
     <datalink>
 <file>Aircraft/F-5E/Nasal/datalink.nas</file>
@@ -1652,17 +1644,6 @@ David Culp,  davidculp2@comcast.net
 	  <file>Aircraft/Instruments-3d/computing-gun-sights/Nasal/lead-computer.nas</file>
 	  <file>Aircraft/Instruments-3d/computing-gun-sights/K14/Nasal/K14-reticle.nas</file>
 	</K14>
-
-
-        <drone>
-      <file>Aircraft/F-5E/Nasal/drone.nas</file>
-    </drone>
-	  
-
-    <aitrack>
-      <file>Aircraft/F-5E/Nasal/AI.nas</file>
-    </aitrack>
-
 
   </nasal>
   <limits>

@@ -10,7 +10,7 @@
 				<property>sim/multiplay/generic/int[8]</property>
 				<less-than>
 					<property>velocities/airspeed-kt</property>
-					<value>15</value>
+					<value>150</value>
 				</less-than>
 			</and>
 		</condition>
@@ -30,7 +30,7 @@
 				<property>sim/multiplay/generic/int[11]</property>
 				<less-than>
 					<property>velocities/airspeed-kt</property>
-					<value>15</value>
+					<value>150</value>
 				</less-than>
 			</and>
 		</condition>
@@ -51,7 +51,7 @@
 				<property>sim/multiplay/generic/int[9]</property>
 				<less-than>
 					<property>velocities/airspeed-kt</property>
-					<value>15</value>
+					<value>150</value>
 				</less-than>
 			</and>
 		</condition>
@@ -72,7 +72,7 @@
 				<property>sim/multiplay/generic/int[10]</property>
 				<less-than>
 					<property>velocities/airspeed-kt</property>
-					<value>15</value>
+					<value>150</value>
 				</less-than>
 			</and>
 		</condition>
@@ -92,7 +92,7 @@
 				<property>sim/multiplay/generic/int[7]</property>
 				<less-than>
 					<property>velocities/airspeed-kt</property>
-					<value>15</value>
+					<value>150</value>
 				</less-than>
 			</and>
 		</condition>

@@ -140,6 +140,45 @@ setprop("controls/pylonstype",0);
 
 }
 
+
+var dualamraam = func {
+setprop("sim/weight[0]/selected", "Aim-120");
+setprop("sim/weight[1]/selected", "Aim-120");
+setprop("sim/weight[2]/selected", "");
+setprop("sim/weight[3]/selected", "");
+setprop("sim/weight[4]/selected", "");
+setprop("sim/weight[5]/selected", "");
+
+setprop("controls/armament/station[0]/release", "false");
+setprop("controls/armament/station[1]/release", "false");
+setprop("controls/armament/station[2]/release", "false");
+setprop("controls/armament/station[3]/release", "false");
+setprop("controls/armament/station[4]/release", "false");
+setprop("controls/armament/station[5]/release", "false");
+setprop("controls/pylonstype",0);
+
+}
+
+
+var activeair = func {
+setprop("sim/weight[0]/selected", "Aim-120");
+setprop("sim/weight[1]/selected", "Aim-120");
+setprop("sim/weight[2]/selected", "Aim-120");
+setprop("sim/weight[3]/selected", "Aim-120");
+setprop("sim/weight[4]/selected", "Aim-120");
+setprop("sim/weight[5]/selected", "Aim-120");
+
+setprop("controls/armament/station[0]/release", "false");
+setprop("controls/armament/station[1]/release", "false");
+setprop("controls/armament/station[2]/release", "false");
+setprop("controls/armament/station[3]/release", "false");
+setprop("controls/armament/station[4]/release", "false");
+setprop("controls/armament/station[5]/release", "false");
+setprop("controls/pylonstype",1);
+
+}
+
+
 var radarair = func {
 setprop("sim/weight[0]/selected", "Aim-7");
 setprop("sim/weight[1]/selected", "Aim-7");
@@ -177,8 +216,8 @@ setprop("controls/armament/station[6]/release", "true");
 }
 
 var airtognd = func {
-setprop("sim/weight[0]/selected", "Aim-9M");
-setprop("sim/weight[1]/selected", "Aim-9M");
+setprop("sim/weight[0]/selected", "Aim-9m");
+setprop("sim/weight[1]/selected", "Aim-9m");
 setprop("sim/weight[2]/selected", "MK-82");
 setprop("sim/weight[3]/selected", "MK-82");
 setprop("sim/weight[4]/selected", "MK-82");
@@ -389,6 +428,7 @@ var radarlook = func(cs=nil) {
   if (getprop("controls/armament/gunsight/sightmode") == 1) { # Sight is in MSL Mode
   var list = props.globals.getNode("/instrumentation/radar2/targets").getChildren("multiplayer");
   var total = size(list);
+  print("total ",total);
   var mpid = 0;
   print("hello!");
   for(var i = 0; i < total; i += 1) {
@@ -439,8 +479,7 @@ var radarlook = func(cs=nil) {
         # X +5 -5
         # i
         if (target1_x > -1 and target1_x < 1 and target1_z > -1 and target1_z < 1) {
-          # Target is in the hud
-          #screen.log.write("Aim-9 Locked!");
+          # A Target is in the hud
           var wingtip1 = getprop("controls/armament/station[0]/release");
           var wingtip2 = getprop("controls/armament/station[1]/release");
           if (getprop("controls/armament/station[0]/release") == 0 or getprop("controls/armament/station[1]/release") == 0) {

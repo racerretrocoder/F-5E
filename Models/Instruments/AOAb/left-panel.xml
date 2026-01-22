@@ -14,6 +14,14 @@
 		<object-name>r-throttle-arm</object-name>
 		<object-name>l-throttle-handle</object-name>
 		<object-name>l-throttle-arm</object-name>
+		<object-name>flare-disp-button</object-name>
+		<object-name>missile-seeker-head-slew</object-name>
+		<object-name>chaff-dispens-button</object-name>
+		<object-name>master-extern-lt-switch</object-name>
+		<object-name>missile-uncage-switch</object-name>
+		<object-name>speed-brake-sides</object-name>
+		<object-name>speed-brake-switch</object-name>
+		<object-name>mic-switch</object-name>
 		<property>controls/engines/engine/throttle</property>
 		<interpolation>
 			<entry>
