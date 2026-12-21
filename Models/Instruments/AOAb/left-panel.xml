@@ -8,39 +8,138 @@
 
 <!-- Panel -->
 
+
+
+<animation>
+		<type>pick</type>
+		<object-name>batt</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<interval-sec>0.2</interval-sec>
+			<binding>
+				<command>property-toggle</command>
+    		<property>controls/electric/battery</property>
+			</binding>
+		</action>
+	</animation>
+
 	<animation>
 		<type>rotate</type>
-		<object-name>r-throttle-handle</object-name>
-		<object-name>r-throttle-arm</object-name>
-		<object-name>l-throttle-handle</object-name>
-		<object-name>l-throttle-arm</object-name>
-		<object-name>flare-disp-button</object-name>
-		<object-name>missile-seeker-head-slew</object-name>
-		<object-name>chaff-dispens-button</object-name>
-		<object-name>master-extern-lt-switch</object-name>
-		<object-name>missile-uncage-switch</object-name>
-		<object-name>speed-brake-sides</object-name>
-		<object-name>speed-brake-switch</object-name>
-		<object-name>mic-switch</object-name>
-		<property>controls/engines/engine/throttle</property>
+		<object-name>batt</object-name>
+		<property>controls/electric/battery</property>
 		<interpolation>
 			<entry>
 				<ind>0.0</ind>
-				<dep>15</dep>
+				<dep>0</dep>
 			</entry>
 			<entry>
 				<ind>1.0</ind>
-				<dep>-60</dep>
+				<dep>90</dep>
 			</entry>
 		</interpolation>
 		<axis>   
-		<object-name>throtaxis</object-name>
+		<object-name>battaxis</object-name>
+		</axis>
+	</animation>
+
+<animation>
+		<type>pick</type>
+		<object-name>rgen</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<interval-sec>0.2</interval-sec>
+			<binding>
+				<command>property-toggle</command>
+    		<property>controls/electric/rgen</property>
+			</binding>
+		</action>
+	</animation>
+
+	<animation>
+		<type>rotate</type>
+		<object-name>rgen</object-name>
+		<property>controls/electric/rgen</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>90</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>rgenaxis</object-name>
+		</axis>
+	</animation>
+
+
+
+<animation>
+		<type>pick</type>
+		<object-name>lgen</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<interval-sec>0.2</interval-sec>
+			<binding>
+				<command>property-toggle</command>
+    		<property>controls/electric/lgen</property>
+			</binding>
+		</action>
+	</animation>
+
+	<animation>
+		<type>rotate</type>
+		<object-name>lgen</object-name>
+		<property>controls/electric/lgen</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>90</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>lgenaxis</object-name>
 		</axis>
 	</animation>
 
 
 
 
+<animation>
+		<type>pick</type>
+		<object-name>startleft</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<interval-sec>0.2</interval-sec>
+			<binding>
+				<command>property-toggle</command>
+    		<property>controls/engines/engine[1]/starter</property>
+			</binding>
+		</action>
+	</animation>
+<animation>
+		<type>pick</type>
+		<object-name>startright</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<interval-sec>0.2</interval-sec>
+			<binding>
+				<command>property-toggle</command>
+    		<property>controls/engines/engine/starter</property>
+			</binding>
+		</action>
+	</animation>
 <animation>
 		<type>pick</type>
 		<object-name>mstarmcover</object-name>
@@ -73,7 +172,6 @@
 		<object-name>mstcoveraxis</object-name>
 		</axis>
 	</animation>
-
 
 <animation>
 		<type>pick</type>

@@ -19,8 +19,8 @@
   <tsfc>            0.85 </tsfc>
   <atsfc>           1.72 </atsfc>
   <bleed>           0.03 </bleed>
-  <idlen1>          0.0 </idlen1>
-  <idlen2>         60.0 </idlen2>
+  <idlen1>          0 </idlen1> <!--Just for sound-->
+  <idlen2>         52 </idlen2>
   <maxn1>         100.0 </maxn1>
   <maxn2>         100.0 </maxn2>
   <augmented>         1 </augmented>

@@ -13,11 +13,15 @@
 
 <turbine_engine name="J85-GE-21B">
   <milthrust>    4500.0 </milthrust>
-  <maxthrust>    10000.0 </maxthrust>
-  <bypassratio>     1.0 </bypassratio>
+  <maxthrust>    8000.0 </maxthrust>
+  <bypassratio>     -0.8 </bypassratio>
   <tsfc>            0.80 </tsfc>
   <atsfc>           1.72 </atsfc>
-  <bleed>           0.04 </bleed>
+  <bleed>           0.00 </bleed>
+  <n1spinup>        3.6 </n1spinup>
+  <n2spinup>        3.6 </n2spinup>
+  <n1startrate>     6.0 </n1startrate>
+  <n2startrate>     6.0 </n2startrate> <!--startup speed: under 30 seconds-->
   <idlen1>         0.0 </idlen1>
   <idlen2>         60.0 </idlen2>
   <maxn1>         100.0 </maxn1>

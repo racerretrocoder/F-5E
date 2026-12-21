@@ -1,104 +1,100 @@
-<!--
-     Based on F-14 wingtip contrail example:     rjh@zaretto.com
-     The previous version by flying_toaster using trails was neat but interefered with the Z-order of rain and things
-     so had to remove it.
- -->
-<PropertyList>
-    <particlesystem>
-        <name>wingtip-condensation-trail</name>
-        <texture>vapour.png</texture>
+<?xml version="1.0"?>
 
-        <emissive type="bool">true</emissive>
-        <lighting type="bool">false</lighting>
+<PropertyList>
+
+  <!-- OSG Particles -->
+  <particlesystem>
+    <name>condensation-left</name>
+
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.000 </y-m>
+      <z-m> -0.000 </z-m>
+      <roll-deg>    0.000 </roll-deg>
+      <pitch-deg>   0.000 </pitch-deg>
+      <heading-deg> 0.000 </heading-deg>
+    </offsets>
+
+    <texture>condensation.rgb</texture>
 
     <condition>
-      <and>
-        <greater-than>
-          <property>velocities/airspeed-kt</property>
-          <value>125</value>
-        </greater-than>
-            <greater-than>
-          <property>orientation/alpha-deg</property>
-          <value>5</value>
-        </greater-than>
-
-      </and>
-
+      <property>sim/multiplay/generic/int[4]</property>
     </condition>
 
-        <attach>world</attach>
+    <emissive>true</emissive>
+    <lighting>false</lighting>
+    <align>billboard</align> <!-- billboard / fixed -->
+    <attach>world</attach> <!-- world / local-->
 
-        <placer>
-            <type>point</type>
-        </placer>
+    <placer>
+      <type>point</type> <!-- sector / segments / point -->
+    </placer>
 
-        <shooter>
-            <theta-min-deg>-1.5</theta-min-deg>
-            <theta-max-deg>1.5</theta-max-deg>
-            <phi-min-deg>-1.5</phi-min-deg>
-            <phi-max-deg>1.5</phi-max-deg>
-            <speed-mps>
-                <value>0</value>
-                <spread>0</spread>
-            </speed-mps>
-            <rotation-speed>
-                <x-min-deg-sec>0</x-min-deg-sec>
-                <y-min-deg-sec>0</y-min-deg-sec>
-                <z-min-deg-sec>0</z-min-deg-sec>
-                <x-max-deg-sec>0</x-max-deg-sec>
-                <y-max-deg-sec>0</y-max-deg-sec>
-                <z-max-deg-sec>0</z-max-deg-sec>
-            </rotation-speed>
-        </shooter>
+    <shooter>
+      <theta-min-deg>10</theta-min-deg>
+      <theta-max-deg>86</theta-max-deg>
+      <phi-min-deg>-1.5</phi-min-deg>
+      <phi-max-deg>8</phi-max-deg>
+      <speed-mps>
+        <value>10</value>
+        <spread>2.5</spread>
+      </speed-mps>
+      <rotation-speed>
+        <x-min-deg-sec>5</x-min-deg-sec>
+        <y-min-deg-sec>5</y-min-deg-sec>
+        <z-min-deg-sec>5</z-min-deg-sec>
+        <x-max-deg-sec>60</x-max-deg-sec>
+        <y-max-deg-sec>60</y-max-deg-sec>
+        <z-max-deg-sec>60</z-max-deg-sec>
+      </rotation-speed>
+    </shooter>
 
-        <counter>
-            <particles-per-sec>
-                <value>3000</value>
-                <spread>0.005</spread>
-            </particles-per-sec>
-        </counter>
+    <counter>
+      <particles-per-sec>
+        <value>100</value>
+        <spread>1</spread>
+      </particles-per-sec>
+    </counter>
 
-        <align>billboard</align>
-
-        <particle>
-        <start>
+    <particle>
+      <start>
         <color>
-          <red><expression><product><value>1.0</value><property>/rendering/scene/diffuse/red</property></product></expression></red>
-          <green><expression><product><value>1.0</value><property>/rendering/scene/diffuse/red</property></product></expression></green>
-          <blue><expression><product><value>1.0</value><property>/rendering/scene/diffuse/red</property></product></expression></blue>
-          <alpha><value> 0.050 </value></alpha>
+          <red><value>1</value></red>
+          <green><value>1</value></green>
+          <blue><value>1</value></blue>
+          <alpha><value>0.1</value></alpha>
         </color>
         <size>
-          <value>0.185</value>
+          <value>0.1</value>
         </size>
-        </start>
+      </start>
 
-        <end>
+      <end>
         <color>
-          <red><expression><product><value>0.95</value><property>/rendering/scene/diffuse/red</property></product></expression></red>
-          <green><expression><product><value>0.95</value><property>/rendering/scene/diffuse/red</property></product></expression></green>
-          <blue><expression><product><value>0.95</value><property>/rendering/scene/diffuse/red</property></product></expression></blue>
-          <alpha><value> 0.030 </value></alpha>
+          <red><value>1</value></red>
+          <green><value>1</value></green>
+          <blue><value>1</value></blue>
+          <alpha><value>0.0001</value></alpha>
         </color>
         <size>
-          <value>0.025</value>
+          <value>1.0</value>
         </size>
-        </end>
+      </end>
 
-        <life-sec>
-            <value>3</value>
-        </life-sec>
-
-        <mass-kg>  0.5 </mass-kg>
-        <radius-m> 0.2 </radius-m>
-        </particle>
-
-        <program>
-            <fluid>air</fluid>
-            <gravity type="bool">true</gravity>
-            <wind typ="bool">true</wind>
-        </program>
-
-    </particlesystem>
+      <life-sec>
+        <value>1.5</value>
+      </life-sec>
+       
+      <mass-kg>0.0001</mass-kg>
+      <radius-m>0.1</radius-m>
+    </particle>
+     
+    <program>
+      <fluid>air</fluid>         <!-- air / water -->
+      <gravity>false</gravity>
+      <wind>true</wind>
+    </program>
+     
+  </particlesystem>
 
 </PropertyList>

@@ -6,7 +6,7 @@ OBJECT poly
 name "INSTR_mode-knob"
 data 4
 Mesh
-texture "C:/Users/Michael/FlightGear/Downloads/fgdata_2024_1/Aircraft/F-5E/Models/panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/f16/Models/Cockpit/Panels/../Textures/instr.png"
 crease 58.000000
 numvert 76
 0.013625 0.018423 -0.004103

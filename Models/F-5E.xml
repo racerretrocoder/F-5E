@@ -240,7 +240,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[0]/selected</property>
-				<value>Aim-9m</value>
+				<value>Aim-9M</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[0]/release</property>
@@ -257,7 +257,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[1]/selected</property>
-				<value>Aim-9m</value>
+				<value>Aim-9M</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[1]/release</property>
@@ -267,39 +267,7 @@
 	</condition>
 </animation>
 
-<animation>
-	<type>select</type>
-	<object-name>1202</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[0]/selected</property>
-				<value>Aim-120</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[0]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
 
-<animation>
-	<type>select</type>
-	<object-name>1201</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[1]/selected</property>
-				<value>Aim-120</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[1]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
 
 
 
@@ -346,7 +314,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[2]/selected</property>
-				<value>Aim-9m</value>
+				<value>Aim-9M</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[2]/release</property>
@@ -434,83 +402,12 @@
 
 <animation>
 	<type>select</type>
-	<object-name>12011</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[2]/selected</property>
-				<value>Aim-120</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[2]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
-
-<animation>
-	<type>select</type>
-	<object-name>12022</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[3]/selected</property>
-				<value>Aim-120</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[3]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
-<animation>
-	<type>select</type>
-	<object-name>1203</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[4]/selected</property>
-				<value>Aim-120</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[4]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
-
-<animation>
-	<type>select</type>
-	<object-name>1204</object-name>
-	<condition>
-		<and>
-			<equals>
-				<property>sim/weight[5]/selected</property>
-				<value>Aim-120</value>
-			</equals>
-			<equals>
-				<property>controls/armament/station[5]/release</property>
-				<value>false</value>
-			</equals>
-		</and>
-	</condition>
-</animation>
-
-
-
-
-
-<animation>
-	<type>select</type>
 	<object-name>9m4</object-name>
 	<condition>
 		<and>
 			<equals>
 				<property>sim/weight[3]/selected</property>
-				<value>Aim-9m</value>
+				<value>Aim-9M</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[3]/release</property>
@@ -527,7 +424,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[4]/selected</property>
-				<value>Aim-9m</value>
+				<value>Aim-9M</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[4]/release</property>
@@ -544,7 +441,7 @@
 		<and>
 			<equals>
 				<property>sim/weight[5]/selected</property>
-				<value>Aim-9m</value>
+				<value>Aim-9M</value>
 			</equals>
 			<equals>
 				<property>controls/armament/station[5]/release</property>
@@ -714,7 +611,7 @@ Z is Up and down-->
 <model>
  <!-- ALTIMETRO -3.17657	0.741695	0.187463 
 -->
-<path>Aircraft/F-5E/Models/Instruments/ASIMach/asi.xml</path>
+<path>Aircraft/F-5E/Models/Instruments/ASIMACH/asi.xml</path>
 	<offsets> 
 		<x-m>-3.17657</x-m>
 		<y-m>-0.187859</y-m>
@@ -2291,7 +2188,7 @@ Z is Up and down-->
 		<entry><ind>0.0</ind><dep>0.0</dep></entry>
 		<entry><ind>0.1</ind><dep>0.5</dep></entry>
 		<entry><ind>0.5</ind><dep>40.0</dep></entry>
-		<entry><ind>1.0</ind><dep>40.0</dep></entry>
+		<entry><ind>1.0</ind><dep>80.0</dep></entry>
 	</interpolation>
 	<center>
 		<x-m>-1.47502</x-m>
