@@ -7,7 +7,7 @@ David Culp,  davidculp2@comcast.net
 -->
 <PropertyList>
   <sim>
-    <description>Northrop F-5E Tiger II (Retrofitted Engines) </description>
+    <description>Northrop F-5E Tiger II</description>
     <author>David Culp (FDM, 3D) / Isaias Prestes (Cockpit) / BR-RVD (Enhancements)</author>
     <status>early production</status>
     <rating>
@@ -488,7 +488,7 @@ David Culp,  davidculp2@comcast.net
       <selected>none</selected>
       <offsets>
     <x-m type="double"> 1.16309     </x-m>
-    <y-m type="double"> -4.24773   </y-m>
+    <y-m type="double"> 4.24773   </y-m>
     <z-m type="double"> -0.0566405 </z-m>
       </offsets>
 
