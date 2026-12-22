@@ -4,6 +4,31 @@
 
 	<fx>
 
+	<!--GPU sim/multiplay/generic/int[11]-->
+
+		<engine>
+			<name>gpu</name>
+			<mode>looped</mode>
+			<path>Aircraft/F-5E/Sounds/gpu-running.wav</path>
+			<condition>
+				<property>/sim/multiplay/generic/int[11]</property>
+			</condition>
+			<orientation>
+				<x>0.0</x>
+				<y>0.0</y>
+				<z>180.0</z>
+				<inner-cone>180.0</inner-cone>
+				<outer-cone>360.0</outer-cone>
+				<outer-gain>0.2</outer-gain>
+			</orientation>
+			<!--volume>
+				<property>/velocities/airspeed-kt</property>
+				<factor>1</factor>
+				<min>.3</min>
+				<max>.7</max>
+			</volume-->
+		</engine>
+
 		<engine>
 			<name>engine1</name>
 			<mode>looped</mode>
@@ -56,7 +81,7 @@
 				<outer-gain>0.2</outer-gain>
 			</orientation>
 			<pitch>
-				<property>engines/engine[0]/n1</property>
+				<property>engines/engine[1]/n1</property>
 				<offset>0.8</offset>
 				<factor>0.01</factor>
 				<min>0.0</min>
@@ -90,7 +115,7 @@
 				<property>/sim/current-view/internal</property>
 			</condition>
 			<pitch>
-				<property>engines/engine[0]/n1</property>
+				<property>engines/engine[1]/n1</property>
 				<offset>0.8</offset>
 				<factor>0.01</factor>
 				<min>0.0</min>

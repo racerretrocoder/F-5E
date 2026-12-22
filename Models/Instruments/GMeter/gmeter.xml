@@ -1,40 +1,86 @@
-<?xml version="1.0"?>
-
-<!-- g-meter, by Dave Culp, edited for X-29A by Daniel Strawn -->
+<?xml version="1.0" encoding="ISO-8859-1"?>
 
 <PropertyList>
 
- <path>gmeter.ac</path>
+  <path>gmeter.ac</path>
 
- <animation>
-  <type>rotate</type>
-  <object-name>needle</object-name>
-  <property>accelerations/pilot-g</property>
-  <factor>1</factor>
- <interpolation>
-  <entry><ind>-4</ind><dep>-202.5</dep></entry>
-  <entry><ind>-3</ind><dep>-180</dep></entry>
-  <entry><ind>1</ind><dep>-90</dep></entry>
-  <entry><ind>5</ind><dep>0</dep></entry>
-  <entry><ind>8</ind><dep>67.5</dep></entry>
- </interpolation>
-  <center>
-   <x-m>0</x-m>
-   <y-m>0</y-m>
-   <z-m>0</z-m>
-  </center>
-  <axis>
-   <x>-1</x>
-   <y>0</y>
-   <z>0</z>
-  </axis>
- </animation> 
+  <animation>
+    <object-name>fond</object-name>
+    <object-name>face</object-name>
+    <object-name>Gneedle1</object-name>
+    <object-name>Gneedle2</object-name>
+    <object-name>Gneedle3</object-name>
 
- <!-- *** LoD *** -->
- <animation>
-  <type>range</type>
-  <min-m>0</min-m>
-  <max-m>50</max-m>
- </animation>
+    <object-name>vitre</object-name>
+  </animation>
+
+  <animation>
+    <type>noshadow</type>
+    <object-name>fond</object-name>
+    <object-name>face</object-name>
+    <object-name>Gneedle1</object-name>
+    <object-name>Gneedle2</object-name>
+    <object-name>Gneedle3</object-name>
+    <object-name>vitre</object-name>
+  </animation>
+
+  <!-- working for Compositor -->
+  <effect>
+    <inherits-from>Effects/glass</inherits-from>
+    <object-name>vitre</object-name>
+  </effect>
+
+  <animation>
+    <type>material</type>
+    <object-name>face</object-name>
+    <object-name>Gneedle1</object-name>
+    <object-name>Gneedle2</object-name>
+    <object-name>Gneedle3</object-name>
+    <condition>
+      <property>controls/electric/battery</property>
+    </condition>
+    <emission>
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+      <red>   0.50 </red>
+      <green> 0.40 </green>
+      <blue>  0.30 </blue>
+    </emission>
+  </animation>
+
+  <animation>
+    <type>rotate</type>
+    <object-name>Gneedle1</object-name>
+    <property>accelerations/pilot-gmax</property>
+    <factor>22.5</factor>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>rotate</type>
+    <object-name>Gneedle2</object-name>
+    <property>accelerations/pilot-g</property>
+    <factor>22.5</factor>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>rotate</type>
+    <object-name>Gneedle3</object-name>
+    <property>accelerations/pilot-gmin</property>
+    <factor> 22.5 </factor>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
 
 </PropertyList>

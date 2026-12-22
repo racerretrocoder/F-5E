@@ -4,6 +4,16 @@
 
  <path>RPlume.ac</path>
 
+<!--
+ <model>
+	<path>Aircraft/F-5E/Models/Effects/Aferburner/afterburnerA.xml</path>
+  	<offsets>
+		<x-m>6.545</x-m>
+		<y-m> 0.27</y-m>
+		<z-m>0.2</z-m>
+	</offsets>
+</model>
+-->
 <condition>
       <property>sim/multiplay/generic/int[14]</property>
     </condition>
@@ -52,5 +62,18 @@
   <min-m>0</min-m>
   <max-m>50000</max-m>
  </animation>
+
+ <animation>
+    <object-name>turbineHot</object-name>
+  </animation>
+
+<animation>
+  <type>blend</type>
+  <object-name>turbineHot</object-name>
+		<property>engines/engine[1]/n1</property>
+		<offset>95</offset>
+		<factor>-1</factor>
+	</animation>
+
 
 </PropertyList>

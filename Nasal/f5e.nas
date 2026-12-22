@@ -16,6 +16,38 @@ setprop("/canopy/position-norm", 1);
  setprop("/controls/switches/nav-lights", "false");
  setprop("/controls/switches/taxi-lights", "false");
  var NM2FT = 6076;
+ setprop("sim/multiplay/generic/int[18]",1);
+var gpu = getprop("sim/multiplay/generic/int[11]");
+
+var throts = func() {
+  var throt0 = getprop("controls/engines/engine/throttle");
+  var throt1 = getprop("controls/engines/engine[1]/throttle");
+  var fuel0 = getprop("controls/engines/engine/cut-off");
+  var fuel1 = getprop("controls/engines/engine[1]/cut-off");
+}
+
+
+var starteng = func(eng) {
+  var gpu = getprop("sim/multiplay/generic/int[11]");
+  if (gpu != 1) {
+    screen.log.write("External Air is required to start an engine. Please attach the GPU from the aircraft options menu (on ground only)",1,0,0);
+    return 0;
+  }
+  if (eng != -1) {
+    if (eng == 0) {
+      if (gpu) {
+        screen.log.write("Air to engine 1!",0,1,0);
+        setprop("controls/engines/engine[0]/starter",1);
+      }
+    }
+    if (eng == 1) {
+      if (gpu) {
+        screen.log.write("Air to engine 2!",0,1,0);
+        setprop("controls/engines/engine[1]/starter",1);
+      }
+    }
+  }
+}
 
 #setlistener("/sim/current-view/view-number", func(n) setprop("/sim/hud/visibility[1]", !n.getValue()), 1);
 

@@ -4,7 +4,16 @@
 
  <path>LPlume.ac</path>
 
-
+<!--
+ <model>
+	<path>Aircraft/F-5E/Models/Effects/Aferburner/afterburnerA.xml</path>
+  	<offsets>
+		<x-m>6.545</x-m>
+		<y-m> -0.27</y-m>
+		<z-m>0.2</z-m>
+	</offsets>
+</model>
+-->
 
 
 <effect>

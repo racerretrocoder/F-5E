@@ -4,8 +4,8 @@ MATERIAL "ac3dmat1" rgb 1 1 1  amb 0.2 0.2 0.2  emis 0 0 0  spec 0.2 0.2 0.2  sh
 MATERIAL "ac3dmat13" rgb 0.533333 0.533333 0.533333  amb 0.2 0.2 0.2  emis 0 0 0  spec 0.2 0.2 0.2  shi 128  trans 0
 MATERIAL "ac3dmat14" rgb 0.8 0.8 0.8  amb 0.2 0.2 0.2  emis 0 0 0  spec 0.2 0.2 0.2  shi 128  trans 0
 MATERIAL "" rgb 0.3007 0.3007 0.3007  amb 1 1 1  emis 0 0 0  spec 1 1 1  shi 100  trans 0
-MATERIAL "" rgb 0.1342 0.1342 0.1342  amb 1 1 1  emis 0 0 0  spec 1 1 1  shi 100  trans 0
-MATERIAL "" rgb 1 0 0  amb 1 1 1  emis 0 0 0  spec 1 1 1  shi 100  trans 0
+MATERIAL "" rgb 0.1342 0.1342 0.1342  amb 0.436842 0.436842 0.436842  emis 0 0 0  spec 1 1 1  shi 100  trans 0
+MATERIAL "" rgb 1 0 0  amb 0.915789 0 0  emis 0 0 0  spec 1 1 1  shi 100  trans 0
 MATERIAL "flatblack" rgb 0 0 0  amb 1 1 1  emis 0 0 0  spec 0 0 0  shi 0  trans 0
 OBJECT world
 kids 9

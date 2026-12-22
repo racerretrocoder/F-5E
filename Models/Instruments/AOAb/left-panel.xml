@@ -115,31 +115,109 @@
 
 
 <animation>
-		<type>pick</type>
+  <type>pick</type>
+
 		<object-name>startleft</object-name>
-		<action>
-			<button>0</button>
-			<repeatable>false</repeatable>
-			<interval-sec>0.2</interval-sec>
-			<binding>
-				<command>property-toggle</command>
-    		<property>controls/engines/engine[1]/starter</property>
-			</binding>
-		</action>
-	</animation>
+  		<action>
+  		  <button>0</button>
+  		  <repeatable>false</repeatable>
+  		  <interval-sec>0.2</interval-sec>
+  		 <binding>
+  		<command>nasal</command>
+  		<script>f5e.starteng(0);</script>
+</binding>
+</action>
+ </animation>
+<animation>
+  <type>pick</type>
+
+		<object-name>startright</object-name>
+  		<action>
+  		  <button>0</button>
+  		  <repeatable>false</repeatable>
+  		  <interval-sec>0.2</interval-sec>
+  		 <binding>
+  		<command>nasal</command>
+  		<script>f5e.starteng(1);</script>
+</binding>
+</action>
+ </animation>
+
+
+
+<!--fuel boosts-->
+
+
 <animation>
 		<type>pick</type>
-		<object-name>startright</object-name>
+		<object-name>boostright</object-name>
 		<action>
 			<button>0</button>
 			<repeatable>false</repeatable>
 			<interval-sec>0.2</interval-sec>
 			<binding>
 				<command>property-toggle</command>
-    		<property>controls/engines/engine/starter</property>
+    		<property>controls/fuel/rightboost</property>
 			</binding>
 		</action>
 	</animation>
+
+	<animation>
+		<type>rotate</type>
+		<object-name>boostright</object-name>
+		<property>controls/fuel/rightboost</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>90</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>boostrightaxis</object-name>
+		</axis>
+	</animation>
+
+
+
+<animation>
+		<type>pick</type>
+		<object-name>boostleft</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<interval-sec>0.2</interval-sec>
+			<binding>
+				<command>property-toggle</command>
+    		<property>controls/fuel/leftboost</property>
+			</binding>
+		</action>
+	</animation>
+
+	<animation>
+		<type>rotate</type>
+		<object-name>boostleft</object-name>
+		<property>controls/fuel/leftboost</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>0</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>90</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>boostleftaxis</object-name>
+		</axis>
+	</animation>
+
+
+
 <animation>
 		<type>pick</type>
 		<object-name>mstarmcover</object-name>
@@ -153,6 +231,8 @@
 			</binding>
 		</action>
 	</animation>
+
+
 
 	<animation>
 		<type>rotate</type>
@@ -173,6 +253,54 @@
 		</axis>
 	</animation>
 
+
+	<animation>
+		<type>rotate</type>
+		<object-name>missile-uncage-switch</object-name>
+		<object-name>speed-brake-sides</object-name>
+		<object-name>speed-brake-switch</object-name>
+		<object-name>mic-switch</object-name>
+		<object-name>flare-disp-button</object-name>
+		<object-name>missile-seeker-head-slew</object-name>
+		<object-name>r-throttle-arm</object-name>
+
+		<object-name>r-throttle-handle</object-name>
+		<property>controls/engines/engine[0]/throttle</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>20</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>-50</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>throt-axis</object-name>
+		</axis>
+	</animation>
+	<animation>
+		<type>rotate</type>
+		<object-name>master-extern-lt-switch</object-name>
+		<object-name>chaff-dispens-button</object-name>
+		<object-name>l-throttle-arm</object-name>
+		<object-name>l-throttle-handle</object-name>
+		<property>controls/engines/engine[1]/throttle</property>
+		<interpolation>
+			<entry>
+				<ind>0.0</ind>
+				<dep>20</dep>
+			</entry>
+			<entry>
+				<ind>1.0</ind>
+				<dep>-50</dep>
+			</entry>
+		</interpolation>
+		<axis>   
+		<object-name>throt-axis</object-name>
+		</axis>
+	</animation>
 <animation>
 		<type>pick</type>
 		<object-name>masterarm</object-name>
@@ -1326,6 +1454,9 @@
   <animation> 
    <object-name>mount</object-name>
    <type>material</type>
+       <condition>
+      <property>controls/electric/battery</property>
+    </condition>
     <emission> 
       <factor-prop>controls/lighting/panel-norm</factor-prop>
         <red>0.45</red>
@@ -1337,6 +1468,9 @@
   <animation>
    <object-name>face</object-name>
    <type>material</type>
+       <condition>
+      <property>controls/electric/battery</property>
+    </condition>
      <emission> 
       <factor-prop>controls/lighting/instruments-norm</factor-prop>
         <red>0.50</red>
@@ -1350,6 +1484,9 @@
    <object-name>extstore</object-name>
    <object-name>panel</object-name>
    <type>material</type>
+       <condition>
+      <property>controls/electric/battery</property>
+    </condition>
      <emission> 
       <factor-prop>controls/lighting/console-norm</factor-prop>
         <red>0.70</red>
@@ -1362,6 +1499,9 @@
   <animation>
    <object-name>needle</object-name>
    <type>material</type>
+       <condition>
+      <property>controls/electric/battery</property>
+    </condition>
     <emission> 
       <factor-prop>controls/lighting/instruments-norm</factor-prop>
         <red>0.75</red>
@@ -1385,6 +1525,8 @@
     <object-name>pushjet</object-name>
     <object-name>jettswitch</object-name>
     <object-name>emerjet</object-name>
+	<object-name>startright</object-name>
+	<object-name>startleft</object-name>
     <object-name>canopydefog</object-name>
     <object-name>temp</object-name>
     <object-name>tempknob</object-name>
@@ -1408,8 +1550,15 @@
     <object-name>arm2</object-name>
     <object-name>arm2</object-name>
     <object-name>arm2</object-name>
-
+<object-name>boostleft</object-name>
+<object-name>boostright</object-name>
+<object-name>batt</object-name>
+<object-name>rgen</object-name>
+<object-name>lgen</object-name>
    <type>material</type>
+       <condition>
+      <property>controls/electric/battery</property>
+    </condition>
     <emission> 
       <factor-prop>controls/lighting/flood-norm</factor-prop>
         <red>0.75</red>
