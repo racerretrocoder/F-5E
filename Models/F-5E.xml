@@ -224,7 +224,7 @@
 	<object-name>pylontrava</object-name>
 	<object-name>MK-83_Mounts</object-name>
 	<condition>
-		<property>controls/pylonstype</property>
+		<property>sim/multiplay/generic/int[21]</property>
 	</condition>
 </animation>
 
@@ -239,11 +239,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[0]/selected</property>
+				<property>sim/multiplay/generic/string[10]</property>
 				<value>Aim-9M</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[0]/release</property>
+				<property>sim/multiplay/generic/bool[10]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -256,11 +256,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[1]/selected</property>
+				<property>sim/multiplay/generic/string[11]</property>
 				<value>Aim-9M</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[1]/release</property>
+				<property>sim/multiplay/generic/bool[11]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -278,11 +278,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[0]/selected</property>
+				<property>sim/multiplay/generic/string[10]</property>
 				<value>Aim-7</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[0]/release</property>
+				<property>sim/multiplay/generic/bool[10]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -295,11 +295,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[1]/selected</property>
+				<property>sim/multiplay/generic/string[11]</property>
 				<value>Aim-7</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[1]/release</property>
+				<property>sim/multiplay/generic/bool[11]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -313,11 +313,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[2]/selected</property>
+				<property>sim/multiplay/generic/string[12]</property>
 				<value>Aim-9M</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[2]/release</property>
+				<property>sim/multiplay/generic/bool[12]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -334,11 +334,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[2]/selected</property>
+				<property>sim/multiplay/generic/string[12]</property>
 				<value>MK-82</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[2]/release</property>
+				<property>sim/multiplay/generic/bool[12]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -351,11 +351,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[3]/selected</property>
+				<property>sim/multiplay/generic/string[13]</property>
 				<value>MK-82</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[3]/release</property>
+				<property>sim/multiplay/generic/bool[13]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -367,11 +367,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[4]/selected</property>
+				<property>sim/multiplay/generic/string[14]</property>
 				<value>MK-82</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[4]/release</property>
+				<property>sim/multiplay/generic/bool[14]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -384,11 +384,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[5]/selected</property>
+				<property>sim/multiplay/generic/string[15]</property>
 				<value>MK-82</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[5]/release</property>
+				<property>sim/multiplay/generic/bool[15]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -406,11 +406,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[3]/selected</property>
+				<property>sim/multiplay/generic/string[13]</property>
 				<value>Aim-9M</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[3]/release</property>
+				<property>sim/multiplay/generic/bool[13]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -423,11 +423,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[4]/selected</property>
+				<property>sim/multiplay/generic/string[14]</property>
 				<value>Aim-9M</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[4]/release</property>
+				<property>sim/multiplay/generic/bool[14]</property>
 				<value>false</value>
 			</equals>
 		</and>
@@ -440,11 +440,11 @@
 	<condition>
 		<and>
 			<equals>
-				<property>sim/weight[5]/selected</property>
+				<property>sim/multiplay/generic/string[15]</property>
 				<value>Aim-9M</value>
 			</equals>
 			<equals>
-				<property>controls/armament/station[5]/release</property>
+				<property>sim/multiplay/generic/bool[15]</property>
 				<value>false</value>
 			</equals>
 		</and>

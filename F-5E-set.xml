@@ -74,10 +74,29 @@ David Culp,  davidculp2@comcast.net
         <int n="18" type="int">0</int>
         <!-- Pilot Body -->
         <int n="19" type="int">0</int>
+
+        <int n="21" type="int" alias="controls/pylonstype"/>
         <!-- Tank Extra -->
         <float n="5" type="float">0</float>
         <float n="8" type="float">0</float>
         <float n="9" type="double" alias="/orientation/alpha-deg"/>
+
+
+        <string n="10" type="string" alias="/sim/weight[0]/selected"/>
+        <string n="11" type="string" alias="/sim/weight[1]/selected"/>
+        <string n="12" type="string" alias="/sim/weight[2]/selected"/>
+        <string n="13" type="string" alias="/sim/weight[3]/selected"/>
+        <string n="14" type="string" alias="/sim/weight[4]/selected"/>
+        <string n="15" type="string" alias="/sim/weight[5]/selected"/>
+
+        <bool n="10" type="bool" alias="/controls/armament/station[0]/release" />
+        <bool n="11" type="bool" alias="/controls/armament/station[1]/release" />
+        <bool n="12" type="bool" alias="/controls/armament/station[2]/release" />
+        <bool n="13" type="bool" alias="/controls/armament/station[3]/release" />
+        <bool n="14" type="bool" alias="/controls/armament/station[4]/release" />
+        <bool n="15" type="bool" alias="/controls/armament/station[5]/release" />
+
+<!--  controls/armament/station[1]/release sim/multiplay/generic/bool[11]-->
       </generic>
     </multiplay>
     <!-- Head-up display settings 
