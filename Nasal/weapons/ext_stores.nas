@@ -5,6 +5,9 @@ print("LOADING ext_stores.nas .");
 #	Amazing Thanks to Ghost!	Thanks to the m2005-5's developpers
 ################################################################################
 
+
+
+
 # check then drop
 var dropTanks = func()
 {
@@ -497,8 +500,53 @@ dropLoad_stop = func(n)
 
 dropMissile = func(number)
 {
+
+#setprop("sim/weight[0]/selected", "Aim-9M");
+#setprop("sim/weight[1]/selected", "Aim-9M");
+#setprop("sim/weight[2]/selected", "MK-82");
+#setprop("sim/weight[3]/selected", "MK-82");
+#setprop("sim/weight[4]/selected", "MK-82");
+#setprop("sim/weight[5]/selected", "MK-82");
+
    var target = radar.GetTarget();
         setprop("damage/sounds/missile-hit", 0);
+    if (number == 0) { # F-5E Sispific
+        if (getprop("controls/armament/pylonswitch-1") == 0) {
+            print("Cant fire. this pylon isnt enabled");
+            return 0;
+        }
+    }
+    if (number == 1) { # F-5E Sispific
+        if (getprop("controls/armament/pylonswitch-7") == 0) {
+            print("Cant fire. this pylon isnt enabled");
+            return 0;
+        }
+    }
+    # bombs
+    if (number == 2) { # F-5E Sispific
+        if (getprop("controls/armament/pylonswitch-2") == 0 or getprop("controls/armament/bombarm") == 0 or getprop("controls/armament/store") > 2) {
+            print("Cant fire. this pylon isnt enabled");
+            return 0;
+        }
+    }
+    if (number == 3) { # F-5E Sispific
+        if (getprop("controls/armament/pylonswitch-6") == 0 or getprop("controls/armament/bombarm") == 0 or getprop("controls/armament/store") > 2) {
+            print("Cant fire. this pylon isnt enabled");
+            return 0;
+        }
+    }
+    if (number == 4) { # F-5E Sispific
+        if (getprop("controls/armament/pylonswitch-3") == 0 or getprop("controls/armament/bombarm") == 0 or getprop("controls/armament/store") > 2) {
+            print("Cant fire. this pylon isnt enabled");
+            return 0;
+        }
+    }
+    if (number == 5) { # F-5E Sispific
+        if (getprop("controls/armament/pylonswitch-5") == 0 or getprop("controls/armament/bombarm") == 0 or getprop("controls/armament/store") > 2) {
+            print("Cant fire. this pylon isnt enabled");
+            return 0;
+        }
+    }
     var typeMissile = getprop("/sim/weight["~ number ~"]/selected");
     var isMissile = missile.Loading_missile(typeMissile);
     if(isMissile != 0)
@@ -506,7 +554,7 @@ dropMissile = func(number)
         if(target == nil)
         {
             print("There is no target! attempting to fire anyway");
-  var target = "none";
+            var target = "none";
         }
         Current_missile = missile.MISSILE.new(number);
         Current_missile.status = 0;
