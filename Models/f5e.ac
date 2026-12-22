@@ -361582,6 +361582,7 @@ name "retmode"
 loc -3.03969 0.830081 0.0100749
 data 4
 Mesh
+texture "knob.png"
 crease 58.000000
 numvert 76
 0.0136249 0.0143641 0.012244
