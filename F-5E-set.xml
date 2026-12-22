@@ -75,7 +75,7 @@ David Culp,  davidculp2@comcast.net
         <!-- Pilot Body -->
         <int n="19" type="int">0</int>
 
-        <int n="21" type="int" alias="controls/pylonstype"/>
+        <int n="21" type="int" alias="/controls/pylonstype"/>
         <!-- Tank Extra -->
         <float n="5" type="float">0</float>
         <float n="8" type="float">0</float>
