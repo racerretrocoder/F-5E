@@ -498,9 +498,11 @@ dropLoad_stop = func(n)
     #setprop("/controls/armament/station["~ n ~"]/release", 0);
 }
 
-dropMissile = func(number)
-{
-
+dropMissile = func(number) {
+if (getprop("controls/armament/master-arm-int") != 2) {
+    screen.log.write("Master arm is not on",1,0,0);
+    return 0;
+}
 #setprop("sim/weight[0]/selected", "Aim-9M");
 #setprop("sim/weight[1]/selected", "Aim-9M");
 #setprop("sim/weight[2]/selected", "MK-82");
