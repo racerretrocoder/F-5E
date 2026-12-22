@@ -361582,7 +361582,7 @@ name "retmode"
 loc -3.03969 0.830081 0.0100749
 data 4
 Mesh
-texture "Instruments/knob.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Instruments/knob.png"
 crease 58.000000
 numvert 76
 0.0136249 0.0143641 0.012244
@@ -362158,7 +362158,7 @@ OBJECT poly
 name "MK-83_Detonator"
 data 9
 Detonator
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 148
 -1.46407 0.05 0
@@ -364475,7 +364475,7 @@ OBJECT poly
 name "MK-83_Mounts"
 data 6
 Mounts
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 176
 -0.532232 0.219345 0.017071
@@ -366772,7 +366772,7 @@ OBJECT poly
 name "MK-83_Shell"
 data 5
 Shell
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 444
 1.5 -0.011092 0.0413949
@@ -371821,7 +371821,7 @@ OBJECT poly
 name "MK-83_TailFins"
 data 8
 TailFins
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 37
 1.44234 0 0.00707102
@@ -372287,7 +372287,7 @@ OBJECT poly
 name "MK-83_Wiring"
 data 6
 Wiring
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 1416
 -0.825071 0.198945 0.000499964
@@ -390687,10 +390687,10 @@ name "bomb4"
 loc 0.730471 -0.583449 -2.54299
 kids 4
 OBJECT poly
-name "MK-83_Detonator"
+name "bomb4"
 data 9
 Detonator
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 148
 -1.46407 -0.07 0
@@ -393004,10 +393004,10 @@ refs 3
 145 0.0213345 0.555479
 kids 0
 OBJECT poly
-name "bomb3"
+name "bomb4"
 data 5
 Shell
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 444
 -1.37933 0 -0.0999999
@@ -398053,10 +398053,10 @@ refs 3
 441 0.97385 0.916856
 kids 0
 OBJECT poly
-name "MK-83_TailFins"
+name "bomb4"
 data 8
 TailFins
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 37
 1.24234 -0.273536 -0.266464
@@ -398519,10 +398519,10 @@ refs 3
 34 0.816513 0.526864
 kids 0
 OBJECT poly
-name "MK-83_Wiring"
+name "bomb4"
 data 6
 Wiring
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 1416
 -0.178375 0.258638 0.0148251
@@ -416925,7 +416925,7 @@ OBJECT poly
 name "MK-83_Detonator"
 data 9
 Detonator
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 148
 -1.46407 -0.07 0
@@ -419242,7 +419242,7 @@ OBJECT poly
 name "MK-83_Mounts"
 data 6
 Mounts
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 176
 0.025198 0.217953 -0.00983
@@ -421539,7 +421539,7 @@ OBJECT poly
 name "MK-83_Shell"
 data 5
 Shell
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 444
 -1.37933 0 -0.0999999
@@ -426588,7 +426588,7 @@ OBJECT poly
 name "MK-83_TailFins"
 data 8
 TailFins
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 37
 1.24234 -0.273536 -0.266464
@@ -427054,7 +427054,7 @@ OBJECT poly
 name "MK-83_Wiring"
 data 6
 Wiring
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 1416
 -0.178375 0.258638 0.0148251
@@ -445457,7 +445457,7 @@ OBJECT poly
 name "MK-83_Detonator"
 data 9
 Detonator
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 148
 -1.46407 0.05 0
@@ -447774,7 +447774,7 @@ OBJECT poly
 name "bomb3"
 data 5
 Shell
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 444
 1.5 -0.011092 0.0413949
@@ -452823,7 +452823,7 @@ OBJECT poly
 name "MK-83_TailFins"
 data 8
 TailFins
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 37
 1.44234 0 0.00707102
@@ -453289,7 +453289,7 @@ OBJECT poly
 name "MK-83_Wiring"
 data 6
 Wiring
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 1416
 -0.825071 0.198945 0.000499964
@@ -471689,7 +471689,7 @@ name "MK-83_Mounts"
 loc 0.747258 -0.583449 2.52794
 data 6
 Mounts
-texture "Stores/BOMB/MK-83.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/BOMB/MK-83.png"
 crease 179.000000
 numvert 176
 -0.532232 0.219345 0.017071
@@ -473991,7 +473991,7 @@ name "AIM9_Back"
 loc 0.0358263 4.76837e-007 -0.0180669
 data 4
 BACK
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 79
 1.395 0.0500093 1.43051e-005
@@ -475998,7 +475998,7 @@ name "AIM9_Rearwing"
 loc 0.0358263 4.76837e-007 -0.0180669
 data 8
 backwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 165
 1.37591 0.0452304 -0.0416718
@@ -478129,7 +478129,7 @@ name "AIM9_Mounts"
 loc -0.193956 3.8147e-006 0.0903335
 data 4
 blah
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 883
 -0.583675 0.00996065 0.0377588
@@ -488262,7 +488262,7 @@ name "AIM9_Frontwing"
 loc 0.0358263 4.76837e-007 -0.0180669
 data 9
 frontwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 41
 -0.938902 0.0449715 -0.0485239
@@ -488781,7 +488781,7 @@ name "AIM-9M"
 loc 0.0506502 -8.10623e-006 -0.0180669
 data 4
 tube
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 556
 -1.43018 0.0273209 0.0273213
@@ -494743,7 +494743,7 @@ name "AIM9_Back"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 4
 BACK
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 79
@@ -496752,7 +496752,7 @@ name "AIM9_Rearwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 8
 backwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 165
@@ -498884,7 +498884,7 @@ name "AIM9_Mounts"
 loc -0.193956 0.0903335 -3.8147e-006
 data 4
 blah
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 883
@@ -509018,7 +509018,7 @@ name "AIM9_Frontwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 9
 frontwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 41
@@ -509538,7 +509538,7 @@ name "AIM-9M"
 loc 0.0506502 -0.0180669 8.10623e-006
 data 4
 tube
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 556
@@ -515501,7 +515501,7 @@ name "AIM9_Back"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 4
 BACK
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 79
@@ -517510,7 +517510,7 @@ name "AIM9_Rearwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 8
 backwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 165
@@ -519642,7 +519642,7 @@ name "AIM9_Mounts"
 loc -0.193956 0.0903335 -3.8147e-006
 data 4
 blah
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 883
@@ -529776,7 +529776,7 @@ name "AIM9_Frontwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 9
 frontwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 41
@@ -530296,7 +530296,7 @@ name "AIM-9M"
 loc 0.0506502 -0.0180669 8.10623e-006
 data 4
 tube
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 556
@@ -536259,7 +536259,7 @@ name "AIM9_Back"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 4
 BACK
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 79
@@ -538268,7 +538268,7 @@ name "AIM9_Rearwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 8
 backwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 165
@@ -540400,7 +540400,7 @@ name "AIM9_Mounts"
 loc -0.193956 0.0903335 -3.8147e-006
 data 4
 blah
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 883
@@ -550534,7 +550534,7 @@ name "AIM9_Frontwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 9
 frontwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 41
@@ -551054,7 +551054,7 @@ name "AIM-9M"
 loc 0.0506502 -0.0180669 8.10623e-006
 data 4
 tube
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 556
@@ -557017,7 +557017,7 @@ name "AIM9_Back"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 4
 BACK
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 79
@@ -559026,7 +559026,7 @@ name "AIM9_Rearwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 8
 backwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 165
@@ -561158,7 +561158,7 @@ name "AIM9_Mounts"
 loc -0.193956 0.0903335 -3.8147e-006
 data 4
 blah
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 883
@@ -571292,7 +571292,7 @@ name "AIM9_Frontwing"
 loc 0.0358263 -0.0180669 -4.76837e-007
 data 9
 frontwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 41
@@ -571812,7 +571812,7 @@ name "AIM-9M"
 loc 0.0506502 -0.0180669 8.10623e-006
 data 4
 tube
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 hidden
 numvert 556
@@ -577774,7 +577774,7 @@ name "AIM9_Back"
 loc 0.0358263 -4.76837e-007 0.0180669
 data 4
 BACK
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 79
 1.445 -0.0639052 -0.0171351
@@ -579781,7 +579781,7 @@ name "AIM9_Rearwing"
 loc 0.0358263 -4.76837e-007 0.0180669
 data 8
 backwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 165
 1.41591 0.0452127 -0.0417004
@@ -581912,7 +581912,7 @@ name "AIM9_Mounts"
 loc -0.193956 -3.82215e-006 -0.0903335
 data 4
 blah
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 883
 -0.613675 -0.0049839 -0.0377307
@@ -592045,7 +592045,7 @@ name "AIM9_Frontwing"
 loc 0.0358263 -4.76837e-007 0.0180669
 data 9
 frontwing
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 41
 -1.01405 0.147796 0.14419
@@ -592564,7 +592564,7 @@ name "AIM-9M"
 loc 0.0506502 8.10623e-006 0.0180669
 data 4
 tube
-texture "Stores/AIM-9M/AIM-9M.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Stores/AIM-9M/AIM-9M.png"
 crease 179.000000
 numvert 556
 -1.06079 -0.0580978 -0.0289912
@@ -598912,7 +598912,7 @@ OBJECT poly
 name "Panel_1"
 data 8
 Mesh.001
-texture "panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/panel.png"
 crease 45.000000
 hidden
 numvert 94
@@ -618100,7 +618100,7 @@ OBJECT poly
 name "L-oxy-tube.001"
 data 8
 Mesh.160
-texture "white-black-gradient-stripes.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/white-black-gradient-stripes.png"
 crease 80.000000
 hidden
 numvert 135
@@ -620957,7 +620957,7 @@ OBJECT poly
 name "helmet"
 data 8
 Mesh.152
-texture "pilot.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/pilot.png"
 crease 58.000000
 hidden
 numvert 141
@@ -623683,7 +623683,7 @@ OBJECT poly
 name "patch"
 data 8
 Mesh.150
-texture "pilot.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/pilot.png"
 crease 80.000000
 hidden
 numvert 52
@@ -624056,7 +624056,7 @@ OBJECT poly
 name "CPT-Seat"
 data 8
 Mesh.137
-texture "aces2.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/aces2.png"
 crease 45.000000
 hidden
 numvert 100
@@ -624816,7 +624816,7 @@ OBJECT poly
 name "L-oxy-tube"
 data 8
 Mesh.126
-texture "white-black-gradient-stripes.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/white-black-gradient-stripes.png"
 crease 80.000000
 hidden
 numvert 176
@@ -626178,7 +626178,7 @@ OBJECT poly
 name "block.005"
 data 8
 Mesh.138
-texture "aces2.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/aces2.png"
 crease 45.000000
 hidden
 numvert 80
@@ -627060,7 +627060,7 @@ OBJECT poly
 name "block.006"
 data 8
 Mesh.140
-texture "grey-blue-flood.rgb"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/grey-blue-flood.rgb"
 crease 45.000000
 hidden
 numvert 192
@@ -628382,7 +628382,7 @@ OBJECT poly
 name "block.007"
 data 8
 Mesh.148
-texture "grey-blue-flood.rgb"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/grey-blue-flood.rgb"
 crease 45.000000
 hidden
 numvert 31
@@ -629123,7 +629123,7 @@ OBJECT poly
 name "disk.017"
 data 8
 Mesh.124
-texture "eject-handle.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/eject-handle.png"
 crease 31.000000
 hidden
 numvert 164
@@ -630664,7 +630664,7 @@ OBJECT poly
 name "disk.018"
 data 8
 Mesh.132
-texture "grey-blue-flood.rgb"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/grey-blue-flood.rgb"
 crease 45.000000
 hidden
 numvert 100
@@ -631442,7 +631442,7 @@ OBJECT poly
 name "disk.019"
 data 8
 Mesh.139
-texture "grey-blue-flood.rgb"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/grey-blue-flood.rgb"
 crease 70.000000
 hidden
 numvert 796
@@ -638838,7 +638838,7 @@ OBJECT poly
 name "ejection-safety-lever"
 data 8
 Mesh.134
-texture "eject-handle.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/eject-handle.png"
 crease 45.000000
 hidden
 numvert 69
@@ -639391,7 +639391,7 @@ OBJECT poly
 name "handle"
 data 8
 Mesh.135
-texture "eject-handle.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/eject-handle.png"
 crease 80.000000
 hidden
 numvert 464
@@ -643973,7 +643973,7 @@ OBJECT poly
 name "object"
 data 8
 Mesh.127
-texture "grey-blue-flood.rgb"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/grey-blue-flood.rgb"
 crease 45.000000
 hidden
 numvert 280
@@ -646778,7 +646778,7 @@ OBJECT poly
 name "object.002"
 data 8
 Mesh.142
-texture "aces2.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/aces2.png"
 crease 45.000000
 hidden
 numvert 148
@@ -652498,7 +652498,7 @@ OBJECT poly
 name "object.005"
 data 8
 Mesh.147
-texture "aces2.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/aces2.png"
 crease 45.000000
 hidden
 numvert 252
@@ -654781,7 +654781,7 @@ OBJECT poly
 name "object.006"
 data 8
 Mesh.149
-texture "aces2.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/aces2.png"
 crease 45.000000
 hidden
 numvert 304
@@ -657301,7 +657301,7 @@ OBJECT poly
 name "poly.001"
 data 8
 Mesh.122
-texture "aces2.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/aces2.png"
 crease 70.000000
 hidden
 numvert 695
@@ -662626,7 +662626,7 @@ OBJECT poly
 name "poly.002"
 data 8
 Mesh.125
-texture "aces2.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/aces2.png"
 crease 45.000000
 hidden
 numvert 426
@@ -667433,7 +667433,7 @@ OBJECT poly
 name "seat-cushion"
 data 8
 Mesh.136
-texture "grey-blue-flood.rgb"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/grey-blue-flood.rgb"
 crease 80.000000
 hidden
 numvert 207
@@ -670985,7 +670985,7 @@ OBJECT poly
 name "CanopyFrame"
 data 8
 Mesh.077
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 numvert 100
 -3.06835 0.708984 0.369141
@@ -671946,7 +671946,7 @@ OBJECT poly
 name "Cockpit"
 data 8
 Mesh.118
-texture "cockpit.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/cockpit.png"
 crease 45.000000
 hidden
 numvert 61
@@ -675537,7 +675537,7 @@ OBJECT poly
 name "LAileron"
 data 8
 Mesh.109
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 6
 1.91406 -0.039062 2.24805
@@ -675600,7 +675600,7 @@ OBJECT poly
 name "LBFlap"
 data 8
 Mesh.108
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 9
 2.01172 -0.044922 2.24805
@@ -675702,7 +675702,7 @@ OBJECT poly
 name "LBIdoorgear"
 data 8
 Mesh.105
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 24
@@ -675856,7 +675856,7 @@ OBJECT poly
 name "LBdoorgear"
 data 8
 Mesh.100
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 9
 1.61133 -0.103516 1.63672
@@ -675916,7 +675916,7 @@ OBJECT poly
 name "LHStab"
 data 8
 Mesh.087
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 12
@@ -676010,7 +676010,7 @@ OBJECT poly
 name "LInlet"
 data 8
 Mesh.089
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 44
@@ -676398,7 +676398,7 @@ OBJECT poly
 name "LLandingLight"
 data 8
 Mesh.092
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 9
@@ -678060,7 +678060,7 @@ OBJECT poly
 name "LMainTire"
 data 8
 Mesh.069
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 162
 1.26172 -0.853515 1.77539
@@ -680288,7 +680288,7 @@ OBJECT poly
 name "LSlat"
 data 8
 Mesh.111
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 20
 0.39648 -0.099609 1.5547
@@ -680533,7 +680533,7 @@ OBJECT poly
 name "LSppedBrake"
 data 8
 Mesh.112
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 5
@@ -680566,7 +680566,7 @@ OBJECT poly
 name "LTailpipe"
 data 4
 Mesh
-texture "nozzleinterior.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/nozzleinterior.png"
 crease 45.000000
 hidden
 numvert 32
@@ -680800,7 +680800,7 @@ OBJECT poly
 name "LWing"
 data 8
 Mesh.074
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 139
@@ -682335,7 +682335,7 @@ OBJECT poly
 name "LWing.001"
 data 8
 Mesh.101
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 3
 1.59961 -0.097656 0.974609
@@ -682353,7 +682353,7 @@ OBJECT poly
 name "LWingtipRail"
 data 8
 Mesh.055
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 numvert 30
 2.7168 -0.029297 4.16016
@@ -682849,7 +682849,7 @@ OBJECT poly
 name "NGearDoorLeft"
 data 8
 Mesh.063
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 9
@@ -682916,7 +682916,7 @@ OBJECT poly
 name "NGearDoorRight"
 data 8
 Mesh.076
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 9
@@ -683346,7 +683346,7 @@ OBJECT poly
 name "NGearStrutDoor"
 data 8
 Mesh.075
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 12
@@ -684885,7 +684885,7 @@ OBJECT poly
 name "NGearTire"
 data 8
 Mesh.059
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 161
 -4.07811 -0.953125 0
@@ -688796,7 +688796,7 @@ OBJECT poly
 name "Pylon-centerline"
 data 8
 Mesh.068
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 12
@@ -688914,7 +688914,7 @@ OBJECT poly
 name "RAileron"
 data 8
 Mesh.106
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 6
 2.5 -0.074219 -2.24999
@@ -688977,7 +688977,7 @@ OBJECT poly
 name "RBFlap"
 data 8
 Mesh.107
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 9
 2.58203 -0.074219 -0.974609
@@ -689079,7 +689079,7 @@ OBJECT poly
 name "RBIdoorgear"
 data 8
 Mesh.104
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 24
@@ -689233,7 +689233,7 @@ OBJECT poly
 name "RBdoorgear"
 data 8
 Mesh.102
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 9
 1.59961 -0.097656 -0.974609
@@ -689287,7 +689287,7 @@ OBJECT poly
 name "RHStab"
 data 8
 Mesh.088
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 12
@@ -689381,7 +689381,7 @@ OBJECT poly
 name "RInlet"
 data 8
 Mesh.091
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 44
@@ -689775,7 +689775,7 @@ OBJECT poly
 name "RLandingLight"
 data 8
 Mesh.093
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 9
@@ -691426,7 +691426,7 @@ OBJECT poly
 name "RMainTire"
 data 8
 Mesh.071
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 146
 1.36134 -0.914065 -1.76367
@@ -693512,7 +693512,7 @@ OBJECT poly
 name "RSlat"
 data 8
 Mesh.110
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 numvert 20
 1.03516 -0.042969 -3.12304
@@ -693757,7 +693757,7 @@ OBJECT poly
 name "RSppedBrake"
 data 8
 Mesh.113
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 5
@@ -693790,7 +693790,7 @@ OBJECT poly
 name "RTailpipe"
 data 8
 Mesh.002
-texture "nozzleinterior.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/nozzleinterior.png"
 crease 45.000000
 hidden
 numvert 32
@@ -694024,7 +694024,7 @@ OBJECT poly
 name "RWing"
 data 8
 Mesh.079
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 147
@@ -695573,7 +695573,7 @@ OBJECT poly
 name "RWingtipRail"
 data 8
 Mesh.056
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 numvert 30
 2.7168 -0.029297 -4.16211
@@ -695972,7 +695972,7 @@ OBJECT poly
 name "Rudder"
 data 8
 Mesh.051
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 25
@@ -696199,7 +696199,7 @@ OBJECT poly
 name "VTail"
 data 8
 Mesh.050
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 135
@@ -698363,7 +698363,7 @@ OBJECT poly
 name "block"
 data 8
 Mesh.044
-texture "panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/panel.png"
 crease 45.000000
 numvert 50
 -3.17657 0.76839 0.046437
@@ -698874,7 +698874,7 @@ OBJECT poly
 name "disk"
 data 8
 Mesh.004
-texture "turbine.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/turbine.png"
 crease 45.000000
 hidden
 numvert 50
@@ -701210,7 +701210,7 @@ name "disk.013"
 loc -0.0217667 -0.00174135 0
 data 8
 Mesh.041
-texture "panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/panel.png"
 crease 45.000000
 numvert 49
 -3.19475 0.650162 -0.150102
@@ -701581,7 +701581,7 @@ name "disk.014"
 loc -0.0217667 -0.00174135 0
 data 8
 Mesh.042
-texture "panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/panel.png"
 crease 45.000000
 numvert 49
 -3.17664 0.660685 -0.112119
@@ -701951,7 +701951,7 @@ OBJECT poly
 name "disk.015"
 data 8
 Mesh.043
-texture "panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/panel.png"
 crease 45.000000
 numvert 49
 -3.19475 0.817862 0.246713
@@ -702510,7 +702510,7 @@ OBJECT poly
 name "externalpylon"
 data 8
 Mesh.010
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 72
@@ -703060,7 +703060,7 @@ OBJECT poly
 name "fueltankext"
 data 8
 Mesh.012
-texture "fueltank.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fueltank.png"
 crease 45.000000
 hidden
 numvert 385
@@ -706119,7 +706119,7 @@ OBJECT poly
 name "fuselage.001"
 data 8
 Mesh.103
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 16
@@ -706217,7 +706217,7 @@ OBJECT poly
 name "internalpylon"
 data 8
 Mesh.009
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 72
@@ -706767,7 +706767,7 @@ OBJECT poly
 name "nose-well-cover"
 data 8
 Mesh.048
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 9
@@ -706834,7 +706834,7 @@ OBJECT poly
 name "pilonftcentral"
 data 8
 Mesh.015
-texture "fueltank.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fueltank.png"
 crease 45.000000
 hidden
 numvert 8
@@ -706894,7 +706894,7 @@ OBJECT poly
 name "dragshootrel"
 data 8
 Mesh.094
-texture "Instruments/drag.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/Instruments/drag.png"
 crease 45.000000
 numvert 20
 -3.16187 0.762471 0.274883
@@ -708308,7 +708308,7 @@ OBJECT poly
 name "rabetafuel"
 data 8
 Mesh.014
-texture "fueltank.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fueltank.png"
 crease 45.000000
 hidden
 numvert 8
@@ -708368,7 +708368,7 @@ OBJECT poly
 name "rect"
 data 8
 Mesh.018
-texture "fueltank.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fueltank.png"
 crease 45.000000
 numvert 8
 0.89148 -0.808063 -0.13569
@@ -708521,7 +708521,7 @@ OBJECT poly
 name "rect.0022"
 data 8
 Mesh.020
-texture "panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/panel.png"
 crease 45.000000
 numvert 12
 -3.04386 0.879742 -0.054624
@@ -708605,7 +708605,7 @@ OBJECT poly
 name "rect.003"
 data 8
 Mesh.022
-texture "panel.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/panel.png"
 crease 45.000000
 numvert 12
 -3.02453 0.912195 -0.097686
@@ -708783,7 +708783,7 @@ OBJECT poly
 name "revoprobe"
 data 8
 Mesh.099
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 numvert 225
 -2.97621 0.606402 -0.502341
@@ -711027,7 +711027,7 @@ OBJECT poly
 name "tailhook"
 data 8
 Mesh.053
-texture "wings.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/wings.png"
 crease 45.000000
 hidden
 numvert 39
@@ -711478,7 +711478,7 @@ OBJECT poly
 name "fuselage"
 data 8
 Mesh.090
-texture "fuselage.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/fuselage.png"
 crease 45.000000
 hidden
 numvert 760
@@ -719720,7 +719720,7 @@ kids 0
 OBJECT poly
 name "gunsightpanel"
 loc -3.0379 0.831566 -0.00429643
-texture "consoles.png"
+texture "C:/Program Files/FlightGear 2020.3/data/Aircraft/F-5E/Models/consoles.png"
 crease 45.000000
 numvert 4
 0 -0.0417794 -0.0497374
