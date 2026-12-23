@@ -95,7 +95,7 @@
 		<type>shader</type>
 		<shader>chrome</shader>
 		<texture>Aircraft/Generic/Effects/glass_shader.png</texture>
-		<object-name>disk.003</object-name>
+
 		<object-name>Windscreen</object-name>
 		<object-name>CanopyGlass</object-name>
 	</animation>
@@ -105,8 +105,15 @@
 		<texture>sky.png</texture>
 		<object-name>WindscreenInternal</object-name>
 		<object-name>CanopyGlassInternal</object-name>
+				<object-name>disk.003</object-name>
 	</animation>     
-
+<effect>
+	<inherits-from>Effects/glass</inherits-from>
+		<object-name>WindscreenInternal</object-name>
+		<object-name>CanopyGlassInternal</object-name>
+				<object-name>Windscreen</object-name>
+		<object-name>CanopyGlass</object-name>
+</effect>
 	<!-- Livery System -->
 
 	<!-- Shaders and Glass shadow -->
@@ -214,7 +221,6 @@
 
 <animation>
 	<type>select</type>
-	<object-name>externalpylon</object-name>
 	<object-name>internalpylon</object-name>
 	<object-name>pylontrava.005</object-name>
 	<object-name>pylontrava.002</object-name>
@@ -224,11 +230,29 @@
 	<object-name>pylontrava</object-name>
 	<object-name>MK-83_Mounts</object-name>
 	<condition>
-		<property>sim/multiplay/generic/int[21]</property>
+			<equals>
+				<property>sim/multiplay/generic/int[21]</property>
+				<value>1</value>
+			</equals>
 	</condition>
 </animation>
 
-
+<animation>
+	<type>select</type>
+	<object-name>externalpylon</object-name>
+	<condition>
+		<or>
+			<equals>
+				<property>sim/multiplay/generic/int[21]</property>
+				<value>1</value>
+			</equals>
+			<equals>
+				<property>sim/multiplay/generic/int[21]</property>
+				<value>2</value>
+			</equals>
+		</or>
+	</condition>
+</animation>
 
 
 
@@ -345,6 +369,24 @@
 	</condition>
 </animation>
 
+
+<animation>
+	<type>select</type>
+	<object-name>lauleft</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/multiplay/generic/string[12]</property>
+				<value>LAU</value>
+			</equals>
+			<equals>
+				<property>sim/multiplay/generic/bool[12]</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+
 <animation>
 	<type>select</type>
 	<object-name>bomb2</object-name>
@@ -361,6 +403,24 @@
 		</and>
 	</condition>
 </animation>
+
+<animation>
+	<type>select</type>
+	<object-name>lauright</object-name>
+	<condition>
+		<and>
+			<equals>
+				<property>sim/multiplay/generic/string[13]</property>
+				<value>LAU</value>
+			</equals>
+			<equals>
+				<property>sim/multiplay/generic/bool[13]</property>
+				<value>false</value>
+			</equals>
+		</and>
+	</condition>
+</animation>
+
 <animation>
 	<type>select</type>
 	<object-name>bomb3</object-name>

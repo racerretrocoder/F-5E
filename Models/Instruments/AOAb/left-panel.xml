@@ -725,43 +725,43 @@
 				<dep>0</dep>
 			</entry>
 			<entry>
-				<ind>1.0</ind>
+				<ind>0.10</ind>
 				<dep>28</dep>
 			</entry>
     			<entry>
-				<ind>2.0</ind>
+				<ind>0.20</ind>
 				<dep>56</dep>
 			</entry>
     			<entry>
-				<ind>3.0</ind>
+				<ind>0.3</ind>
 				<dep>84</dep>
 			</entry>
 			<entry>
-				<ind>4.0</ind>
+				<ind>0.4</ind>
 				<dep>112</dep>
 			</entry>
 			<entry>
-				<ind>5.0</ind>
+				<ind>0.5</ind>
 				<dep>140</dep>
 			</entry>
     			<entry>
-				<ind>6.0</ind>
+				<ind>0.6</ind>
 				<dep>168</dep>
 			</entry>
     			<entry>
-				<ind>7.0</ind>
+				<ind>0.7</ind>
 				<dep>196</dep>
 			</entry>
 			<entry>
-				<ind>8.0</ind>
+				<ind>0.8</ind>
 				<dep>224</dep>
 			</entry>
     			<entry>
-				<ind>9.0</ind>
+				<ind>0.9</ind>
 				<dep>252</dep>
 			</entry>
     			<entry>
-				<ind>10.0</ind>
+				<ind>1.0</ind>
 				<dep>280</dep>
 			</entry>
 
@@ -773,17 +773,17 @@
             <binding>
                 <command>property-cycle</command>
                 <property>controls/defog</property>
-                <value>0</value>
-                <value>1</value>
-                <value>2</value>
-                <value>3</value>
-                <value>4</value>
-                <value>5</value>
-                <value>6</value>
-                <value>7</value>
-                <value>8</value>
-                <value>9</value>
-                <value>10</value>
+                <value>0.0</value>
+                <value>0.1</value>
+                <value>0.2</value>
+                <value>0.3</value>
+                <value>0.4</value>
+                <value>0.5</value>
+                <value>0.6</value>
+                <value>0.7</value>
+                <value>0.8</value>
+                <value>0.9</value>
+                <value>1.0</value>
 
                 <wrap>false</wrap>
             </binding>

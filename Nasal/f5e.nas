@@ -27,6 +27,196 @@ var throts = func() {
 }
 
 
+#
+# Temp init 
+#
+
+setprop("/environment/aircraft-effects/temperature-inside-degC", getprop("environment/temperature-degc"));
+setprop("/environment/aircraft-effects/dewpoint-inside-degC", getprop("environment/dewpoint-degc"));
+if (getprop("/environment/temperature-degc") < 0) {
+ setprop("/environment/aircraft-effects/frost-exterior",1);
+}
+setprop("/controls/ecs/airconditioning-temperature",0);
+setprop("/controls/ecs/mode",0);
+setprop("/controls/ecs/airconditioning-temperature-manual",0);
+setprop("/controls/ecs/windshield-hot-air-knob",0);
+setprop("/environment/aircraft-effects/frost-outside",0);
+setprop("/environment/aircraft-effects/frost-inside",0);
+setprop("/environment/aircraft-effects/fog-inside", 0);
+setprop("/environment/aircraft-effects/fog-outside", 0);
+setprop("/environment/aircraft-effects/temperature-glass-degC", 0);
+setprop("/environment/aircraft-effects/dewpoint-inside-degC", 0);
+setprop("/environment/aircraft-effects/temperature-inside-degC", 0);
+setprop("/environment/aircraft-effects/temperature-outside-ram-degC", 0);
+setprop("/environment/aircraft-effects/frost-level", 0);
+setprop("/environment/aircraft-effects/fog-level", 0);
+setprop("/environment/aircraft-effects/glass-temp-index",0.80);
+
+# Custom Temperature | Pretty much all of it is based on from the F-16 code (f16.nas)
+# It was modified to be integrated with Raptor
+
+var tempmainloop = func() {
+  # if (getprop("position/altitude-ft") > 10000 and getprop("controls/switches/airsource") != 3) {
+  #   setprop("f22/frost",1);
+  # } else {
+  #   setprop("f22/frost",0);
+  # }
+  # setprop("environment/aircraft-effects/frost-level",getprop("fdm/jsbsim/fcs/frost"));
+
+  var mode = getprop("controls/tempcontrol"); 
+  var defog = getprop("controls/defog");
+  if (mode == 1) {
+    setprop("controls/ecs/mode",1);
+  } else {
+    setprop("controls/ecs/mode",0);
+  }
+
+  setprop("controls/ecs/windshield-hot-air-knob",defog);
+
+
+  var extdegc = getprop("environment/temperature-degc");
+  var extdewc = getprop("environment/dewpoint-degc");
+  var frost = getprop("environment/aircraft-effects/frost-level");
+  var inttmp = getprop("environment/aircraft-effects/temperature-inside-degC");
+  var intdewc = getprop("environment/aircraft-effects/dewpoint-inside-degC");
+  var actmp = getprop("controls/ecs/airconditioning-temperature");
+  var ecsmode = getprop("controls/ecs/mode");
+  var acdew = 5.0; # Dry
+  var acrun = 0;
+  var elec = getprop("controls/electric/battery");
+
+  if (elec == 1) {
+    acrun = 1;
+  }
+
+  var hotairdegmin = 5.3; # Cockpit instrumentation heat
+  var pilotdegmin = 0.2; #
+  var glassdegminperdegdiff = 0.18;
+  var acdegminperdegdiff = 0.65;
+  var knob = getprop("controls/ecs/windshield-hot-air-knob");
+  var hotaironwindshield = 0;
+
+  if (elec == 1) {
+    hotaironwindshield = knob;
+  }
+
+  if (ecsmode == 1) {
+    # automatic ac control 
+    # From F-16
+    if (frost > 0.8) {
+        actmp += 0.70;
+    } elsif (frost > 0.4) {
+        actmp += 0.30;
+    } elsif (frost > 0.2) {
+        actmp += 0.15;
+    } elsif (frost > 0.0) {
+        actmp += 0.05;
+    } elsif (inttmp > 21) {
+        actmp -= actmp*0.1;
+    } elsif (inttmp < 10) {
+        actmp += 0.25;
+    }
+    if (actmp > 80){
+      actmp = 80;
+    } 
+    if (actmp < -4){
+      actmp = -4;
+    } 
+    setprop("controls/ecs/airconditioning-temperature", actmp);
+  } else {
+    setprop("controls/ecs/airconditioning-temperature", getprop("fdm/jsbsim/fcs/cabin-temp-c"));
+  }
+  # calculators
+  
+  # From F-16: Ram rise
+  var ramrise = (getprop("fdm/jsbsim/velocities/vtrue-kts")*getprop("fdm/jsbsim/velocities/vtrue-kts"))/(87*87);#this is called the ram rise formula
+  extdegc += ramrise;
+  if (getprop("canopy/position-norm") > 0) {
+    inttmp = getprop("environment/temperature-degc");
+  } else {
+    inttmp += hotaironwindshield * (hotairdegmin/(60/0.5));
+
+    if (inttmp < 37) {
+      inttmp += pilotdegmin/(60/0.5); # Pilot heat
+    }
+
+    # outside ram
+    var coolfactor = ((extdegc+getprop("environment/temperature-degc"))*0.5-inttmp)*glassdegminperdegdiff/(60/0.5);# 1 degrees difference will cool/warm with 0.5 DegCelsius/min
+    inttmp += coolfactor;
+    if (acrun == 1) {
+      inttmp += (actmp-inttmp)*acdegminperdegdiff/(60/0.5);# (tempAC-tempInside) = degs/mins it should change
+    }
+  }
+  var tempIndex = getprop("environment/aircraft-effects/glass-temp-index");
+  var tempGlass = tempIndex * (inttmp - extdegc) + extdegc;
+
+  # dew int
+  if (getprop("canopy/position-norm") > 0) {
+    # canopy is open, inside dewpoint aligns to outside dewpoint instead
+    intdewc = extdewc;
+  } else {
+    var tempInsideDewTarget = 0;
+    if (acrun == 1) {
+      if ((extdegc-actmp) == 0) {
+        var slope = 1; # divide by zero prevention
+      } else {
+        var slope = (extdewc - acdew)/(extdegc-actmp);
+      }
+    tempInsideDewTarget = slope*(inttmp-actmp)+acdew;
+
+    } else {
+      tempInsideDewTarget = extdewc;
+    }
+    if (tempInsideDewTarget > intdewc) {
+      intdewc = math.clamp(intdewc + 0.15, -1000, tempInsideDewTarget);
+    } else {
+      intdewc = math.clamp(intdewc - 0.15, tempInsideDewTarget, 1000);
+    }
+  }
+
+  var fogext = math.clamp((extdewc-tempGlass)*0.05, 0, 1);
+  var fogint = math.clamp((intdewc-tempGlass)*0.05, 0, 1);
+  var frostext = getprop("environment/aircraft-effects/frost-outside");
+  var frostint = getprop("environment/aircraft-effects/frost-inside");
+  var rain = getprop("environment/rain-norm");
+  if (rain == nil) {
+      rain = 0;
+  }
+  var frostSpeedInside = math.clamp(-tempGlass, -60, 60)/600 + (tempGlass<0?fogint/50:0);
+  var frostSpeedOutside = math.clamp(-tempGlass, -60, 60)/600 + (tempGlass<0?(fogext/50 + rain/50):0);
+  var maxFrost = math.clamp(1 + ((tempGlass + 5) / (0 + 5)) * (0 - 1), 0, 1);# -5 is full frost, 0 is no frost
+  var maxFrostInside = math.clamp(maxFrost - math.clamp(inttmp/30,0,1), 0, 1);# frost having harder time to form while being constantly thawed.
+  frostext = math.clamp(frostext + frostSpeedOutside, 0, maxFrost);
+  frostint = math.clamp(frostint + frostSpeedInside, 0, maxFrostInside);
+  var frostNorm = frostext>frostint?frostext:frostint;
+
+  fogext = math.clamp(fogext-frostext / 4, 0, 1);
+  fogint = math.clamp(fogint-frostint / 4, 0, 1);
+  fogNorm = fogext>fogint?fogext:fogint;
+
+  # finally: apply 
+  setprop("/environment/aircraft-effects/fog-inside", fogint);
+  setprop("/environment/aircraft-effects/fog-outside", fogext);
+  setprop("/environment/aircraft-effects/frost-inside", frostint);
+  setprop("/environment/aircraft-effects/frost-outside", frostext);
+  setprop("/environment/aircraft-effects/temperature-glass-degC", tempGlass);
+  setprop("/environment/aircraft-effects/dewpoint-inside-degC", intdewc);
+  setprop("/environment/aircraft-effects/temperature-inside-degC", inttmp);
+  setprop("/environment/aircraft-effects/temperature-outside-ram-degC", extdegc);
+  # effects
+  setprop("/environment/aircraft-effects/frost-level", frostNorm);
+  setprop("/environment/aircraft-effects/fog-level", fogNorm);
+} 
+# some todo for this:
+# Make the fog and frost more gradually applied, Especially when toggling the canopy
+
+
+
+temperatureloop = maketimer(0.1,tempmainloop);
+temperatureloop.start();
+
+
+
 var starteng = func(eng) {
   var gpu = getprop("sim/multiplay/generic/int[11]");
   if (gpu != 1) {
@@ -226,7 +416,40 @@ setprop("controls/armament/station[5]/release", "false");
 
 }
 
+var airtogndlight = func {
+setprop("sim/weight[0]/selected", "Aim-9M");
+setprop("sim/weight[1]/selected", "Aim-9M");
+setprop("sim/weight[2]/selected", "LAU");
+setprop("sim/weight[3]/selected", "LAU");
+setprop("sim/weight[4]/selected", "MK-82");
+setprop("sim/weight[5]/selected", "MK-82");
+setprop("controls/pylonstype",1);
 
+setprop("controls/armament/station[0]/release", "false");
+setprop("controls/armament/station[1]/release", "false");
+setprop("controls/armament/station[2]/release", "false");
+setprop("controls/armament/station[3]/release", "false");
+setprop("controls/armament/station[4]/release", "false");
+setprop("controls/armament/station[5]/release", "false");
+
+}
+var rockets = func {
+setprop("sim/weight[0]/selected", "Aim-9M");
+setprop("sim/weight[1]/selected", "Aim-9M");
+setprop("sim/weight[2]/selected", "LAU");
+setprop("sim/weight[3]/selected", "LAU");
+setprop("sim/weight[4]/selected", "");
+setprop("sim/weight[5]/selected", "");
+setprop("controls/pylonstype",2);
+
+setprop("controls/armament/station[0]/release", "false");
+setprop("controls/armament/station[1]/release", "false");
+setprop("controls/armament/station[2]/release", "false");
+setprop("controls/armament/station[3]/release", "false");
+setprop("controls/armament/station[4]/release", "true");
+setprop("controls/armament/station[5]/release", "true");
+
+}
 
 var sightcontrolloop = func {
     if (getprop("controls/armament/gunsight/sightmode") == 0) { # OFF
@@ -288,10 +511,15 @@ if (rdrcs  != nil) {
   var distanceft = distance * NM2FT;
   #print(distance);
   #print(distanceft);
-  if (distanceft > 8000) {
+  if (distanceft > 5000) {
     print("target is over over 8000, not in range");
   } else {
-    setprop("controls/armament/gunsight/range", distanceft);
+    if (distanceft < 100) {
+      setprop("controls/armament/gunsight/range", 100);
+    } else {
+      setprop("controls/armament/gunsight/range", distanceft);
+    }
+    
   }
 } else {
     print(nil);

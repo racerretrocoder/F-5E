@@ -436,12 +436,12 @@ David Culp,  davidculp2@comcast.net
 						</script>
             </binding>
           </item>
-    <item>
-	  		<label>Air To Air Semi Active Loadout</label>
+            <item>
+	  		<label>Clean Loadout</label>
 	  		<binding>
 	  			<command>nasal</command>
 	  			<script>
-	  			f5e.radarair();
+	  			f5e.cleanload();
 	  			</script>
 	  		</binding>
 	  	</item>
@@ -454,23 +454,33 @@ David Culp,  davidculp2@comcast.net
 	  			</script>
 	  		</binding>
 	  	</item>
-    <item>
-	  		<label>Clean Loadout</label>
-	  		<binding>
-	  			<command>nasal</command>
-	  			<script>
-	  			f5e.cleanload();
-	  			</script>
-	  		</binding>
-	  	</item>
+
 
 
           <item>
-	  		<label>Air To Ground Loadout</label>
+	  		<label>Air To Ground Heavy Loadout</label>
 	  		<binding>
 	  			<command>nasal</command>
 	  			<script>
 	  			f5e.airtognd();
+	  			</script>
+	  		</binding>
+	  	</item>
+          <item>
+	  		<label>Air To Ground Light Loadout</label>
+	  		<binding>
+	  			<command>nasal</command>
+	  			<script>
+	  			f5e.airtogndlight();
+	  			</script>
+	  		</binding>
+	  	</item>
+          <item>
+	  		<label>Rockets Loadout</label>
+	  		<binding>
+	  			<command>nasal</command>
+	  			<script>
+	  			f5e.rockets();
 	  			</script>
 	  		</binding>
 	  	</item>
@@ -1615,6 +1625,7 @@ David Culp,  davidculp2@comcast.net
 
     <f5e>
       <file>Aircraft/F-5E/Nasal/f5e.nas</file>
+      <file>Aircraft/F-5E/Nasal/rain.nas</file>
     </f5e>
     <!--
 		<limits>

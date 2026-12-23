@@ -271,6 +271,16 @@
 
 
 <flight_control name="FCS: F5E-FCS">
+
+  <function name="fcs/cabin-temp-c">
+      <table>
+        <independentVar>/controls/temp-knob</independentVar>
+        <tableData>
+          0     10
+          10     42
+        </tableData>
+      </table>
+  </function>
 </flight_control>
 
 <aerodynamics>

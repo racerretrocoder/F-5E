@@ -361582,6 +361582,7 @@ name "retmode"
 loc -3.03969 0.830081 0.0100749
 data 4
 Mesh
+texture "knob.png"
 crease 58.000000
 numvert 76
 0.0136249 0.0143641 0.012244
@@ -362152,6 +362153,7 @@ kids 0
 OBJECT group
 name "bomb2"
 loc 0.713684 -0.583449 -3.24671
+hidden
 kids 5
 OBJECT poly
 name "MK-83_Detonator"
@@ -362159,6 +362161,7 @@ data 9
 Detonator
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 148
 -1.46407 0.05 0
 -1.5 0.07 0
@@ -364476,6 +364479,7 @@ data 6
 Mounts
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 176
 -0.532232 0.219345 0.017071
 -0.522232 0.220934 0.0150001
@@ -366773,6 +366777,7 @@ data 5
 Shell
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 444
 1.5 -0.011092 0.0413949
 1.5 0.011092 0.0413949
@@ -371822,6 +371827,7 @@ data 8
 TailFins
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 37
 1.44234 0 0.00707102
 1.24234 0.266464 0.273536
@@ -372288,6 +372294,7 @@ data 6
 Wiring
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 1416
 -0.825071 0.198945 0.000499964
 -0.751954 0.203439 0.000706911
@@ -416919,6 +416926,7 @@ kids 0
 OBJECT group
 name "bomb1"
 loc 0.764045 -0.583449 3.26656
+hidden
 kids 5
 OBJECT poly
 name "MK-83_Detonator"
@@ -416926,6 +416934,7 @@ data 9
 Detonator
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 148
 -1.46407 -0.07 0
 -1.5 -0.07 0
@@ -419243,6 +419252,7 @@ data 6
 Mounts
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 176
 0.025198 0.217953 -0.00983
 0.025198 0.219159 -0.00933003
@@ -421540,6 +421550,7 @@ data 5
 Shell
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 444
 -1.37933 0 -0.0999999
 -1.37933 -0.025882 -0.0965929
@@ -426589,6 +426600,7 @@ data 8
 TailFins
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 37
 1.24234 -0.273536 -0.266464
 1.24234 0.273536 -0.266464
@@ -427055,6 +427067,7 @@ data 6
 Wiring
 texture "MK-83.png"
 crease 179.000000
+hidden
 numvert 1416
 -0.178375 0.258638 0.0148251
 -0.178634 0.258662 0.0148489
@@ -515488,7 +515501,6 @@ kids 0
 OBJECT group
 name "9m6"
 loc 0.384911 -0.444476 -2.54822
-hidden
 kids 6
 OBJECT poly
 name "AIM9_Back"
@@ -515496,7 +515508,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 4
 BACK
 crease 179.000000
-hidden
 numvert 79
 1.395 1.43051e-005 -0.0500093
 1.395 -0.0129271 -0.0483065
@@ -516077,7 +516088,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 6
 Sphere
 crease 179.000000
-hidden
 numvert 121
 -1.41535 0.0193191 -0.033452
 -1.425 0.0173211 -0.0299911
@@ -517504,7 +517514,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 8
 backwing
 crease 179.000000
-hidden
 numvert 165
 1.37591 -0.0416718 -0.0452304
 1.37591 -0.045207 0.0416765
@@ -519635,7 +519644,6 @@ loc -0.193956 0.0903335 -3.8147e-006
 data 4
 blah
 crease 179.000000
-hidden
 numvert 883
 -0.583675 0.0377588 -0.00996065
 -0.583675 0.0403466 -0.00962114
@@ -529768,7 +529776,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 9
 frontwing
 crease 179.000000
-hidden
 numvert 41
 -0.938902 -0.0485239 -0.0449715
 -1.01405 -0.147757 -0.144203
@@ -530287,7 +530294,6 @@ loc 0.0506502 -0.0180669 8.10623e-006
 data 4
 tube
 crease 179.000000
-hidden
 numvert 556
 -1.43018 0.0273213 -0.0273209
 -1.43018 0.0334611 -0.0193186
@@ -536241,7 +536247,6 @@ kids 0
 OBJECT group
 name "9m5"
 loc 0.322504 -0.444476 2.5536
-hidden
 kids 6
 OBJECT poly
 name "AIM9_Back"
@@ -536249,7 +536254,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 4
 BACK
 crease 179.000000
-hidden
 numvert 79
 1.445 0.0171351 -0.0639052
 1.395 0.0250139 -0.0433111
@@ -536830,7 +536834,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 6
 Sphere
 crease 179.000000
-hidden
 numvert 121
 -1.43964 0.0173211 -0.00999117
 -1.44364 0.00732136 -0.0073123
@@ -538257,7 +538260,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 8
 backwing
 crease 179.000000
-hidden
 numvert 165
 1.41591 0.0417004 0.0452127
 1.41591 0.220421 0.216863
@@ -540388,7 +540390,6 @@ loc -0.193956 0.0903335 -3.8147e-006
 data 4
 blah
 crease 179.000000
-hidden
 numvert 883
 -0.613675 0.0377307 -0.0049839
 -0.688193 0.0333638 -0.0049839
@@ -550521,7 +550522,6 @@ loc 0.0358263 -0.0180669 -4.76837e-007
 data 9
 frontwing
 crease 179.000000
-hidden
 numvert 41
 -1.01405 -0.14419 0.147796
 -0.938901 2.71797e-005 0.00354767
@@ -551040,7 +551040,6 @@ loc 0.0506502 -0.0180669 8.10623e-006
 data 4
 tube
 crease 179.000000
-hidden
 numvert 556
 -1.06079 0.0289912 -0.0580978
 -1.06079 0.037961 -0.0670776
@@ -598833,14 +598832,12 @@ refs 3
 kids 0
 OBJECT group
 name "Panel"
-hidden
 kids 2
 OBJECT poly
 name "Panel_0"
 data 8
 Mesh.097
 crease 45.000000
-hidden
 numvert 16
 -3.18358 0.743328 -0.120808
 -3.18358 0.85206 0.137642
@@ -598894,7 +598891,6 @@ data 8
 Mesh.001
 texture "panel.png"
 crease 45.000000
-hidden
 numvert 94
 -3.18358 0.743328 -0.243875
 -3.18358 0.743328 -0.120808
@@ -599544,22 +599540,18 @@ refs 4
 kids 0
 OBJECT group
 name "Pilot"
-hidden
 kids 21
 OBJECT group
 name "LL-arm"
-hidden
 kids 4
 OBJECT group
 name "LL-glove"
-hidden
 kids 2
 OBJECT poly
 name "hand.001"
 data 8
 Mesh.181
 crease 80.000000
-hidden
 numvert 171
 -2.77461 0.440544 0.105429
 -2.88432 0.386584 0.071552
@@ -601563,7 +601555,6 @@ name "thumb.001"
 data 8
 Mesh.180
 crease 80.000000
-hidden
 numvert 56
 -2.77461 0.440543 0.105429
 -2.78516 0.414517 0.082227
@@ -602234,7 +602225,6 @@ name "LL-arm1"
 data 8
 Mesh.178
 crease 45.000000
-hidden
 numvert 92
 -2.44377 0.356102 0.206636
 -2.42341 0.357724 0.207183
@@ -603015,7 +603005,6 @@ name "LL-arm2"
 data 8
 Mesh.179
 crease 45.000000
-hidden
 numvert 81
 -2.74276 0.382842 0.152444
 -2.74499 0.389442 0.167682
@@ -603655,7 +603644,6 @@ name "LL-wrist"
 data 8
 Mesh.182
 crease 45.000000
-hidden
 numvert 32
 -2.76886 0.408374 0.11803
 -2.69678 0.403505 0.129833
@@ -603885,14 +603873,12 @@ refs 3
 kids 0
 OBJECT group
 name "LL-leg"
-hidden
 kids 3
 OBJECT poly
 name "LL-Boot"
 data 8
 Mesh.171
 crease 80.000000
-hidden
 numvert 64
 -3.3665 -0.081897 0.140688
 -3.39029 -0.055603 0.123076
@@ -604613,7 +604599,6 @@ name "LL-leg1"
 data 8
 Mesh.173
 crease 45.000000
-hidden
 numvert 71
 -2.96448 0.330849 0.147108
 -2.95492 0.314619 0.13368
@@ -605173,7 +605158,6 @@ name "LL-thigh"
 data 8
 Mesh.172
 crease 45.000000
-hidden
 numvert 81
 -3.07415 0.246092 0.149124
 -3.0727 0.25457 0.175798
@@ -605810,26 +605794,21 @@ refs 3
 kids 0
 OBJECT group
 name "LR-armA"
-hidden
 kids 2
 OBJECT group
 name "LR-armB"
-hidden
 kids 2
 OBJECT group
 name "LR-hand"
-hidden
 kids 2
 OBJECT group
 name "LR-glove"
-hidden
 kids 2
 OBJECT poly
 name "hand"
 data 8
 Mesh.165
 crease 80.000000
-hidden
 numvert 171
 -2.88263 0.465283 -0.057009
 -2.94236 0.435642 0.036799
@@ -607833,7 +607812,6 @@ name "thumb"
 data 8
 Mesh.164
 crease 80.000000
-hidden
 numvert 56
 -2.88263 0.465284 -0.057013
 -2.88048 0.469382 -0.020728
@@ -608504,7 +608482,6 @@ name "LR-wrist"
 data 8
 Mesh.163
 crease 45.000000
-hidden
 numvert 32
 -2.86339 0.431078 -0.043268
 -2.80096 0.434629 -0.062119
@@ -608737,7 +608714,6 @@ name "LR-arm2"
 data 8
 Mesh.166
 crease 45.000000
-hidden
 numvert 81
 -2.5256 0.423339 -0.211332
 -2.53055 0.407267 -0.218659
@@ -609377,7 +609353,6 @@ name "LR-arm1"
 data 8
 Mesh.167
 crease 45.000000
-hidden
 numvert 92
 -2.38026 0.785827 -0.200658
 -2.36306 0.77524 -0.212245
@@ -610155,14 +610130,12 @@ refs 4
 kids 0
 OBJECT group
 name "LR-leg"
-hidden
 kids 3
 OBJECT poly
 name "LR-Boot"
 data 8
 Mesh.168
 crease 80.000000
-hidden
 numvert 64
 -3.36531 -0.079631 -0.148798
 -3.38946 -0.052933 -0.132327
@@ -610883,7 +610856,6 @@ name "LR-leg1"
 data 8
 Mesh.169
 crease 45.000000
-hidden
 numvert 71
 -3.28998 -0.019813 -0.172007
 -3.29661 -0.011569 -0.143575
@@ -611443,7 +611415,6 @@ name "LR-tigh"
 data 8
 Mesh.170
 crease 45.000000
-hidden
 numvert 81
 -2.40678 0.286888 -0.0854
 -2.40695 0.258998 -0.108365
@@ -612083,7 +612054,6 @@ name "L-chest"
 data 8
 Mesh.162
 crease 80.000000
-hidden
 numvert 190
 -2.38565 0.839166 -0.000886
 -2.36237 0.831772 -0.032156
@@ -613518,7 +613488,6 @@ name "L-collar"
 data 8
 Mesh.176
 crease 45.000000
-hidden
 numvert 53
 -2.38548 0.839185 0.053373
 -2.38495 0.854443 0.053373
@@ -614084,7 +614053,6 @@ name "L-face-mask"
 data 8
 Mesh.151
 crease 80.000000
-hidden
 numvert 40
 -2.55564 0.980771 -0.006402
 -2.57199 0.967875 -0.006402
@@ -614329,7 +614297,6 @@ name "L-harness"
 data 8
 Mesh.159
 crease 66.000000
-hidden
 numvert 266
 -2.37462 0.225372 -0.216448
 -2.41319 0.276292 -0.223467
@@ -616032,7 +615999,6 @@ name "L-head"
 data 8
 Mesh.174
 crease 80.000000
-hidden
 numvert 141
 -2.47036 0.896764 -0.058143
 -2.50444 0.889706 -0.044533
@@ -617022,7 +616988,6 @@ name "L-life-jacket"
 data 8
 Mesh.177
 crease 66.000000
-hidden
 numvert 102
 -2.30767 0.837863 -0.000763
 -2.31746 0.83493 -0.068023
@@ -617775,7 +617740,6 @@ name "L-mask-tube"
 data 8
 Mesh.161
 crease 80.000000
-hidden
 numvert 43
 -2.58315 0.917131 0.020374
 -2.58521 0.926801 0.007079
@@ -618082,7 +618046,6 @@ data 8
 Mesh.160
 texture "white-black-gradient-stripes.png"
 crease 80.000000
-hidden
 numvert 135
 -2.46986 0.205638 0.227759
 -2.48168 0.201184 0.231257
@@ -619174,7 +619137,6 @@ name "L-visor"
 data 8
 Mesh.175
 crease 75.000000
-hidden
 numvert 49
 -2.55108 1.02478 -0.103294
 -2.54209 0.930098 -0.084309
@@ -619676,7 +619638,6 @@ name "cylinder.003"
 data 8
 Mesh.153
 crease 45.000000
-hidden
 numvert 60
 -2.52564 0.765525 -0.171094
 -2.50292 0.774229 -0.170738
@@ -620116,7 +620077,6 @@ name "cylinder.004"
 data 8
 Mesh.154
 crease 45.000000
-hidden
 numvert 60
 -2.5249 0.767464 0.161464
 -2.50225 0.776143 0.159541
@@ -620556,7 +620516,6 @@ name "disk.021"
 data 8
 Mesh.157
 crease 45.000000
-hidden
 numvert 49
 -2.60292 0.671618 0.069932
 -2.61825 0.543336 0.047822
@@ -620939,7 +620898,6 @@ data 8
 Mesh.152
 texture "pilot.png"
 crease 58.000000
-hidden
 numvert 141
 -2.48079 0.915792 0.121849
 -2.46771 0.901542 0.107581
@@ -622437,7 +622395,6 @@ name "light"
 data 8
 Mesh.156
 crease 58.000000
-hidden
 numvert 88
 -2.58083 0.522403 -0.149666
 -2.5863 0.525405 -0.135633
@@ -623038,7 +622995,6 @@ name "object.007"
 data 8
 Mesh.155
 crease 45.000000
-hidden
 numvert 52
 -2.5374 0.660947 0.155096
 -2.5403 0.660176 0.165869
@@ -623351,7 +623307,6 @@ name "object.008"
 data 8
 Mesh.158
 crease 45.000000
-hidden
 numvert 52
 -2.57865 0.661049 -0.130432
 -2.5774 0.669341 -0.12452
@@ -623665,7 +623620,6 @@ data 8
 Mesh.150
 texture "pilot.png"
 crease 80.000000
-hidden
 numvert 52
 -2.42 0.619149 0.257701
 -2.40977 0.617207 0.257988
@@ -624030,7 +623984,6 @@ refs 3
 kids 0
 OBJECT group
 name "seat"
-hidden
 kids 28
 OBJECT poly
 name "CPT-Seat"
@@ -624038,7 +623991,6 @@ data 8
 Mesh.137
 texture "aces2.png"
 crease 45.000000
-hidden
 numvert 100
 -2.84014 0.146972 0.070963
 -2.79478 0.094132 0.056517
@@ -624798,7 +624750,6 @@ data 8
 Mesh.126
 texture "white-black-gradient-stripes.png"
 crease 80.000000
-hidden
 numvert 176
 -2.30521 0.263778 0.218139
 -2.3033 0.261758 0.219059
@@ -626160,7 +626111,6 @@ data 8
 Mesh.138
 texture "aces2.png"
 crease 45.000000
-hidden
 numvert 80
 -2.29947 0.923674 0.113669
 -2.25766 1.11188 0.113209
@@ -627042,7 +626992,6 @@ data 8
 Mesh.140
 texture "grey-blue-flood.rgb"
 crease 45.000000
-hidden
 numvert 192
 -2.2059 1.1195 0.105201
 -2.20264 1.14004 0.104071
@@ -628364,7 +628313,6 @@ data 8
 Mesh.148
 texture "grey-blue-flood.rgb"
 crease 45.000000
-hidden
 numvert 31
 -2.08972 1.14977 -0.044137
 -2.14294 1.16753 -0.010439
@@ -628558,7 +628506,6 @@ name "cylinder.001"
 data 8
 Mesh.131
 crease 45.000000
-hidden
 numvert 48
 -2.28982 0.304847 0.243151
 -2.29158 0.310523 0.238364
@@ -628987,7 +628934,6 @@ name "cylinder.002"
 data 8
 Mesh.145
 crease 45.000000
-hidden
 numvert 24
 -2.28533 0.333614 0.232419
 -2.28809 0.333974 0.230459
@@ -629105,7 +629051,6 @@ data 8
 Mesh.124
 texture "eject-handle.png"
 crease 31.000000
-hidden
 numvert 164
 -2.5682 0.236221 -0.244284
 -2.57337 0.241035 -0.244284
@@ -630646,7 +630591,6 @@ data 8
 Mesh.132
 texture "grey-blue-flood.rgb"
 crease 45.000000
-hidden
 numvert 100
 -2.2557 0.451793 0.248151
 -2.26028 0.416983 0.248151
@@ -631424,7 +631368,6 @@ data 8
 Mesh.139
 texture "grey-blue-flood.rgb"
 crease 70.000000
-hidden
 numvert 796
 -2.31162 0.625232 -0.047207
 -2.30418 0.619859 -0.048798
@@ -638347,7 +638290,6 @@ name "disk.020"
 data 8
 Mesh.144
 crease 45.000000
-hidden
 numvert 49
 -2.28572 0.315099 0.226279
 -2.27777 0.314053 0.234156
@@ -638820,7 +638762,6 @@ data 8
 Mesh.134
 texture "eject-handle.png"
 crease 45.000000
-hidden
 numvert 69
 -2.67522 0.231267 0.226115
 -2.6749 0.227306 0.226115
@@ -639373,7 +639314,6 @@ data 8
 Mesh.135
 texture "eject-handle.png"
 crease 80.000000
-hidden
 numvert 464
 -2.91577 0.200343 -0.246403
 -2.77939 0.211996 -0.241959
@@ -642994,7 +642934,6 @@ name "line"
 data 8
 Mesh.123
 crease 45.000000
-hidden
 numvert 121
 -2.20682 0.614489 0.216234
 -2.20604 0.618333 0.216234
@@ -643955,7 +643894,6 @@ data 8
 Mesh.127
 texture "grey-blue-flood.rgb"
 crease 45.000000
-hidden
 numvert 280
 -2.3472 0.301369 0.204504
 -2.34326 0.301575 0.20365
@@ -646088,7 +646026,6 @@ name "object.001"
 data 8
 Mesh.141
 crease 45.000000
-hidden
 numvert 102
 -2.15072 1.05642 0.111766
 -2.15076 1.05647 0.114699
@@ -646760,7 +646697,6 @@ data 8
 Mesh.142
 texture "aces2.png"
 crease 45.000000
-hidden
 numvert 148
 -2.18816 1.12743 0.114729
 -2.20168 1.0977 0.200987
@@ -648081,7 +648017,6 @@ name "object.003"
 data 8
 Mesh.143
 crease 53.000000
-hidden
 numvert 382
 -2.2424 0.612899 0.248119
 -2.28774 0.373921 0.246317
@@ -651182,7 +651117,6 @@ name "object.004"
 data 8
 Mesh.146
 crease 59.000000
-hidden
 numvert 168
 -2.4516 0.221966 0.240012
 -2.45115 0.222786 0.237766
@@ -652480,7 +652414,6 @@ data 8
 Mesh.147
 texture "aces2.png"
 crease 45.000000
-hidden
 numvert 252
 -2.19094 0.550888 -0.032979
 -2.14555 0.54124 -0.032979
@@ -654763,7 +654696,6 @@ data 8
 Mesh.149
 texture "aces2.png"
 crease 45.000000
-hidden
 numvert 304
 -2.24255 0.921433 0.191772
 -2.18043 0.907089 0.191772
@@ -657283,7 +657215,6 @@ data 8
 Mesh.122
 texture "aces2.png"
 crease 70.000000
-hidden
 numvert 695
 -2.29215 0.811389 0.05598
 -2.29215 0.811389 -0.055981
@@ -662608,7 +662539,6 @@ data 8
 Mesh.125
 texture "aces2.png"
 crease 45.000000
-hidden
 numvert 426
 -2.50354 0.233043 -0.232763
 -2.50193 0.23317 -0.234354
@@ -666674,7 +666604,6 @@ name "poly.003"
 data 8
 Mesh.129
 crease 45.000000
-hidden
 numvert 12
 -2.29126 0.27357 0.218956
 -2.28445 0.27246 0.232414
@@ -666761,7 +666690,6 @@ name "rect.005"
 data 8
 Mesh.130
 crease 45.000000
-hidden
 numvert 4
 -2.91993 0.196033 0.228653
 -2.75393 0.209098 0.225715
@@ -666781,7 +666709,6 @@ name "safety-flex-cover"
 data 8
 Mesh.133
 crease 73.000000
-hidden
 numvert 64
 -2.89263 0.264967 -0.228542
 -2.90581 0.243436 -0.227828
@@ -667415,7 +667342,6 @@ data 8
 Mesh.136
 texture "grey-blue-flood.rgb"
 crease 80.000000
-hidden
 numvert 207
 -2.46938 0.191539 -0.165431
 -2.41834 0.181463 -0.2096
@@ -669803,7 +669729,6 @@ name "sphere"
 data 8
 Mesh.128
 crease 45.000000
-hidden
 numvert 142
 -2.61566 0.203937 0.237305
 -2.60884 0.199068 0.237305
@@ -671928,7 +671853,6 @@ data 8
 Mesh.118
 texture "cockpit.png"
 crease 45.000000
-hidden
 numvert 61
 -3.54493 0.458787 -0.267733
 -3.54493 0.457867 -0.431794
@@ -672294,7 +672218,6 @@ name "Dash"
 data 8
 Mesh.117
 crease 45.000000
-hidden
 numvert 445
 -3.17869 0.877135 -0.215566
 -3.17869 0.863065 -0.254487
@@ -675213,7 +675136,6 @@ name "Guns"
 data 8
 Mesh.065
 crease 45.000000
-hidden
 numvert 32
 -5.35352 0.302734 -0.185547
 -5.35352 0.277344 -0.175781
@@ -675684,7 +675606,6 @@ data 8
 Mesh.105
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 24
 1.59961 -0.269531 0.425781
 1.59961 -0.269531 0.21875
@@ -675898,7 +675819,6 @@ data 8
 Mesh.087
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 12
 5.02345 -0.085937 0.654297
 4.19337 -0.136719 0.732422
@@ -675992,7 +675912,6 @@ data 8
 Mesh.089
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 44
 -0.717815 0.134983 -0.500094
 -0.717815 0.214543 -0.553255
@@ -676380,7 +676299,6 @@ data 8
 Mesh.092
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 9
 -0.779297 -0.269531 0.791016
 -0.714844 -0.269531 0.816406
@@ -680515,7 +680433,6 @@ data 8
 Mesh.112
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 5
 0.39258 -0.269531 0.902344
 0.39258 -0.269531 0.212891
@@ -680548,7 +680465,6 @@ data 4
 Mesh
 texture "nozzleinterior.png"
 crease 45.000000
-hidden
 numvert 32
 6.07796 0.004343 0.346119
 6.07796 0.049431 0.410171
@@ -680782,7 +680698,6 @@ data 8
 Mesh.074
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 139
 1.20312 -0.087891 0.988281
 1.20312 -0.035156 0.984375
@@ -682733,7 +682648,6 @@ name "LandingLights"
 data 8
 Mesh.003
 crease 45.000000
-hidden
 numvert 16
 -0.650418 -0.269643 0.791016
 -0.625024 -0.269643 0.726562
@@ -682831,7 +682745,6 @@ data 8
 Mesh.063
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 9
 -4.26367 -0.363285 0
 -4.26367 -0.320315 0.175781
@@ -682898,7 +682811,6 @@ data 8
 Mesh.076
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 9
 -4.26367 -0.300785 -0.177734
 -5.30663 -0.306645 -0.179688
@@ -682964,7 +682876,6 @@ name "NGearForkLower"
 data 8
 Mesh.061
 crease 45.000000
-hidden
 numvert 15
 -4.01171 -0.853515 -0.074219
 -4.01171 -0.853515 -0.064453
@@ -683132,7 +683043,6 @@ name "NGearForkUpper"
 data 8
 Mesh.062
 crease 45.000000
-hidden
 numvert 24
 -3.98828 -0.667965 -0.064453
 -3.98828 -0.667965 -0.074219
@@ -683328,7 +683238,6 @@ data 8
 Mesh.075
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 12
 -4.26367 -0.298825 0.177734
 -3.85351 -0.294925 0.175781
@@ -683397,7 +683306,6 @@ name "NGearStrutLower"
 data 8
 Mesh.060
 crease 45.000000
-hidden
 numvert 52
 -4.00449 -0.486645 -0.019531
 -4.01229 -0.486645 0
@@ -683962,7 +683870,6 @@ name "NGearStrutUpper"
 data 8
 Mesh.049
 crease 45.000000
-hidden
 numvert 91
 -3.99805 -0.353515 0.035156
 -4.00781 -0.427735 0.033203
@@ -686806,7 +686713,6 @@ name "NGearWell"
 data 8
 Mesh.064
 crease 45.000000
-hidden
 numvert 16
 -3.85401 -0.320315 -0.179199
 -4.26367 -0.320315 -0.177734
@@ -686963,7 +686869,6 @@ name "NozzleNeck"
 data 8
 Mesh.119
 crease 45.000000
-hidden
 numvert 82
 5.25587 -0.171875 -0.259766
 6.15235 0.087891 0.517578
@@ -687678,7 +687583,6 @@ name "Nozzles"
 data 8
 Mesh.120
 crease 45.000000
-hidden
 numvert 64
 6.55725 0.008993 -0.193783
 6.55725 0.008834 0.193655
@@ -688135,7 +688039,6 @@ name "Pitot"
 data 8
 Mesh.054
 crease 45.000000
-hidden
 numvert 63
 -8.35485 -0.129769 0.003906
 -8.35485 -0.131723 0.005859
@@ -688778,7 +688681,6 @@ data 8
 Mesh.068
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 12
 -1.33398 -0.556645 -0.085938
 -1.33398 -0.210938 -0.085938
@@ -689061,7 +688963,6 @@ data 8
 Mesh.104
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 24
 0.87891 -0.175781 -0.980469
 1.59961 -0.097656 -0.974609
@@ -689269,7 +689170,6 @@ data 8
 Mesh.088
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 12
 5.02345 -0.085938 -0.656248
 4.19337 -0.13672 -0.734373
@@ -689363,7 +689263,6 @@ data 8
 Mesh.091
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 44
 -0.717815 0.134982 0.500094
 -0.717815 0.214543 0.553255
@@ -689757,7 +689656,6 @@ data 8
 Mesh.093
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 9
 -0.779297 -0.269531 -0.664062
 -0.714844 -0.269531 -0.636719
@@ -693739,7 +693637,6 @@ data 8
 Mesh.113
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 5
 0.39258 -0.269531 -0.214844
 0.39258 -0.269531 -0.904297
@@ -693772,7 +693669,6 @@ data 8
 Mesh.002
 texture "nozzleinterior.png"
 crease 45.000000
-hidden
 numvert 32
 6.55507 0.008177 -0.19371
 6.55507 0.051372 -0.130826
@@ -694006,7 +693902,6 @@ data 8
 Mesh.079
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 147
 -3.89258 -0.113281 -0.142578
 -3.92773 -0.363285 -0.037109
@@ -695954,7 +695849,6 @@ data 8
 Mesh.051
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 25
 5.25781 0.636719 0.0625
 5.68946 0.636719 0.017578
@@ -696181,7 +696075,6 @@ data 8
 Mesh.050
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 135
 2.95899 0.845703 -0.037109
 2.95899 0.888672 0
@@ -698856,7 +698749,6 @@ data 8
 Mesh.004
 texture "turbine.png"
 crease 45.000000
-hidden
 numvert 50
 6.08562 0.185819 -0.522594
 6.08562 0.251183 -0.513989
@@ -702492,7 +702384,6 @@ data 8
 Mesh.010
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 72
 1.93666 -0.071869 -3.2226
 1.93666 -0.060347 -3.2586
@@ -703042,7 +702933,6 @@ data 8
 Mesh.012
 texture "fueltank.png"
 crease 45.000000
-hidden
 numvert 385
 1.35106 -0.78202 -0.008038
 1.35106 -0.779873 -0.008321
@@ -706101,7 +705991,6 @@ data 8
 Mesh.103
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 16
 1.59961 0.003906 0.21875
 0.88086 0.003906 0.21875
@@ -706199,7 +706088,6 @@ data 8
 Mesh.009
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 72
 1.3918 -0.456777 -2.54313
 0.23568 -0.456777 -2.58108
@@ -706749,7 +706637,6 @@ data 8
 Mesh.048
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 9
 -4.26366 -0.363285 0
 -5.30663 -0.332035 -0.177734
@@ -706816,7 +706703,6 @@ data 8
 Mesh.015
 texture "fueltank.png"
 crease 45.000000
-hidden
 numvert 8
 -1.94306 -0.544614 -0.011676
 0.44922 -0.614775 -0.025487
@@ -708289,7 +708175,6 @@ data 8
 Mesh.014
 texture "fueltank.png"
 crease 45.000000
-hidden
 numvert 8
 0.77458 -0.79008 0.006315
 1.21266 -0.79008 0.006315
@@ -711008,7 +710893,6 @@ data 8
 Mesh.053
 texture "wings.png"
 crease 45.000000
-hidden
 numvert 39
 3.16017 -0.257812 0.091797
 3.16017 -0.257812 -0.09375
@@ -711459,7 +711343,6 @@ data 8
 Mesh.090
 texture "fuselage.png"
 crease 45.000000
-hidden
 numvert 760
 1.59961 -0.269531 0.425781
 1.59961 -0.269531 0.21875
@@ -719350,7 +719233,6 @@ name "Windscreen"
 data 8
 Mesh.116
 crease 45.000000
-hidden
 numvert 16
 -3.12499 0.732422 -0.371094
 -3.12499 0.732422 0.369141
@@ -719459,7 +719341,6 @@ name "CanopyGlass"
 data 8
 Mesh.115
 crease 45.000000
-hidden
 numvert 27
 -3.01366 1.13672 0.183594
 -3.01366 1.03906 0.306641
